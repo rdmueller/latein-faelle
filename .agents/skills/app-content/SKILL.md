@@ -178,7 +178,8 @@ Baustein `KarteZiehen` (`src/components/KarteZiehen.vue`, Logik `KarteZiehen.ts`
   Anzeige, HTML/CSS. Props: `faelle`, `karten`, `bis` (höchste Stufe, die zu sehen ist), `neu` (Stufe, deren Karten
   als neu markiert sind; 0 = keine), `texte`. Fünf Schubladen untereinander, je Schublade ein Griff mit dem Fall und
   die Karten nebeneinander (bei 360 px untereinander); eine leere Schublade sagt „noch leer“. Graue Karte (gestrichelter
-  Rahmen) = bekannt aus #532, neue Karte = dicker Rahmen in Akzentfarbe und das Wort „neu“; beides in der Legende.
+  Rahmen) = bekannt aus #532, dünner Rahmen = von einer früheren Seite dieser App, neue Karte = dicker Rahmen in
+  Akzentfarbe und das Wort „neu“; alle drei in der Legende, die über dem Schrank steht (Lernenden-Check Kapitel 2).
   `nojs`: jede Schublade als Liste. Er zeigt nur Erklärbeispiele (die Beispiele der Karten), nie einen Übungssatz.
 - Szenenbilder (eigene Zeichnung, CC-BY-4.0, ohne Schrift; Stil der Vorlage `story-characters.svg`), erzeugt mit einem
   Skript, die Figuren einmal in `defs` und mit `use` gesetzt: Lucia (braune Locken, gelbe Tunika), Aulus (kurze schwarze
@@ -223,7 +224,8 @@ Glosse); metus, metūs m. Furcht (metū „aus Furcht“, mit Glosse); ūsus, ū
 Glosse); amor, amōris m. Liebe; patria, patriae f. Heimat, Vaterland; adventus, adventūs m. Ankunft; clāmor,
 clāmōris m. Geschrei; pars, partis f. Teil; multitūdō, multitūdinis f. Menge; cibus, cibī m. Essen; homō, hominis m.
 Mensch; līberī, līberōrum m. Kinder; satis genug; nihil nichts; novus neu (nihil novī „nichts Neues“); nunc jetzt;
-relinquere verlassen (relīquit); terrēre erschrecken; Graecia Griechenland; discere lernen (discimus); agricola, agricolae m. Bauer; parvus klein; multī viele; meus mein; mōnstrāre
+relinquere verlassen (relīquit); amāre lieben (amat); narrāre erzählen (narrat); tempestās, tempestātis f.
+Sturm; terrēre erschrecken; Graecia Griechenland; discere lernen (discimus); agricola, agricolae m. Bauer; parvus klein; multī viele; meus mein; mōnstrāre
 zeigen; Cornēlia; mīles, mīlitis m. Soldat; hostis, hostis m. Feind; dolor, dolōris m. Schmerz; nox, noctis f.
 Nacht (eā nocte „in dieser Nacht“); fugere fliehen; dormīre schlafen; nāvigāre segeln; servāre retten; mare, maris n. Meer (terrā marīque „zu Land und zu Wasser“, als feste Wendung, -que „und“ glossiert); hiems, hiemis f. Winter;
 aestās, aestātis f. Sommer; pugnāre kämpfen; līberāre befreien; expellere vertreiben; tacēre schweigen; scrībere
@@ -278,4 +280,6 @@ Aus dieser App (Fachprüfung der Musterseite):
 - Ein Bildwort hat genau einen Namen („Funktionskarte“/„Karte“, nie „Merkkarte“) (Lernenden-Check).
 - Eine Regel „Dativ bei esse = Besitzer“ widerlegt die Karte Zweck (praesidiō/ūsuī esse): „Person im Dativ bei
   esse“ sagen. Zwei Nomen auf -ēs (Nom./Akk. Pl.) in einem Satz haben zwei Lesarten (Fachprüfung Seiten 2–4).
+- Kartenbeispiele und Merke-Beispiele kommen in keiner Übung derselben Seite vor (pars mīlitum stand als Karte und als
+  Aufgabe; Fachprüfung Kapitel 2).
 - Jedes Wort im Kartenbeispiel hat in der App eine Bedeutung (clāmāre heißt „rufen“, nicht „schreien“); -que glossieren.
