@@ -193,7 +193,7 @@ Nr. | Satz | Lösung | F1
 - Einträge (Vorgabe → Lösung):
 1. Nōbīs vīlla parva est. → Wir haben ein kleines Landhaus. (auch richtig: Uns gehört ein kleines Landhaus.; Ein kleines Landhaus gehört uns.)
      - Wir sind ein kleines Landhaus.: nōbīs ist Dativ, nicht Nominativ. Was heißt ein Dativ bei esse?
-2. Fīlius nōbīs in hortō labōrat. → Der Sohn arbeitet für uns im Garten. (auch richtig: Der Sohn arbeitet im Garten für uns.; Unser Sohn arbeitet für uns im Garten.; Unser Sohn arbeitet im Garten für uns.; Im Garten arbeitet (der|unser) Sohn für uns.; Für uns arbeitet (der|unser) Sohn im Garten.)
+2. Fīlius nōbīs in hortō labōrat. → Der Sohn arbeitet für uns im Garten. (auch richtig: Der Sohn arbeitet im Garten für uns.; Unser Sohn arbeitet für uns im Garten.; Unser Sohn arbeitet im Garten für uns.; Im Garten arbeitet der Sohn für uns.; Im Garten arbeitet unser Sohn für uns.; Für uns arbeitet der Sohn im Garten.; Für uns arbeitet unser Sohn im Garten.)
      - Der Sohn arbeitet mit uns im Garten.: „mit uns“ bräuchte die Präposition cum. Hier steht nur der Dativ bei labōrat: Was fragst du dann?
 - Erklärung: nōbīs ist zuerst Dativ des Besitzers (bei est), dann Dativ des Vorteils (bei labōrat).
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.

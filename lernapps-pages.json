@@ -1,6 +1,7 @@
 {
   "format": 1,
   "subject": "latein",
+  "recapSkip": true,
   "pages": [
     {
       "path": "kasus/das-brauchst-du/",
@@ -37,6 +38,20 @@
       "title": "Ablativ ohne Präposition",
       "competencies": [
         "ablativ-funktionen"
+      ]
+    },
+    {
+      "path": "neue-karten/genitiv-weitere-funktionen/",
+      "title": "Genitiv: Handelnder, Ziel, Teil vom Ganzen",
+      "competencies": [
+        "genitiv-weitere-funktionen"
+      ]
+    },
+    {
+      "path": "neue-karten/ablativ-weitere-funktionen/",
+      "title": "Ablativ: Beschaffenheit und Vergleich",
+      "competencies": [
+        "ablativ-weitere-funktionen"
       ]
     }
   ]

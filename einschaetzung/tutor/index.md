@@ -47,6 +47,12 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Präpositionen mit Akkusativ und Ablativ“ · Aufgaben A5, A6
 - „Ablativ ohne Präposition“ · Aufgaben A7, A8
 
+### Kapitel „Neue Karten für Genitiv und Ablativ“
+
+- Selbsteinschätzung des Kapitels
+- „Genitiv: Handelnder, Ziel, Teil vom Ganzen“ · Aufgaben A9, A10
+- „Ablativ: Beschaffenheit und Vergleich“ · Aufgaben A11, A12
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe gen-karte der Seite „Genitiv als Besitzer“
@@ -57,3 +63,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A6: Aufgabe prae-luecke der Seite „Präpositionen mit Akkusativ und Ablativ“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe abl-karte der Seite „Ablativ ohne Präposition“
 - A8: Aufgabe abl-fragen der Seite „Ablativ ohne Präposition“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A9: Aufgabe gen2-karte der Seite „Genitiv: Handelnder, Ziel, Teil vom Ganzen“
+- A10: Aufgabe gen2-mengen der Seite „Genitiv: Handelnder, Ziel, Teil vom Ganzen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A11: Aufgabe abl2-karte der Seite „Ablativ: Beschaffenheit und Vergleich“
+- A12: Aufgabe abl2-luecke der Seite „Ablativ: Beschaffenheit und Vergleich“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
