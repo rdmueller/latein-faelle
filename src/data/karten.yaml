@@ -118,7 +118,7 @@
   stufe: 4
   name: Ort
   frage: Wo?
-  muster: "„zu“, „auf“ (in diesem Kapitel nur feste Wendungen)"
+  muster: "„zu“, „auf“ (in dieser App nur feste Wendungen)"
   beispiel: "terrā marīque (-que: und)"
   uebersetzung: zu Land und zu Wasser
 - id: abl-zeit
@@ -129,3 +129,43 @@
   muster: "„im“, „in“, „an“ oder „bei“"
   beispiel: hieme
   uebersetzung: im Winter
+- id: gen-handelnder
+  fall: gen
+  stufe: 5
+  name: Handelnder
+  frage: Wer tut oder fühlt es?
+  muster: "„… des, der …“ (der Genitiv ist der, der handelt)"
+  beispiel: adventus Gāiī
+  uebersetzung: die Ankunft des Gaius (Gaius kommt)
+- id: gen-ziel
+  fall: gen
+  stufe: 5
+  name: Ziel
+  frage: Wen oder was trifft es?
+  muster: "„zu, vor, nach, um …“ oder ein zusammengesetztes Wort"
+  beispiel: amor patriae
+  uebersetzung: die Liebe zur Heimat, die Heimatliebe
+- id: gen-teil
+  fall: gen
+  stufe: 5
+  name: Teil vom Ganzen
+  frage: Wovon ein Teil?
+  muster: "„… der …“, „von …“ oder ohne „des“ (genug, nichts)"
+  beispiel: pars agricolārum
+  uebersetzung: ein Teil der Bauern
+- id: abl-beschaffenheit
+  fall: abl
+  stufe: 6
+  name: Beschaffenheit
+  frage: Was für ein …? Wie beschaffen?
+  muster: "„von …“, „mit …“ oder ein Adjektiv (immer Nomen + Adjektiv im Ablativ)"
+  beispiel: vir magnā virtūte
+  uebersetzung: ein Mann von großer Tapferkeit, ein sehr tapferer Mann
+- id: abl-vergleich
+  fall: abl
+  stufe: 6
+  name: Vergleich
+  frage: Als wer oder was?
+  muster: "„als …“ nach einem Komparativ (gleich: quam + derselbe Fall)"
+  beispiel: maior patre
+  uebersetzung: größer als der Vater (= maior quam pater)

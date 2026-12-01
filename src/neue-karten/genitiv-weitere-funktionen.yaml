@@ -1,0 +1,421 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Genitiv: Handelnder, Ziel, Teil vom Ganzen"
+description: "Drei neue Karten für die Genitiv-Schublade: Genitivus subiectivus, obiectivus und partitivus unterscheiden und passend übersetzen."
+competencies: [genitiv-weitere-funktionen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Gaius ist zurück
+    blocks:
+      - type: text
+        text: >-
+          Onkel Gaius, der Bruder der Mutter von Lucia und Aulus, ist Händler. Er war mit dem Schiff in Griechenland und
+          ist jetzt zurück in Rom. Am Abend sitzt er mit Lucia, Aulus und Tante Flavia in der Schreibstube und erzählt
+          von seiner Reise. Lucia und Aulus schreiben seine Sätze auf Latein mit.
+
+
+          Nach dieser Seite kannst du drei weitere Aufgaben des Genitivs unterscheiden und passend übersetzen. Im
+          ersten Kapitel hast du den Genitiv als Besitzer kennengelernt (Seite „Genitiv als Besitzer“).
+      - type: figure
+        image: images/szene-gaius.svg
+        alt: "Onkel Gaius mit Bart und blauer Tunika erzählt; Lucia, Aulus und Tante Flavia hören zu; an der Wand ein Bild mit einem Schiff"
+        caption: "Onkel Gaius erzählt von seiner Reise. Lucia, Aulus und Tante Flavia hören zu."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: gen2-einstieg
+        text: "Gaius erzählt: „Metus tempestātis magnus erat.“ (metus: Furcht; tempestās: Sturm) Was meint er?"
+        options:
+          - text: Der Sturm hatte große Furcht.
+            correct: false
+            info: "Ein Sturm fürchtet sich nicht. Wer hatte hier wohl Furcht, und wovor?"
+          - text: Die Furcht vor dem Sturm war groß.
+            correct: true
+            info: "tempestātis ist Genitiv. Er sagt, wovor sich die Leute auf dem Schiff fürchteten."
+          - text: Der Sturm war groß und furchtbar.
+            correct: false
+            info: "Dann wäre tempestās das Subjekt im Nominativ. Welcher Fall ist tempestātis?"
+        explanation: "Der Genitiv tempestātis nennt hier nicht den Besitzer, sondern das, worauf sich die Furcht richtet: die Furcht vor dem Sturm."
+  - type: section
+    id: schrank
+    title: Drei neue Karten für die Genitiv-Schublade
+    blocks:
+      - type: text
+        text: >-
+          Bisher lag in der Genitiv-Schublade nur die Karte Besitzer. Nennt das Bezugswort eine Handlung oder ein Gefühl
+          (amor Liebe, metus Furcht, cūra Sorge, adventus Ankunft), kann der Genitiv zwei andere Aufgaben haben: Er nennt
+          den, der handelt oder fühlt (**Handelnder**, Schulbegriff Genitivus subiectivus), oder den, auf den sich die
+          Handlung richtet (**Ziel**, Genitivus obiectivus). Nach Mengenwörtern wie pars (Teil), satis (genug) und nihil
+          (nichts) nennt er das Ganze, von dem ein Teil gemeint ist (**Teil vom Ganzen**, Genitivus partitivus).
+          Die Fragen erinnern mit Absicht an Subjekt und Objekt: Bei amor patris als Handelnder ist der Vater Subjekt
+          des Liebens (pater amat), als Ziel ist er Objekt (patrem amat).
+      - type: vue-component
+        component: Schubladen
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 5
+          neu: 5
+          texte:
+            titel: Schrank der Fälle
+            leer: noch leer
+            neu: neu
+            legendeBekannt: "gestrichelt, grau: kennst du aus „Sätze bauen und zerlegen“"
+            legendeNeu: "dicker Rahmen: neu auf dieser Seite"
+            legendeFrueher: "dünner Rahmen: von einer früheren Seite dieser App"
+        nojs: >-
+          Der Schrank der Fälle. Genitiv: Besitzer (Attribut) und neu drei Karten. Handelnder: „Wer tut oder fühlt
+          es?“, „… des, der …“, adventus Gāiī – die Ankunft des Gaius (Gaius kommt). Ziel: „Wen oder was trifft es?“,
+          „zu, vor, nach, um …“ oder ein zusammengesetztes Wort, amor patriae – die Liebe zur Heimat, die Heimatliebe.
+          Teil vom Ganzen: „Wovon ein Teil?“, „… der …“, „von …“ oder ohne „des“, pars agricolārum – ein Teil
+          der Bauern. Dazu die Karten von Nominativ, Dativ, Akkusativ und Ablativ aus Kapitel 1.
+      - type: table
+        caption: "amor patris: Der Satz davor entscheidet"
+        header: [Satz davor, "Danach: Amor patris magnus est."]
+        rows:
+          - ["Pater fīlium amat.", "Handelnder: Die Liebe des Vaters ist groß."]
+          - ["Fīlius patrem amat.", "Ziel: Die Liebe zum Vater ist groß."]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Ob ein Genitiv Handelnder oder Ziel ist, zeigen der Zusammenhang und der Sinn der Wörter. Bleibt es offen,
+              übersetzt du meist mit „des, der …“; das legt dich am wenigsten fest. Teil vom Ganzen übersetzt du oft
+              ohne „des“: satis aquae „genug Wasser“.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k (cibī wie „kibii“), ae wie „ai“ (patriae wie „patriai“), qu wie kw (relīquit wie „reliikwit“)."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: amor
+            source: die Liebe
+            forms: [amōris]
+            gender: m
+          - target: patria
+            source: die Heimat, das Vaterland
+            forms: [patriae]
+            gender: f
+          - target: cūra
+            source: die Sorge
+            forms: [cūrae]
+            gender: f
+          - target: metus
+            source: die Furcht
+            forms: [metūs]
+            gender: m
+          - target: adventus
+            source: die Ankunft
+            forms: [adventūs]
+            gender: m
+          - target: clāmor
+            source: das Geschrei
+            forms: [clāmōris]
+            gender: m
+          - target: pars
+            source: der Teil
+            forms: [partis]
+            gender: f
+          - target: multitūdō
+            source: die Menge
+            forms: [multitūdinis]
+            gender: f
+          - target: cibus
+            source: das Essen
+            forms: [cibī]
+            gender: m
+          - target: homō
+            source: der Mensch
+            forms: [hominis]
+            gender: m
+          - target: līberī
+            source: die Kinder (nur Plural)
+            forms: [līberōrum]
+            gender: m
+          - target: māter
+            source: die Mutter
+            forms: [mātris]
+            gender: f
+          - target: satis
+            source: genug
+          - target: nihil
+            source: nichts
+          - target: novus, nova, novum
+            source: neu
+          - target: nunc
+            source: jetzt
+          - target: relīquit
+            source: er, sie, es verließ, hat verlassen
+          - target: terret
+            source: er, sie, es erschreckt
+          - target: amat
+            source: er, sie, es liebt
+          - target: īra
+            source: der Zorn
+            forms: [īrae]
+            gender: f
+          - target: habeō, habent
+            source: ich habe, sie haben
+          - target: nāvigāvit
+            source: er, sie ist gesegelt
+          - target: narrat
+            source: er, sie, es erzählt
+          - target: nōs
+            source: wir; uns
+          - target: Graecia
+            source: Griechenland
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: gen2-mengen
+        text: Ordne jeder Wortgruppe die passende Übersetzung zu. Eine Übersetzung bleibt übrig.
+        pairs:
+          - left: satis cibī
+            right: genug Essen
+          - left: nihil cibī
+            right: kein Essen
+          - left: multitūdō hominum
+            right: eine Menge Menschen
+          - left: pars equōrum
+            right: ein Teil der Pferde
+        distractors: [nichts des Essens]
+        hint: "Nach Mengenwörtern übersetzt du den Genitiv oft ohne „des“. Wie sagst du es im Deutschen natürlich?"
+        explanation: "Nach satis, nihil, multitūdō und pars nennt der Genitiv das Ganze. Im Deutschen fällt „des“ oft weg."
+      - type: vue-component
+        component: KarteZiehen
+        id: gen2-karte
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 5
+          texte:
+            schublade: "1. Öffne die Schublade: In welchem Fall steht „{wort}“ hier?"
+            karte: "2. Zieh die Karte: Welche Aufgabe hat „{wort}“ im Satz?"
+            zuerst: Öffne zuerst eine Schublade.
+            stand: "Gewählt: Schublade {fall}, Karte {karte}"
+            offen: noch keine
+            tastatur: "Tastatur: Tab springt zur nächsten Gruppe, die Pfeiltasten wählen."
+            ohne: "Wähle in beiden Schritten: eine Schublade und eine Karte daraus."
+            schau: "Schau noch einmal auf „{wort}“."
+          tasks:
+            - vor: Mīlitēs metū
+              markiert: hostium
+              nach: fugiunt.
+              fall: gen
+              karte: gen-ziel
+              falsch:
+                - wahl: gen-handelnder
+                  message: "Wer hat hier Furcht: die Feinde oder die Soldaten, die fliehen? (Vergleiche metus tempestātis: Furcht vor dem Sturm.)"
+                - wahl: gen-besitzer
+                  message: "Die Furcht gehört niemandem wie ein Ding. Was hat die Furcht mit den Feinden zu tun?"
+                - wahl: abl
+                  message: "metū davor ist Ablativ, aber hostium hat eine andere Endung: -ium bzw. -um (i-Stamm wie hostis, sonst wie patrum). Welchen Fall zeigt sie in der 3. Deklination im Plural?"
+              regel: "metus nennt ein Gefühl. Wer hat es hier, und welche Rolle spielen die Feinde?"
+              deutsch: Die Soldaten fliehen aus Furcht vor den Feinden.
+            - vor: Mīlitēs
+              markiert: metū
+              nach: hostium fugiunt.
+              fall: abl
+              karte: abl-grund
+              falsch:
+                - wahl: gen
+                  message: "Der Genitiv der u-Deklination endet auf -ūs (manūs). Welchen Fall zeigt -ū?"
+                - wahl: abl-mittel
+                  message: "Furcht ist kein Werkzeug (sagittā: mit dem Pfeil). Was sagt ein Gefühl, das jemanden fliehen lässt?"
+              regel: "metū ist ein Ablativ ohne Präposition. Welche Karte aus Kapitel 1 passt zu einem Gefühl?"
+              deutsch: Die Soldaten fliehen aus Furcht vor den Feinden.
+            - vor: Gāius
+              markiert: nāve
+              nach: in Graeciam nāvigāvit.
+              fall: abl
+              karte: abl-mittel
+              falsch:
+                - wahl: gen
+                  message: "Der Genitiv der 3. Deklination endet auf -is (patris). Welchen Fall zeigt -e?"
+                - wahl: abl-ort
+                  message: "Ort ohne Präposition gibt es nur in festen Wendungen. Ist das Schiff ein Ort, oder benutzt Gaius es?"
+              regel: "nāve ist ein Ablativ ohne Präposition. Was tut Gaius mit dem Schiff?"
+              deutsch: Gaius ist mit dem Schiff nach Griechenland gesegelt.
+            - vor: Nautae adventum
+              markiert: nāvis
+              nach: exspectant.
+              fall: gen
+              karte: gen-handelnder
+              falsch:
+                - wahl: gen-ziel
+                  message: "Kommt das Schiff an, oder kommt jemand zum Schiff?"
+                - wahl: gen-besitzer
+                  message: "adventus nennt eine Handlung, kein Ding, das jemandem gehört. Welche Karten passen zu einer Handlung?"
+                - wahl: nom
+                  message: "-is kann in der 3. Deklination Nom. Sg. oder Gen. Sg. sein (nāvis). Das Subjekt ist nautae. Woran hängt das Wort?"
+              regel: "adventus nennt eine Handlung. Tut der Genitiv sie, oder trifft sie ihn?"
+              deutsch: Die Seeleute erwarten die Ankunft des Schiffes.
+            - vor: Īra
+              markiert: Gāiī
+              nach: nautās terret.
+              fall: gen
+              karte: gen-handelnder
+              falsch:
+                - wahl: gen-ziel
+                  message: "Ein Gefühl kann auch dem gehören, der es fühlt (amor patris: der Vater liebt). Wer ist hier zornig, Gaius oder die Seeleute?"
+                - wahl: gen-besitzer
+                  message: "īra nennt ein Gefühl, kein Ding. Welche Karten passen zu einem Gefühl?"
+              regel: "īra (Zorn) ist ein Gefühl. Wer hat es: Gaius, oder richtet es sich auf ihn?"
+              deutsch: Der Zorn des Gaius erschreckt die Seeleute.
+            - vor: Pars
+              markiert: mīlitum
+              nach: fugit.
+              fall: gen
+              karte: gen-teil
+              falsch:
+                - wahl: gen-besitzer
+                  message: "pars ist ein Mengenwort, wie satis in satis aquae (genug Wasser). Was nennt ein Genitiv nach einem Mengenwort?"
+              regel: "Schau auf das Wort, an dem der Genitiv hängt. Was für ein Wort ist pars?"
+              deutsch: Ein Teil der Soldaten flieht.
+            - vor: Nautae satis
+              markiert: cibī
+              nach: nōn habent.
+              fall: gen
+              karte: gen-teil
+              falsch:
+                - wahl: nom
+                  message: "-ī kann in der o-Deklination Nom. Pl. oder Gen. Sg. sein. Das Subjekt ist schon da: Steht das Wort nach einem Mengenwort?"
+              regel: "Schau auf das Wort davor. Was für ein Wort ist satis?"
+              deutsch: Die Seeleute haben nicht genug Essen.
+            - vor: Vīlla
+              markiert: mercātōris
+              nach: magna est.
+              fall: gen
+              karte: gen-besitzer
+              falsch:
+                - wahl: gen-handelnder
+                  message: "vīlla nennt ein Ding, keine Handlung und kein Gefühl. Welche Karte bleibt dann?"
+              regel: "Das Bezugswort ist ein Ding. Welche Karte des Genitivs passt zu einem Ding?"
+              deutsch: Das Landhaus des Händlers ist groß.
+            - vor: Pater cūrā
+              markiert: līberōrum
+              nach: labōrat.
+              fall: gen
+              karte: gen-ziel
+              falsch:
+                - wahl: gen-handelnder
+                  message: "Wer macht sich hier Sorgen: die Kinder oder der Vater, der arbeitet?"
+                - wahl: gen-besitzer
+                  message: "Die Sorge gehört nicht den Kindern. Um wen geht es bei der Sorge?"
+              regel: "cūra nennt ein Gefühl. Wer fühlt es, und wen betrifft es?"
+              deutsch: Der Vater arbeitet aus Sorge um die Kinder.
+            - vor: ""
+              markiert: Clāmor
+              nach: mīlitum nautās terret.
+              fall: nom
+              karte: nom-subjekt
+              falsch:
+                - wahl: gen
+                  message: "Der Genitiv der 3. Deklination endet auf -is (patris). Welchen Fall zeigt -or?"
+              regel: "Welches Wort erschreckt die Seeleute? Frag das Prädikat terret."
+              deutsch: Das Geschrei der Soldaten erschreckt die Seeleute.
+            - vor: Clāmor
+              markiert: mīlitum
+              nach: nautās terret.
+              fall: gen
+              karte: gen-handelnder
+              falsch:
+                - wahl: gen-ziel
+                  message: "Wer schreit hier: die Soldaten oder jemand, der sie anschreit?"
+                - wahl: gen-teil
+                  message: "clāmor ist kein Mengenwort. Nennt der Genitiv hier ein Ganzes, oder den, der etwas tut?"
+              regel: "clāmor nennt eine Handlung. Welches Wort im Satz könnte sie ausführen?"
+              deutsch: Das Geschrei der Soldaten erschreckt die Seeleute.
+            - vor: Nūntius nihil
+              markiert: novī
+              nach: narrat.
+              fall: gen
+              karte: gen-teil
+              falsch:
+                - wahl: nom
+                  message: "-ī kann in der o-Deklination Nom. Pl. oder Gen. Sg. sein. Das Subjekt ist nūntius: Wonach steht das Wort?"
+              regel: "Schau auf das Wort davor. Was für ein Wort ist nihil?"
+              deutsch: Der Bote erzählt nichts Neues.
+        examples:
+          accepted:
+            - answer: { fall: gen, karte: gen-ziel }
+              seed: 1
+            - answer: { fall: abl, karte: abl-grund }
+              seed: 2
+          rejected:
+            - answer: { fall: gen, karte: gen-handelnder }
+              seed: 1
+            - answer: { fall: gen, karte: gen-besitzer }
+              seed: 2
+      - type: multiple-choice
+        id: gen2-alle
+        text: "Gaius sagt nur: „Cūra mātris magna est.“ Den Satz davor kennst du nicht. Welche Übersetzungen sind möglich? Kreuze alle möglichen an."
+        options:
+          - text: Die Mutter ist groß und sorgt.
+            correct: false
+            info: "Dann wäre māter das Subjekt im Nominativ. Welcher Fall ist mātris?"
+          - text: Die Sorge der Mutter ist groß.
+            correct: true
+            info: "So lässt du offen, ob die Mutter sich sorgt oder ob man sich um sie sorgt."
+          - text: Die Sorge um die Mutter ist groß.
+            correct: true
+            info: "Ziel: Jemand sorgt sich um die Mutter. Ohne den Satz davor ist das möglich."
+          - text: Die große Mutter sorgt sich.
+            correct: false
+            info: "magna gehört zu cūra: Beide sind Nom. Sg. f. Was ist also groß, die Mutter oder die Sorge?"
+        explanation: "Ohne Zusammenhang sind beide möglich: „die Sorge um die Mutter“ wählt das Ziel, „die Sorge der Mutter“ legt dich am wenigsten fest."
+      - type: true-false
+        id: gen2-wahr
+        text: "Stimmt das? In „Nautae cūrā nāvis nōn dormiunt.“ macht sich das Schiff Sorgen."
+        answer: false
+        hint: "Kann ein Schiff sich sorgen? Wer schläft nicht, und um was geht es dabei?"
+        explanation: "nāvis ist Ziel: Die Seeleute schlafen nicht aus Sorge um das Schiff."
+      - type: language-task
+        id: gen2-uebersetzen
+        task: "Lucia schreibt zwei Sätze von Gaius auf. Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: In Graeciā pars nautārum nōs relīquit.
+            source: "In Griechenland (hat|haben) uns ein Teil der Seeleute verlassen."
+            accepted:
+              - "In Griechenland verließ uns ein Teil der Seeleute."
+              - "In Griechenland hat ein Teil der Seeleute uns verlassen."
+              - "In Griechenland haben ein Teil der Seeleute uns verlassen."
+              - "Uns hat in Griechenland ein Teil der Seeleute verlassen."
+              - "Uns haben in Griechenland ein Teil der Seeleute verlassen."
+              - "Ein Teil der Seeleute hat uns in Griechenland verlassen."
+              - "Ein Teil der Seeleute haben uns in Griechenland verlassen."
+              - "Ein Teil der Seeleute verließ uns in Griechenland."
+            mistakes:
+              - answer: In Griechenland hat uns der Teil der Seeleute verlassen.
+                message: "Latein hat keinen Artikel. Ist ein bestimmter Teil gemeint, den alle schon kennen?"
+              - answer: In Griechenland haben uns die Seeleute verlassen.
+                message: "nautārum hängt an pars. Haben alle Seeleute Gaius verlassen?"
+          - target: Nunc satis pecūniae habeō.
+            source: "(Jetzt|Nun) habe ich (genug|ausreichend) Geld."
+            accepted:
+              - "Ich habe jetzt genug Geld."
+              - "Ich habe jetzt ausreichend Geld."
+              - "Ich habe nun genug Geld."
+              - "Ich habe nun ausreichend Geld."
+              - "Genug Geld habe ich jetzt."
+              - "Genug Geld habe ich nun."
+              - "Ausreichend Geld habe ich jetzt."
+              - "Ausreichend Geld habe ich nun."
+            mistakes:
+              - answer: Jetzt habe ich genug des Geldes.
+                message: "Nach satis fällt „des“ im Deutschen meist weg. Wie sagst du es natürlich?"
+        explanation: "pars nautārum „ein Teil der Seeleute“, satis pecūniae „genug Geld“: Teil vom Ganzen."
+      - type: text
+        text: >-
+          Gaius erzählt weiter: von Menschen, die er unterwegs getroffen hat, und von Schiffen, die größer waren, als
+          Lucia und Aulus je eins gesehen haben. Auf der nächsten Seite bekommt die Ablativ-Schublade zwei neue Karten.

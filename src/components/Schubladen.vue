@@ -49,6 +49,15 @@ const mitFrueher = computed(() =>
 
 <template>
   <div class="schubladen">
+    <ul class="schubladen-legende">
+      <li v-if="mitBekannt">
+        <span class="schubladen-probe schubladen-bekannt" aria-hidden="true"></span>{{ texte.legendeBekannt }}
+      </li>
+      <li v-if="mitFrueher"><span class="schubladen-probe" aria-hidden="true"></span>{{ texte.legendeFrueher }}</li>
+      <li v-if="mitNeu">
+        <span class="schubladen-probe schubladen-neu" aria-hidden="true"></span>{{ texte.legendeNeu }}
+      </li>
+    </ul>
     <ul class="schubladen-schrank" :aria-label="texte.titel">
       <li v-for="s in liste" :key="s.fall.id" class="schubladen-lade">
         <p class="schubladen-griff">{{ s.fall.name }}</p>
@@ -70,15 +79,6 @@ const mitFrueher = computed(() =>
             </p>
           </li>
         </ul>
-      </li>
-    </ul>
-    <ul class="schubladen-legende">
-      <li v-if="mitBekannt">
-        <span class="schubladen-probe schubladen-bekannt" aria-hidden="true"></span>{{ texte.legendeBekannt }}
-      </li>
-      <li v-if="mitFrueher"><span class="schubladen-probe" aria-hidden="true"></span>{{ texte.legendeFrueher }}</li>
-      <li v-if="mitNeu">
-        <span class="schubladen-probe schubladen-neu" aria-hidden="true"></span>{{ texte.legendeNeu }}
       </li>
     </ul>
   </div>
@@ -175,10 +175,10 @@ const mitFrueher = computed(() =>
 }
 
 .schubladen-legende {
+  margin-bottom: 0.5rem;
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
-  margin-top: 0.5rem;
   font-size: 0.9rem;
 }
 
@@ -189,6 +189,10 @@ const mitFrueher = computed(() =>
   margin-right: 0.4rem;
   border: 1px solid var(--page-border);
   vertical-align: middle;
+}
+
+.schubladen-probe.schubladen-bekannt {
+  border: 2px dashed var(--page-muted);
 }
 
 .schubladen-probe.schubladen-neu {

@@ -332,7 +332,11 @@ blocks:
                 message: "nōbīs ist Dativ, nicht Nominativ. Was heißt ein Dativ bei esse?"
           - target: Fīlius nōbīs in hortō labōrat.
             source: "(Der|Unser) Sohn arbeitet (für uns im Garten|im Garten für uns)."
-            accepted: ["Im Garten arbeitet (der|unser) Sohn für uns.", "Für uns arbeitet (der|unser) Sohn im Garten."]
+            accepted:
+              - "Im Garten arbeitet der Sohn für uns."
+              - "Im Garten arbeitet unser Sohn für uns."
+              - "Für uns arbeitet der Sohn im Garten."
+              - "Für uns arbeitet unser Sohn im Garten."
             mistakes:
               - answer: Der Sohn arbeitet mit uns im Garten.
                 message: "„mit uns“ bräuchte die Präposition cum. Hier steht nur der Dativ bei labōrat: Was fragst du dann?"
