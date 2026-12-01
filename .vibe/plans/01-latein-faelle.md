@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -40,9 +40,10 @@ Aufgaben haben kann: Sie bestimmen an einem Satz die Funktion von Genitiv, Dativ
   Übersetzungsmuster) (creator's words). Die Karten aus #532 (Subjekt, Akk.-Objekt, Dat.-Objekt) liegen schon grau in
   ihren Schubladen; jede Seite legt neue Karten dazu (guess).
 - Zwei Vue-Bausteine nach Vorbild #532 (guess): `Schubladen` (nur Anzeige, HTML/CSS) und `KarteZiehen`
-  (Übungsbaustein: Schublade öffnen = Fall wählen, Karte ziehen = Funktion wählen). Grund: Zwei-Schritt-Antwort
+  (Übungsbaustein: Schublade öffnen = Fall wählen, Karte ziehen = Funktion wählen), vom Creator bestätigt. Grund: Zwei-Schritt-Antwort
   (Fall, dann Funktion) mit Schubladenbild kann kein eingebauter Block.
-- Geschichte (guess): erfunden, Schreibstube am Forum in Rom; siehe Notes.
+- Geschichte: erfunden, Schreibstube am Forum in Rom, Lucia (11), Aulus (12), Tante Flavia (creator's words: „ja, als
+  erfunden gekennzeichnet“).
 - Sprache: nur Deutsch; Latein als Beispielsprache mit Makrons (creator's words: gemeinsame Regeln).
 - Kein Hören/Sprechen: keine Stimme für Latein, Reflexionssprache (creator's words).
 
@@ -185,9 +186,10 @@ qualitatis“, die Karte „subiectivus, obiectivus, partitivus“ beim Genitiv 
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Plan freigegeben. Schubladen mit grauen #532-Karten, Karte = Name · Frage · Muster · Beispiel, Fehlvorstellungen genau richtig; Kap. 2 nach der Karte: ja. Geschichte Schreibstube am Forum mit Lucia (11), Aulus (12), Tante Flavia – ja, als erfunden gekennzeichnet. Zwei Bausteine Schubladen und KarteZiehen – ja; KarteZiehen nicht über die Endung allein lösbar.
 
 ### Answers
 
@@ -220,24 +222,28 @@ Quelle: der Bauauftrag des Orchestrators (Creator) zu lernapps/apps#533, Nachric
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Creator-Antworten #533 – Plan freigegeben. … Nächster Halt: Musterseite genitiv-attribut + Recap (b).
 
 ### Content method
 
-Entwurf vor dem Checkpoint (a); wird nach dem Ja Grundlage des Content-Guides.
+Vom Creator am 2026-12-01 freigegeben (Checkpoint a). Zusätze des Creators: `KarteZiehen` nicht über die Endung
+allein lösbar (gleiche Endung, verschiedene Funktion: Abl. Mittel vs. Zeit vs. Trennung); Ablativ des Mittels nie bei
+Personen; Ort ohne Präposition nur in festen Wendungen; Dativus finalis nur in ein, zwei eindeutigen Wendungen;
+Formen aus Stufe 7-8 (metū, ūsuī, prīmā) mit Glosse.
 
 - **Kapitel und Seiten** (`src/kasus/`, Kapitel-id `kasus` (guess)): `das-brauchst-du` (recap), `genitiv-attribut`,
   `dativ-weitere-funktionen`, `praepositionen`, `ablativ-funktionen`. Kapitel 2 kommt später als Ordner
@@ -318,11 +324,16 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Muster: Bausteine Schubladen und KarteZiehen (Logik, Tests, Tastatur, aria-live, 360 px), Daten karten.yaml, Recap das-brauchst-du und Seite genitiv-attribut komplett; zeigt den Schrank mit der ersten Genitiv-Karte
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite dativ-weitere-funktionen: drei neue Dativ-Karten, Übungen, Wortblock
+- [ ] Seite praepositionen: Präpositionskarten in Akk.- und Abl.-Schublade, in + Akk./Abl., Übungen
+- [ ] Seite ablativ-funktionen mit Rückblick: fünf Ablativ-Karten ohne Präposition, ganzer Schrank
+- [ ] Szenenbilder der vier Inhaltsseiten (eigene Zeichnung, ohne Schrift, unten 50 px frei)
+<!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
