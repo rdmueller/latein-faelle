@@ -416,16 +416,25 @@ fitness: { account: false, install: false, storage: device, thirdParty: none, ch
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints Recherche+Plan (a, zusammen), Musterseite (b) und Veröffentlichen (c) bestanden; Merge durch den
+Menschen ausstehend (wird nach dem Merge ergänzt).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+2: (1) Musterseite freigegeben mit einer Korrektur (gen-luecke: kein Verb mit Nähe zum Dativ des Vorteils, alle
+-ae/-ī-Sätze darauf prüfen); (2) Veröffentlichen-Checkpoint bestätigt, Merge liegt beim Menschen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Kapitel-id `kasus`; Nominativ-Schublade mit grauer Subjekt-Karte; Karten aus #532 als Stufe 0.
+- Formen aus #529-Stufe 7-8 (metū, ūsuī, marī, prīmus) nur mit Glosse.
+- Nur die 14 Präpositionen des Auftrags; kein `scope` (keine open-task, kein Material).
+- Kartenbeispiel-Wörter ohne Wortblock-Eintrag, weil jede Karte ihre Übersetzung zeigt (Fachprüfer hatte das
+  bemängelt; im Content-Guide vermerkt).
+- Story-Details über den Auftrag hinaus: Kundin Cornelia (Bäuerin), Onkel Gaius (Bruder der Mutter), ein Bote.
+- Plan-Aufgabe „Selbsteinschätzung“ versehentlich vor der Arbeit abgehakt (`plan done` ohne Undo); Arbeit danach
+  nachgeholt und committet.
+- Auftrag nannte für Kap. 2 „qualitatis“ beim Genitiv; die Karte hat ihn als Ablativ der Beschaffenheit – Creator: die
+  Karte gilt.
