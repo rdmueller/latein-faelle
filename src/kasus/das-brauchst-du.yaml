@@ -25,15 +25,15 @@ blocks:
       - [Akkusativobjekt, Wen oder was?]
       - [Dativobjekt, Wem?]
       - [adverbiale Bestimmung, "Wo? Wohin? Wann? Wie? Warum?"]
-      - [Attribut, "Was für ein …? Wessen …?"]
+      - [Attribut, "Was für ein …? (bei meus, tuus: Wessen …?)"]
   - type: text
     text: >-
-      Ein Beispiel: *Puella parva amīcō in forō epistulam dat.* „Das kleine Mädchen gibt dem Freund auf dem Marktplatz
+      Ein Beispiel: *Puella parva amīcō in forō epistulam dat.* „Auf dem Marktplatz gibt das kleine Mädchen dem Freund
       einen Brief.“ Das Subjekt ist puella, das Attribut parva hängt an puella. amīcō ist das Dativobjekt, epistulam
       das Akkusativobjekt, in forō die adverbiale Bestimmung (Wo?).
   - type: matching
     id: wdh-fragen
-    text: "„Mercātor bonus servō hodiē dōnum dat.“ (Der gute Händler gibt dem Sklaven heute ein Geschenk.) Ordne jedem Wort die Frage zu, auf die es antwortet."
+    text: "„Mercātor bonus servō hodiē dōnum dat.“ (Der gute Händler gibt dem Sklaven heute ein Geschenk.) (parva: klein; bonus: gut; hodiē: heute) Ordne jedem Wort die Frage zu, auf die es antwortet."
     pairs:
       - left: mercātor
         right: Wer oder was?

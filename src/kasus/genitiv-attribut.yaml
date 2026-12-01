@@ -20,15 +20,15 @@ blocks:
         id: gen-einstieg
         text: "Auf einer Wachstafel aus der Fundkiste steht: „tabula Aulī“. Was bedeutet das?"
         options:
-          - text: die Tafeln des Aulus
+          - text: Aulus und die Tafel
             correct: false
-            info: "tabula endet auf -a und ist Nominativ Singular: eine Tafel. Mehrere Tafeln wären tabulae."
+            info: "„Marcus und Julia“ heißt Mārcus et Iūlia: mit et und zwei Nominativen. Steht hier et, und welchen Fall zeigt die Endung -ī?"
+          - text: eine Tafel für Aulus
+            correct: false
+            info: "„Für jemanden“ steht im Lateinischen in einem anderen Fall als dem, den -ī bei Aulus zeigt. Welcher Fall der o-Deklination endet im Singular auf -ī?"
           - text: die Tafel des Aulus
             correct: true
             info: "Aulī ist der Genitiv von Aulus (o-Deklination). Er sagt, wem die Tafel gehört."
-          - text: Aulus und die Tafel
-            correct: false
-            info: "Für „und“ bräuchte das Schild et, und dann stünde Aulus im Nominativ. Die Endung -ī zeigt etwas anderes."
         explanation: "Aulī antwortet auf die Frage „Wessen Tafel?“: Die Tafel gehört Aulus."
   - type: section
     id: schrank
@@ -36,10 +36,11 @@ blocks:
     blocks:
       - type: text
         text: >-
-          In der Schreibstube steht ein Schrank, in dem Flavia Merkkarten sammelt: der **Schrank der Fälle**. Jeder Fall
+          In der Schreibstube steht ein Schrank, in dem Flavia Karten sammelt: der **Schrank der Fälle**. Jeder Fall
           hat eine Schublade. Jede **Funktionskarte** zeigt eine Aufgabe, die der Fall im Satz haben kann: oben ihren
           Namen, dann die Frage, die sie beantwortet, dann ein Muster für die Übersetzung und ein Beispiel. Die grauen
-          Karten kennst du aus „Sätze bauen und zerlegen“. Die Genitiv-Schublade war bisher leer.
+          Karten kennst du von der Seite davor: Subjekt, Akkusativobjekt und Dativobjekt. Jede Schublade hat bisher
+          höchstens eine Karte, die Genitiv-Schublade noch keine. Seite für Seite kommen Karten dazu.
       - type: vue-component
         component: Schubladen
         props:
@@ -60,8 +61,8 @@ blocks:
       - type: text
         text: >-
           Der **Genitiv** (Gen.) als Besitzer ist ein **Attribut** (Beifügung). Er hängt nicht am Prädikat, sondern an
-          einem Nomen, wie ein Adjektiv. Du findest ihn mit der Frage „Wessen …?“: vīlla dominī – Wessen Landhaus? Das
-          Landhaus des Herrn. Im Deutschen steht er meist hinter seinem Bezugswort. Bei Namen sagst du auch „Flavias
+          einem Nomen, seinem **Bezugswort**, wie ein Adjektiv. Du findest ihn mit der Frage „Wessen …?“: vīlla dominī – Wessen Landhaus? Das
+          Landhaus des Herrn. Im Lateinischen steht er vor oder hinter dem Bezugswort, im Deutschen meist dahinter. Bei Namen sagst du auch „Flavias
           Brief“ statt „der Brief der Flavia“; beides ist richtig.
       - type: table
         caption: Genitiv-Endungen, die du aus dem Deklinationsbaukasten kennst
@@ -69,7 +70,7 @@ blocks:
         rows:
           - [a-Deklination, "vīllae – vīllārum"]
           - [o-Deklination, "dominī – dominōrum"]
-          - [3. Deklination, "patris – patrum"]
+          - [3. Deklination, "patris – patrum (pater: Vater)"]
       - type: note
         title: Merke
         blocks:
@@ -83,12 +84,16 @@ blocks:
     blocks:
       - type: text
         text: >-
-          Aussprache: c wie k (amīcī wie „amiiki“), ae wie „ai“ (puellae wie „puellai“), v wie w. Ein Strich über dem
+          Aussprache: c wie k (amīcī wie „amiiki“), ae wie „ai“ (puellae wie „puellai“), qu wie kw (quaerit wie „kwairit“), v wie w. Ein Strich über dem
           Vokal heißt: lang sprechen.
       - type: vocabulary
         caption: Wörter für die Übungen
         languages: { source: de, target: la }
         entries:
+          - target: tabula
+            source: die Tafel, Wachstafel
+            forms: [tabulae]
+            gender: f
           - target: puella
             source: das Mädchen
             forms: [puellae]
@@ -131,10 +136,10 @@ blocks:
             source: er, sie, es ist
           - target: labōrant
             source: sie arbeiten
-          - target: rīdent
-            source: sie lachen
           - target: quaerit
             source: er, sie sucht
+          - target: quaerunt
+            source: sie suchen
           - target: salūtat
             source: er, sie grüßt
           - target: videt
@@ -162,8 +167,9 @@ blocks:
           - left: equus mercātōris
             right: das Pferd des Händlers
         distractors: [die Bücher des Mädchens]
+        hint: "Achte auf zwei Dinge: Ist der Besitzer einer oder sind es mehrere (-ae oder -ārum)? Und ist es ein Ding oder sind es mehrere?"
         explanation: >-
-          Der Genitiv steht hinter dem Bezugswort und wird mit „des, der …“ übersetzt. -ae ist Gen. Sg., -ārum Gen. Pl.
+          Hier steht der Genitiv hinter dem Bezugswort; im Lateinischen kann er auch davor stehen. Du übersetzt ihn mit „des, der …“. -ae ist Gen. Sg., -ārum Gen. Pl.
           der a-Deklination; -ī ist Gen. Sg. der o-Deklination, -is Gen. Sg. der 3. Deklination. liber ist Singular:
           ein Buch.
       - type: vue-component
@@ -180,25 +186,25 @@ blocks:
             stand: "Gewählt: Schublade {fall}, Karte {karte}"
             offen: noch keine
             tastatur: "Tastatur: Tab springt zur nächsten Gruppe, die Pfeiltasten wählen."
-            ohne: Öffne eine Schublade und zieh eine Karte.
-            deutsch: "Deutsch:"
+            ohne: "Wähle in beiden Schritten: eine Schublade und eine Karte daraus."
             schau: "Schau noch einmal auf „{wort}“."
           tasks:
-            - vor: Amīcae
+            - vor: Lūcia amīcam
               markiert: puellae
-              nach: rīdent.
+              nach: salūtat.
               fall: gen
               karte: gen-besitzer
               falsch:
                 - wahl: nom
                   message: >-
-                    -ae kann Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Das Subjekt ist schon da. Steht das Wort direkt bei
-                    einem Nomen und antwortet auf „Wessen …?“?
+                    Das Prädikat salūtat steht im Singular, das Subjekt ist Lūcia. Antwortet das Wort auf „Wessen …?“,
+                    wie dominī in vīlla dominī?
                 - wahl: dat
                   message: >-
-                    Ein Dativobjekt antwortet auf „Wem?“ und hängt am Prädikat. Kann man hier fragen: Wem lachen sie?
-              regel: "-ae kann Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Welche Frage beantwortet das Wort im Satz?"
-              deutsch: Die Freundinnen des Mädchens lachen.
+                    Ein Dativobjekt antwortet auf „Wem?“ (servō dōnum dat). salūtat (er, sie grüßt) braucht niemanden, dem
+                    etwas gegeben wird. Woran hängt das Wort?
+              regel: "-ae kann in der a-Deklination Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Welche Frage beantwortet das Wort im Satz?"
+              deutsch: Lucia grüßt die Freundin des Mädchens.
             - vor: Aulus
               markiert: amīcōs
               nach: salūtat.
@@ -219,11 +225,11 @@ blocks:
               falsch:
                 - wahl: gen
                   message: >-
-                    Ein Genitiv hängt an einem Nomen (vīlla dominī). Hier verlangt dare (geben) jemanden, der etwas
+                    Ein Genitiv hängt an einem Nomen (vīlla dominī). Hier verlangt dat (er, sie gibt) jemanden, der etwas
                     bekommt. Welche Frage stellst du dann?
                 - wahl: nom
                   message: "Das Subjekt ist Lūcia: Wer gibt? Welche Frage beantwortet dann das erste Wort?"
-              regel: "-ae kann Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Frag das Prädikat dat: Wer gibt wem was?"
+              regel: "-ae kann in der a-Deklination Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Welche Satzglieder braucht dat (er, sie gibt), und welches davon ist das erste Wort?"
               deutsch: Lucia gibt dem Mädchen das Buch.
             - vor: Equus
               markiert: amīcī
@@ -233,9 +239,9 @@ blocks:
               falsch:
                 - wahl: nom
                   message: >-
-                    -ī kann Nom. Pl. oder Gen. Sg. sein. Das Prädikat est steht im Singular, das Subjekt ist schon da.
-                    Antwortet das Wort auf „Wessen …?“?
-              regel: "-ī kann Nom. Pl. oder Gen. Sg. sein. Welche Frage beantwortet das Wort?"
+                    -ī kann in der o-Deklination Nom. Pl. oder Gen. Sg. sein. Das Prädikat est steht im Singular, das
+                    Subjekt ist schon da. Antwortet das Wort auf „Wessen …?“?
+              regel: "-ī kann in der o-Deklination Nom. Pl. oder Gen. Sg. sein. Welche Frage beantwortet das Wort?"
               deutsch: Das Pferd des Freundes ist im Garten.
             - vor: ""
               markiert: Mercātor
@@ -247,22 +253,22 @@ blocks:
                   message: >-
                     In der 3. Deklination endet der Genitiv auf -is (patris). Welchen Fall hat die Grundform, die du
                     lernst?
-              regel: "Frag das Prädikat quaerit: Wer oder was sucht?"
+              regel: "librum ist das Akkusativobjekt. Welches Satzglied fehlt quaerit dann noch?"
               deutsch: Der Händler sucht das Buch.
             - vor: Aulus stilum
               markiert: Lūciae
-              nach: quaerit.
+              nach: videt.
               fall: gen
               karte: gen-besitzer
               falsch:
                 - wahl: dat
                   message: >-
-                    Ein Dativobjekt antwortet auf „Wem?“. quaerere (suchen) braucht niemanden, dem etwas gegeben wird.
-                    Woran hängt das Wort, und welche Frage beantwortet es?
+                    Ein Dativobjekt antwortet auf „Wem?“ (servō dōnum dat). videt (er, sie sieht) braucht niemanden, dem etwas
+                    gegeben wird. Woran hängt das Wort, und welche Frage beantwortet es?
                 - wahl: nom
-                  message: "Das Subjekt ist Aulus: Wer sucht? Welche Frage beantwortet dann das letzte Nomen?"
-              regel: "-ae kann Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Welche Frage beantwortet das Wort?"
-              deutsch: Aulus sucht Lucias Griffel.
+                  message: "Das Prädikat videt steht im Singular, das Subjekt ist Aulus. Welche Frage beantwortet dann das letzte Nomen?"
+              regel: "-ae kann in der a-Deklination Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Welche Frage beantwortet das Wort?"
+              deutsch: Aulus sieht Lucias Griffel.
         examples:
           accepted:
             - answer: { fall: gen, karte: gen-besitzer }
@@ -295,36 +301,45 @@ blocks:
               - answer: mercātōrī
                 message: "-ī ist in der 3. Deklination der Dativ (patrī). Wessen Garten ist es, und welche Endung hat dann die 3. Deklination?"
               - answer: mercātor
-                message: "Das Subjekt ist schon hortus. Wer besitzt den Garten, und welcher Fall sagt das?"
+                message: "Das Subjekt ist schon hortus. In vīlla dominī sagt der Genitiv, wem etwas gehört. Welcher Fall passt hier?"
           - source: Lucia sucht das Buch der Freundin.
             target: "Lūcia librum [amīcae] quaerit."
             distractors: [[amīcam, amīca]]
             mistakes:
               - answer: amīcam
-                message: "Mit dem Akkusativ suchte Lucia die Freundin selbst. Wessen Buch sucht sie?"
+                message: "Mit dem Akkusativ suchte Lucia die Freundin selbst. Bei vīlla dominī fragst du „Wessen Landhaus?“. Wessen Buch sucht Lucia?"
               - answer: amīca
-                message: "Das Subjekt ist schon Lūcia. Wem gehört das Buch, und welcher Fall sagt das?"
+                message: "Das Subjekt ist schon Lūcia. In vīlla dominī sagt der Genitiv, wem etwas gehört. Welcher Fall passt hier?"
         explanation: "Ein Besitzer steht im Genitiv: -is in der 3. Deklination, -ae in der a-Deklination."
       - type: language-task
         id: gen-uebersetzen
-        task: "Lucia und Aulus lesen die Schilder in der Fundkiste. Übersetze ins Deutsche."
+        task: "Übersetze ins Deutsche, was Lucia und Aulus über die Fundstücke sagen."
         languages: { source: de, target: la }
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
           - target: Aulus equum amīcī videt.
-            source: "Aulus sieht (das|ein) Pferd (des|eines) Freundes."
-            accepted: ["Aulus sieht des Freundes Pferd."]
+            source: "Aulus sieht (das|ein) Pferd (des|eines|seines) Freundes."
+            accepted: ["Aulus sieht des Freundes Pferd.", "Das Pferd des Freundes sieht Aulus."]
             mistakes:
               - answer: Aulus sieht das Pferd und den Freund.
-                message: "amīcī ist kein Akkusativ. Welche Frage beantwortet es: Wen oder was? Oder Wessen …?"
+                message: "Ein Akkusativ der o-Deklination endet auf -um (servum). Welche Frage beantwortet ein Wort auf -ī, das an einem Nomen hängt?"
+              - answer: Aulus sieht das Pferd der Freunde.
+                message: "Der Gen. Pl. der o-Deklination endet auf -ōrum (dominōrum). Ist das Wort hier Singular oder Plural?"
+              - answer: Aulus sieht das Pferd vom Freund.
+                message: "„vom Freund“ sagt man im Alltag. In der Übersetzung zeigst du den Genitiv mit „des …“: Wessen Pferd?"
               - answer: Aulus sieht die Pferde der Freunde.
                 message: "equum endet auf -um: Wie viele Pferde sind es? Und ist amīcī hier Plural?"
           - target: Lūcia et Aulus librum mercātōris quaerunt.
             source: "Lucia und Aulus suchen (das|ein) Buch (des|eines) Händlers."
+            accepted: ["Lucia und Aulus suchen des Händlers Buch.", "Das Buch des Händlers suchen Lucia und Aulus."]
             mistakes:
               - answer: Lucia und Aulus suchen das Buch für den Händler.
-                message: "„Für wen?“ ist eine andere Karte. Die Endung -is antwortet hier auf welche Frage?"
+                message: "Für „für den Händler“ bräuchte es einen anderen Fall. Die Endung -is antwortet hier auf welche Frage?"
+              - answer: Lucia und Aulus suchen die Bücher der Händler.
+                message: "librum endet auf -um, mercātōris auf -is: Beides ist Singular, so wie servum und patris. Wie viele Bücher und Händler sind es?"
+              - answer: Lucia und Aulus suchen das Buch vom Händler.
+                message: "„vom Händler“ sagt man im Alltag. In der Übersetzung zeigst du den Genitiv mit „des …“: Wessen Buch?"
         explanation: "amīcī und mercātōris stehen im Genitiv und hängen an equum und librum: „des Freundes“, „des Händlers“."
       - type: text
         text: >-

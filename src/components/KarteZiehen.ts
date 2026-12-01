@@ -47,8 +47,6 @@ export interface Texte {
   tastatur: string;
   /** The message when the learner checks before choosing both. */
   ohne: string;
-  /** The label before the translation shown when right. */
-  deutsch: string;
   /** The beginning of a message for a wrong case or card, with {wort}. */
   schau: string;
 }

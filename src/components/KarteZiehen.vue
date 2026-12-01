@@ -43,7 +43,6 @@ const props = defineProps<{
     offen: string;
     tastatur: string;
     ohne: string;
-    deutsch: string;
     schau: string;
   };
   /** The task number, which the explainer gives. */
@@ -159,7 +158,6 @@ const gezogen = computed(() => props.karten.find((k) => k.id === task.value.kart
       <p class="karte-ziehen-gross">
         <strong>{{ gezogen.name }}</strong> · <em>{{ gezogen.frage }}</em> · → {{ gezogen.muster }}
       </p>
-      <p>{{ texte.deutsch }} {{ task.deutsch }}</p>
     </div>
   </div>
 </template>
@@ -242,8 +240,8 @@ const gezogen = computed(() => props.karten.find((k) => k.id === task.value.kart
 
 .karte-ziehen-lade:has(input:focus-visible),
 .karte-ziehen-karte:has(input:focus-visible) {
-  outline: 3px solid var(--page-accent);
-  outline-offset: 2px;
+  outline: 3px dashed var(--page-text);
+  outline-offset: 3px;
 }
 
 .karte-ziehen-punkt {

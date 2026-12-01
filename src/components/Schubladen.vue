@@ -115,17 +115,6 @@ const mitBekannt = computed(() => props.karten.some((k) => bekannt(k)));
   font-weight: 700;
 }
 
-.schubladen-griff::before {
-  content: "";
-  display: inline-block;
-  width: 1.2rem;
-  height: 0.35rem;
-  margin-right: 0.4rem;
-  border-radius: 0.2rem;
-  background: var(--page-muted);
-  vertical-align: middle;
-}
-
 .schubladen-leer {
   color: var(--page-muted);
   font-style: italic;

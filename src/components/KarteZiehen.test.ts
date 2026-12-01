@@ -47,7 +47,6 @@ const texte: Props["texte"] = {
   offen: "offen",
   tastatur: "Tab, Pfeiltasten",
   ohne: "Wähle Schublade und Karte.",
-  deutsch: "Deutsch:",
   schau: "Schau noch einmal auf „{wort}“.",
 };
 const a: Aufgabe = {

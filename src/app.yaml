@@ -8,4 +8,5 @@ intro: >-
   Aufgabe, die Frage dazu und wie du übersetzt. Die Beispiele spielen in einer Schreibstube am Forum in Rom. Die
   Personen und ihre Geschichte sind erfunden. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
+tasks: { start: first }
 chapters: [kasus]

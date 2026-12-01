@@ -30,7 +30,7 @@
   stufe: 1
   name: Besitzer (Attribut)
   frage: Wessen …?
-  muster: "… des, der … (hinter dem Bezugswort)"
+  muster: "„… des, der …“ (im Deutschen meist hinter dem Bezugswort)"
   beispiel: vīlla dominī
   uebersetzung: das Landhaus des Herrn
 - id: dat-besitzer
@@ -48,7 +48,7 @@
   frage: Wozu?
   muster: "„zum, zur …“ oder „als …“"
   beispiel: Mūrī praesidiō sunt.
-  uebersetzung: Die Mauern dienen zum Schutz.
+  uebersetzung: Die Mauern dienen zum Schutz (sind zum Schutz da).
 - id: dat-vorteil
   fall: dat
   stufe: 2
@@ -62,7 +62,7 @@
   stufe: 3
   name: Präposition mit Akkusativ
   frage: Wohin? Wann? Wodurch?
-  muster: "ad zu, an · per durch · post nach, hinter · ante vor · contrā gegen · prope nahe bei"
+  muster: "ad zu, an, bei · per durch · post nach, hinter · ante vor · contrā gegen · prope nahe bei"
   beispiel: ad forum
   uebersetzung: zum Marktplatz
 - id: akk-in
@@ -103,8 +103,8 @@
   name: Grund
   frage: Weshalb?
   muster: "„vor“, „aus“ oder „wegen“"
-  beispiel: Īrā clāmat.
-  uebersetzung: Er schreit vor Zorn.
+  beispiel: Gaudiō rīdet.
+  uebersetzung: Er lacht vor Freude.
 - id: abl-trennung
   fall: abl
   stufe: 4
@@ -118,14 +118,14 @@
   stufe: 4
   name: Ort
   frage: Wo?
-  muster: "„zu“, „auf“ (nur feste Wendungen)"
-  beispiel: terrā marīque
+  muster: "„zu“, „auf“ (in diesem Kapitel nur feste Wendungen)"
+  beispiel: "terrā marīque (-que: und)"
   uebersetzung: zu Land und zu Wasser
 - id: abl-zeit
   fall: abl
   stufe: 4
   name: Zeit
   frage: Wann?
-  muster: "„in“, „an“, „im“"
-  beispiel: eō annō
-  uebersetzung: in diesem Jahr
+  muster: "„im“, „in“, „an“ oder „bei“"
+  beispiel: hieme
+  uebersetzung: im Winter

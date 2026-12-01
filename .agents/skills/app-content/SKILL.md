@@ -136,7 +136,9 @@ Baustein `KarteZiehen` (`src/components/KarteZiehen.vue`, Logik `KarteZiehen.ts`
   `message`), `regel`, `deutsch`), `texte`, `seed`, `checked`.
 - Schritt 1: Radiogruppe der Fälle, die bis `bis` Karten haben („Schublade öffnen“). Schritt 2: Radiogruppe der Karten
   dieser Schublade bis `bis` (Name und Frage). Auswahl mit „●“ und Rahmen, Stand per `aria-live="polite"` ohne
-  Urteil. Nach „Prüfen“ (checked) und richtiger Antwort: die Karte mit Muster und die Übersetzung `deutsch`.
+  Urteil. Nach „Prüfen“ (checked) und richtiger Antwort: die gezogene Karte mit Frage und Muster (die Übersetzung
+  `deutsch` steht in der Lösung, nicht doppelt). Fokus (gestrichelter Rahmen in Textfarbe) sieht anders aus als die
+  Auswahl (dicker Rahmen in Akzentfarbe). `tasks: { start: first }` in `app.yaml`: jede Übung beginnt bei Aufgabe 1.
 - `check`: Fall und Karte richtig. `reason`: die Meldung aus `falsch` zur gewählten Karte, bei falschem Fall sonst die
   zum gewählten Fall, sonst `regel`; davor „Schau noch einmal auf „…“.“ Nie die Lösung vor „Prüfen“. Karten-ids
   beginnen mit der Fall-id (`gen-besitzer`): `wrong` leitet daraus den Fall ab.
@@ -188,7 +190,7 @@ Theater; gladius, gladiī m. Schwert; terra, terrae f. Land, Erde; annus, annī 
 Stein, Fels; pecūnia, pecūniae f. Geld; praesidium, praesidiī n. Schutz; vīta, vītae f. Leben; schola, scholae f.
 Schule; īnsula, īnsulae f. Insel; nāvis, nāvis f. Schiff; lūx, lūcis f. Licht (prīmā lūce „bei Tagesanbruch“, mit
 Glosse); metus, metūs m. Furcht (metū „aus Furcht“, mit Glosse); ūsus, ūsūs m. Nutzen (ūsuī esse „nützlich sein“, mit
-Glosse); mare, maris n. Meer (terrā marīque „zu Land und zu Wasser“, als feste Wendung); hiems, hiemis f. Winter;
+Glosse); mare, maris n. Meer (terrā marīque „zu Land und zu Wasser“, als feste Wendung, -que „und“ glossiert); hiems, hiemis f. Winter;
 aestās, aestātis f. Sommer; pugnāre kämpfen; līberāre befreien; expellere vertreiben; tacēre schweigen; scrībere
 schreiben; legere lesen; mittere schicken; Präpositionen: ad (+ Akk.) zu, an, bei; in (+ Akk.) in (… hinein), nach,
 auf; in (+ Abl.) in, auf, an; per (+ Akk.) durch; post (+ Akk.) nach, hinter; ante (+ Akk.) vor; contrā (+ Akk.)
@@ -225,4 +227,16 @@ Aus den Schwester-Apps übernommen:
 - Jedes lateinische Wort, auch in Merke und Rückmeldungen, steht im Wortblock der Seite oder einer früheren Seite (#532).
 - Mehrdeutige Formen (puerī, nautae, puellae) nie mit nur einer Lesart erklären (#532).
 
-Aus dieser App: noch keine.
+Aus dieser App (Fachprüfung der Musterseite):
+
+- Ein Genitiv kann im Lateinischen vor oder hinter dem Bezugswort stehen: „steht hinter“ nur fürs Deutsche sagen.
+  Zwei Nomen auf -ae nebeneinander (Amīcae puellae) haben zwei Lesarten: das Prädikat im Singular und ein Akkusativ als
+  Bezugswort machen sie eindeutig.
+- Verben, bei denen ein Dativ des Vorteils natürlich ist (quaerere „für jemanden suchen“), nie mit einem Genitiv auf
+  -ae/-ī in einer Genitiv-Aufgabe; spätere Karten dürfen frühere Meldungen nicht widerlegen.
+- „-ae/-ī kann … sein“ immer mit der Deklination (in der 3. Deklination ist -ī Dativ).
+- `regel` nennt nie die Frage der richtigen Karte; sie fragt nach dem Weg dorthin.
+- Rückmeldungen nennen Verben in der Form, die im Wortblock steht (dat „er, sie gibt“), nicht im Infinitiv, solange
+  die Seite keinen Infinitiv einführt (Lernenden-Check).
+- Ein Bildwort hat genau einen Namen („Funktionskarte“/„Karte“, nie „Merkkarte“) (Lernenden-Check).
+- Jedes Wort im Kartenbeispiel hat in der App eine Bedeutung (clāmāre heißt „rufen“, nicht „schreien“); -que glossieren.

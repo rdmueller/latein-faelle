@@ -325,7 +325,7 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Muster: Bausteine Schubladen und KarteZiehen (Logik, Tests, Tastatur, aria-live, 360 px), Daten karten.yaml, Recap das-brauchst-du und Seite genitiv-attribut komplett; zeigt den Schrank mit der ersten Genitiv-Karte
+- [x] Muster: Bausteine Schubladen und KarteZiehen (Logik, Tests, Tastatur, aria-live, 360 px), Daten karten.yaml, Recap das-brauchst-du und Seite genitiv-attribut komplett; zeigt den Schrank mit der ersten Genitiv-Karte
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
