@@ -155,6 +155,10 @@ blocks:
             source: er, sie, es erschreckt
           - target: amat
             source: er, sie, es liebt
+          - target: īra
+            source: der Zorn
+            forms: [īrae]
+            gender: f
           - target: habeō, habent
             source: ich habe, sie haben
           - target: nāvigāvit
@@ -222,7 +226,7 @@ blocks:
               karte: abl-grund
               falsch:
                 - wahl: gen
-                  message: "Der Genitiv der u-Deklination endet auf -ūs (metūs). Welchen Fall zeigt -ū?"
+                  message: "Der Genitiv der u-Deklination endet auf -ūs (manūs). Welchen Fall zeigt -ū?"
                 - wahl: abl-mittel
                   message: "Furcht ist kein Werkzeug (sagittā: mit dem Pfeil). Was sagt ein Gefühl, das jemanden fliehen lässt?"
               regel: "metū ist ein Ablativ ohne Präposition. Welche Karte aus Kapitel 1 passt zu einem Gefühl?"
@@ -234,7 +238,7 @@ blocks:
               karte: abl-mittel
               falsch:
                 - wahl: gen
-                  message: "Der Genitiv der 3. Deklination endet auf -is (nāvis). Welchen Fall zeigt -e?"
+                  message: "Der Genitiv der 3. Deklination endet auf -is (patris). Welchen Fall zeigt -e?"
                 - wahl: abl-ort
                   message: "Ort ohne Präposition gibt es nur in festen Wendungen. Ist das Schiff ein Ort, oder benutzt Gaius es?"
               regel: "nāve ist ein Ablativ ohne Präposition. Was tut Gaius mit dem Schiff?"
@@ -253,6 +257,18 @@ blocks:
                   message: "-is kann in der 3. Deklination Nom. Sg. oder Gen. Sg. sein (nāvis). Das Subjekt ist nautae. Woran hängt das Wort?"
               regel: "adventus nennt eine Handlung. Tut der Genitiv sie, oder trifft sie ihn?"
               deutsch: Die Seeleute erwarten die Ankunft des Schiffes.
+            - vor: Īra
+              markiert: Gāiī
+              nach: nautās terret.
+              fall: gen
+              karte: gen-handelnder
+              falsch:
+                - wahl: gen-ziel
+                  message: "Ein Gefühl kann auch dem gehören, der es fühlt (amor patris: der Vater liebt). Wer ist hier zornig, Gaius oder die Seeleute?"
+                - wahl: gen-besitzer
+                  message: "īra nennt ein Gefühl, kein Ding. Welche Karten passen zu einem Gefühl?"
+              regel: "īra (Zorn) ist ein Gefühl. Wer hat es: Gaius, oder richtet es sich auf ihn?"
+              deutsch: Der Zorn des Gaius erschreckt die Seeleute.
             - vor: Pars
               markiert: mīlitum
               nach: fugit.
@@ -369,15 +385,16 @@ blocks:
         form: { punctuation: ok, case: ok }
         items:
           - target: In Graeciā pars nautārum nōs relīquit.
-            source: "In Griechenland (hat|haben) uns ein Teil der (Seeleute|Matrosen) verlassen."
+            source: "In Griechenland (hat|haben) uns ein Teil der Seeleute verlassen."
             accepted:
-              [
-                "In Griechenland verließ uns ein Teil der Seeleute.",
-                "In Griechenland (hat|haben) ein Teil der Seeleute uns verlassen.",
-                "Uns (hat|haben) in Griechenland ein Teil der Seeleute verlassen.",
-                "Ein Teil der Seeleute (hat|haben) uns in Griechenland verlassen.",
-                "Ein Teil der Seeleute verließ uns in Griechenland.",
-              ]
+              - "In Griechenland verließ uns ein Teil der Seeleute."
+              - "In Griechenland hat ein Teil der Seeleute uns verlassen."
+              - "In Griechenland haben ein Teil der Seeleute uns verlassen."
+              - "Uns hat in Griechenland ein Teil der Seeleute verlassen."
+              - "Uns haben in Griechenland ein Teil der Seeleute verlassen."
+              - "Ein Teil der Seeleute hat uns in Griechenland verlassen."
+              - "Ein Teil der Seeleute haben uns in Griechenland verlassen."
+              - "Ein Teil der Seeleute verließ uns in Griechenland."
             mistakes:
               - answer: In Griechenland hat uns der Teil der Seeleute verlassen.
                 message: "Latein hat keinen Artikel. Ist ein bestimmter Teil gemeint, den alle schon kennen?"
@@ -386,7 +403,14 @@ blocks:
           - target: Nunc satis pecūniae habeō.
             source: "(Jetzt|Nun) habe ich (genug|ausreichend) Geld."
             accepted:
-              ["Ich habe (jetzt|nun) (genug|ausreichend) Geld.", "(Genug|Ausreichend) Geld habe ich (jetzt|nun)."]
+              - "Ich habe jetzt genug Geld."
+              - "Ich habe jetzt ausreichend Geld."
+              - "Ich habe nun genug Geld."
+              - "Ich habe nun ausreichend Geld."
+              - "Genug Geld habe ich jetzt."
+              - "Genug Geld habe ich nun."
+              - "Ausreichend Geld habe ich jetzt."
+              - "Ausreichend Geld habe ich nun."
             mistakes:
               - answer: Jetzt habe ich genug des Geldes.
                 message: "Nach satis fällt „des“ im Deutschen meist weg. Wie sagst du es natürlich?"

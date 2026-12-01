@@ -70,7 +70,10 @@
   <path d="M370 112 L420 112 L413 124 L377 124 Z" fill="#8a5a2b" stroke="#5a3d22" stroke-width="2"/>
   <path d="M395 112 L395 84" stroke="#5a3d22" stroke-width="2"/>
   <path d="M397 86 L414 108 L397 109 Z" fill="#f2efe6" stroke="#5a3d22" stroke-width="2"/>
+  <path d="M478 180 L452 140" stroke="#333" stroke-width="8" stroke-linecap="round"/>
+  <path d="M478 180 L452 140" stroke="#3a6fd8" stroke-width="5" stroke-linecap="round"/>
   <use href="#gaius" transform="translate(470,92) scale(.9)"/>
-  <use href="#lucia" transform="translate(40,118) scale(.8)"/>
-  <use href="#aulus" transform="translate(130,118) scale(.8)"/>
+  <use href="#flavia" transform="translate(10,96) scale(.88)"/>
+  <use href="#lucia" transform="translate(105,118) scale(.8)"/>
+  <use href="#aulus" transform="translate(190,118) scale(.8)"/>
 </svg>

@@ -326,7 +326,11 @@ blocks:
                 message: "ad mit Akkusativ sagt, wohin jemand geht (ad vīllam: zum Landhaus). Wohin soll der Bote gehen?"
           - target: Nūntius cum epistulā ē forō properat.
             source: "Der Bote eilt mit dem Brief (vom Marktplatz|aus dem Forum|vom Forum|aus dem Marktplatz)."
-            accepted: ["Mit dem Brief eilt der Bote (vom Marktplatz|aus dem Forum|vom Forum|aus dem Marktplatz)."]
+            accepted:
+              - "Mit dem Brief eilt der Bote vom Marktplatz."
+              - "Mit dem Brief eilt der Bote aus dem Forum."
+              - "Mit dem Brief eilt der Bote vom Forum."
+              - "Mit dem Brief eilt der Bote aus dem Marktplatz."
             mistakes:
               - answer: Der Bote eilt mit dem Brief auf den Marktplatz.
                 message: "ē heißt nicht „auf“. Kommt der Bote vom Marktplatz oder geht er hin?"

@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -72,6 +72,21 @@ Kapitel 2 `neue-karten` „Neue Karten für Genitiv und Ablativ“ (7-8), Ordner
   - Stufe 6, Ablativ: „Beschaffenheit“ – „Was für ein …? Wie beschaffen?“ – „von, mit …“, immer mit Adjektiv (vir magnā
     virtūte); „Vergleich“ – „Als wer oder was?“ – „als …“ nach Komparativ (maior patre = größer als der Vater; gleich:
     maior quam pater).
+
+### Prüfungen in Code (was ich behoben habe)
+
+- Musterseite, Fachprüfung: narrat/amat ohne Bedeutung, Merke und Kartenbeispiel nutzten Übungswörter, Lucia war
+  nicht auf der Reise, „größer als alle Schiffe in Ostia“ gestrichen, Varianten.
+- Musterseite, Lernende Kl. 8/9: Legende über den Schrank (alle Seiten), Ähnlichkeit Handelnder/Subjekt erklärt, zwei
+  Ablativ-Sätze in Karte ziehen, Meldungen ohne Kartenfrage, Fallmeldung bei falscher Schublade. Creator: hostium-Meldung
+  mit -ium/-um.
+- Ablativ-Seite, Fachprüfung: „Komparativ davor“ falsch (Ablativ steht meist davor), illī statt -ō, „Person im Dativ bei
+  esse“, zweideutiger Satz mit laudat, Kartenbeispiele in Übungen, Cue ohne Entsprechung im Latein.
+- Kapitel 2, Lernende: `accepted` mit (a|b) wurde nicht expandiert → in allen Seiten ausgeschrieben (auch Kapitel 1);
+  Einheitstricks (Gefühl → Ziel, Adjektiv → Beschaffenheit) mit īra Gāiī und magnīs saxīs aufgebrochen; Flavia im Bild,
+  Gaius zeigt; Hinweis auf die Selbsteinschätzung; Ort-Karte „in dieser App“.
+- Offen gelassen: Die Selbsteinschätzung zieht bei Karte ziehen auch Sätze mit Karten aus Kapitel 1 (Laufzeit wählt aus
+  allen Aufgaben des Blocks); die „Lösung“ zeigt Varianten roh als (hat|haben) (Laufzeit, Tooling-Fund).
 
 ### Didaktik und Fehlvorstellungen
 
@@ -210,9 +225,9 @@ Quelle: Go des Orchestrators (Creator), Nachricht vom 2026-12-01 („creator's w
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
       Creator: Musterseite freigegeben. Die Ablativ-Seite darf diesem Muster folgen.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
 
@@ -223,7 +238,7 @@ Quelle: Go des Orchestrators (Creator), Nachricht vom 2026-12-01 („creator's w
 
 ### Tasks
 
-- [ ] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
+- [x] If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
 - [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.

@@ -58,7 +58,7 @@ Kapitel 2 `neue-karten` „Neue Karten für Genitiv und Ablativ“ (7-8), Seiten
 Kein Recap: beide `requires` (genitiv-attribut, ablativ-funktionen) stehen in Kapitel 1. Der Bauauftrag nannte
 „qualitatis“ beim Genitiv; der Creator hat entschieden: Die Karte gilt (Genitivus qualitatis nur erwähnt, keine Karte).
 Präfixe Kapitel 2: `gen2-`, `abl2-`. Übungen: genitiv-weitere-funktionen `gen2-einstieg`, `gen2-mengen` (matching),
-`gen2-karte` (11 Sätze, bis 5, auch zwei Ablative), `gen2-alle` (multiple-choice), `gen2-wahr`, `gen2-uebersetzen`.
+`gen2-karte` (12 Sätze, bis 5, auch zwei Ablative), `gen2-alle` (multiple-choice), `gen2-wahr`, `gen2-uebersetzen`.
 ablativ-weitere-funktionen: `abl2-einstieg`, `abl2-karte` (8 Sätze, bis 6), `abl2-luecke` (choice: Ablativ oder quam +
 Nominativ), `abl2-bilden` (write: monte / mōns), `abl2-uebersetzen`; danach `rueckblick` mit dem ganzen Schrank
 (`bis: 6`, `neu: 0`). Selbsteinschätzung Kapitel 2 in `src/neue-karten/chapter.yaml` (je 2 Übungen pro Seite).
@@ -113,9 +113,9 @@ Präpositionen (apud, inter, sub …).
   Präposition mit Ablativ, in mit Ablativ, Mittel, Grund, Trennung, Ort, Zeit.
 - Fragen (immer genau so): Subjekt „Wer oder was?“, Akk.-Objekt „Wen oder was?“, Dat.-Objekt „Wem?“, Gen. Besitzer
   „Wessen …?“, Handelnder „Wer tut oder fühlt es?“, Ziel „Wen oder was trifft es?“, Teil vom Ganzen „Wovon ein
-  Teil?“, Dat. Besitzer „Wer hat …?“, Zweck „Wozu?“, Vorteil „Für wen? Wofür?“, Präpositionen mit Akk. „Wohin? Wo?
+  Teil?“, Beschaffenheit „Was für ein …? Wie beschaffen?“, Vergleich „Als wer oder was?“, Dat. Besitzer „Wer hat …?“, Zweck „Wozu?“, Vorteil „Für wen? Wofür?“, Präpositionen mit Akk. „Wohin? Wo?
   Wann? Wodurch?“, in mit Akk. „Wohin?“, Präpositionen mit Abl. „Woher? Mit wem? Wovon?“, in mit Abl. „Wo?“, Mittel „Womit?
-  Wodurch?“, Grund „Weshalb?“, Trennung „Woher? Wovon?“, Ort „Wo?“, Zeit „Wann?“.
+  Wodurch?“, Grund „Weshalb? Warum?“, Trennung „Woher? Wovon?“, Ort „Wo?“, Zeit „Wann?“.
 - Übersetzungen: nie nur eine deutsche Präposition, wo mehrere gleichwertig sind (mit/durch, aus/vor, von/aus);
   Übungen akzeptieren alle.
 - Makrons auf allen lateinischen Wörtern (nach Wiktionary). Ausnahmen wie in #530: ego, mihi, tibi, sibi ohne Länge
@@ -287,6 +287,12 @@ Aus dieser App (Fachprüfung der Musterseite):
 - Ein Bildwort hat genau einen Namen („Funktionskarte“/„Karte“, nie „Merkkarte“) (Lernenden-Check).
 - Eine Regel „Dativ bei esse = Besitzer“ widerlegt die Karte Zweck (praesidiō/ūsuī esse): „Person im Dativ bei
   esse“ sagen. Zwei Nomen auf -ēs (Nom./Akk. Pl.) in einem Satz haben zwei Lesarten (Fachprüfung Seiten 2–4).
+- `accepted` kennt keine Varianten `(a|b)`: Jede Fassung ausschreiben; nur `source`/`target` expandieren Klammern
+  (Lernenden-Check Kapitel 2; in Kapitel 1 und 2 nachgezogen).
+- Kein Einheitstrick in Karte ziehen: auch ein Gefühl als Handelnder (īra Gāiī) und ein Mittel mit Adjektiv (magnīs saxīs),
+  sonst gilt „Gefühl → Ziel“ und „Adjektiv → Beschaffenheit“.
+- Der Ablativ des Vergleichs steht meist vor dem Komparativ: nie „Komparativ davor“ sagen; bei ille ist der Dativ illī,
+  nicht -ō (Fachprüfung Kapitel 2).
 - Kartenbeispiele und Merke-Beispiele kommen in keiner Übung derselben Seite vor (pars mīlitum stand als Karte und als
   Aufgabe; Fachprüfung Kapitel 2).
 - Jedes Wort im Kartenbeispiel hat in der App eine Bedeutung (clāmāre heißt „rufen“, nicht „schreien“); -que glossieren.
