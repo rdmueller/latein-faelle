@@ -1,0 +1,324 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Präpositionen mit Akkusativ und Ablativ
+description: "Karten für die Akkusativ- und die Ablativ-Schublade: Präpositionen nach ihrem Fall unterscheiden und Präpositionalausdrücke übersetzen."
+competencies: [praepositionen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der Bote sucht den Weg
+    blocks:
+      - type: text
+        text: >-
+          Ein Bote (nūntius) steht in der Schreibstube. Er soll einen Brief zum Tempel bringen, kennt aber den Weg nicht.
+          Aulus schreibt ihm eine Wegbeschreibung auf eine Wachstafel.
+
+
+          Nach dieser Seite kannst du Präpositionen mit Akkusativ und mit Ablativ unterscheiden und Wortgruppen mit
+          Präpositionen übersetzen. Auf der Seite davor hat die Dativ-Schublade drei neue Karten bekommen.
+      - type: single-choice
+        id: prae-einstieg
+        text: "Aulus will schreiben: „Geh auf den Marktplatz!“ Welche Wortgruppe braucht er? (forum: Marktplatz)"
+        options:
+          - text: in forō
+            correct: false
+            info: "forō ist Ablativ, wie vīllā in „in vīllā“. Sagt der Ablativ nach in, wohin jemand geht?"
+          - text: in forum
+            correct: true
+            info: "forum ist hier Akkusativ. in mit Akkusativ antwortet auf „Wohin?“."
+          - text: ē forō
+            correct: false
+            info: "ē heißt „aus“, wie in „ē vīllā“ (aus dem Landhaus). Will der Bote aus dem Marktplatz heraus?"
+        explanation: "Der Bote soll irgendwohin gehen: Wohin? Auf den Marktplatz. Dafür steht in mit dem Akkusativ."
+  - type: section
+    id: schrank
+    title: Karten für zwei Schubladen
+    blocks:
+      - type: text
+        text: >-
+          Eine **Präposition** (Verhältniswort) steht vor einem Nomen und bestimmt seinen Fall. Präposition und Nomen
+          sind zusammen ein Baustein, meist eine adverbiale Bestimmung: Sie sagen, wo, wohin, wann oder wie etwas
+          geschieht. Manche Präpositionen verlangen den Akkusativ, andere den Ablativ. Darum bekommen jetzt zwei
+          Schubladen Karten.
+      - type: vue-component
+        component: Schubladen
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 3
+          neu: 3
+          texte:
+            titel: Schrank der Fälle
+            leer: noch leer
+            neu: neu
+            legendeBekannt: "gestrichelt, grau: kennst du aus „Sätze bauen und zerlegen“"
+            legendeNeu: "dicker Rahmen: neu auf dieser Seite"
+        nojs: >-
+          Der Schrank der Fälle. Akkusativ, neu: Präposition mit Akkusativ (ad zu, an, bei; per durch; post nach,
+          hinter; ante vor; contrā gegen; prope nahe bei; Beispiel ad forum – zum Marktplatz) und in mit Akkusativ
+          („Wohin?“, in vīllam – in das Landhaus). Ablativ, neu: Präposition mit Ablativ (ā/ab von; cum mit; dē von …
+          herab, über; ē/ex aus; sine ohne; prō vor, für; Beispiel cum amīcō – mit dem Freund) und in mit Ablativ („Wo?“,
+          in vīllā – im Landhaus). Dazu die Karten von Nominativ, Genitiv und Dativ.
+      - type: table
+        caption: Präpositionen mit Akkusativ
+        header: [Präposition, Bedeutung]
+        rows:
+          - [ad, "zu, an, bei"]
+          - [per, durch]
+          - [post, "nach, hinter"]
+          - [ante, vor]
+          - [contrā, gegen]
+          - [prope, nahe bei]
+          - ["in (Wohin?)", "in (… hinein), nach, auf"]
+      - type: table
+        caption: Präpositionen mit Ablativ
+        header: [Präposition, Bedeutung]
+        rows:
+          - ["ā, ab", von]
+          - [cum, mit]
+          - [dē, "von … herab, über"]
+          - ["ē, ex", aus]
+          - [sine, ohne]
+          - [prō, "vor, für"]
+          - ["in (Wo?)", "in, auf, an"]
+      - type: text
+        text: >-
+          ā und ē stehen nur vor Konsonanten, ab und ex vor Vokalen und oft auch vor Konsonanten. post und ante können einen Ort oder eine Zeit
+          meinen: post vīllam „hinter dem Landhaus“, post hiemem „nach dem Winter“.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              in hat zwei Karten. Mit Akkusativ fragst du „Wohin?“ (in vīllam: in das Landhaus hinein), mit Ablativ
+              „Wo?“ (in vīllā: im Landhaus). Achte auf die Endung des Nomens.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: v wie w (via wie „wia“), ae wie „ai“ (silvae wie „silwai“), qu wie kw."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: nūntius
+            source: der Bote
+            forms: [nūntiī]
+            gender: m
+          - target: forum
+            source: der Marktplatz
+            forms: [forī]
+            gender: n
+          - target: templum
+            source: der Tempel
+            forms: [templī]
+            gender: n
+          - target: via
+            source: der Weg, die Straße
+            forms: [viae]
+            gender: f
+          - target: silva
+            source: der Wald
+            forms: [silvae]
+            gender: f
+          - target: porta
+            source: das Tor
+            forms: [portae]
+            gender: f
+          - target: properat
+            source: er, sie eilt
+          - target: ambulat; ambulā!
+            source: er, sie geht; geh!
+          - target: venit
+            source: er, sie kommt
+          - target: habitat
+            source: er, sie wohnt
+          - target: exspectat
+            source: er, sie wartet
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: prae-ablativ
+        text: Welche Präpositionen verlangen den Ablativ? Kreuze alle an.
+        options:
+          - text: ad
+            correct: false
+            info: "ad steht mit dem Akkusativ: ad forum „zum Marktplatz“."
+          - text: sine
+            correct: true
+            info: "sine „ohne“ steht mit dem Ablativ."
+          - text: per
+            correct: false
+            info: "per „durch“ steht mit dem Akkusativ."
+          - text: ē
+            correct: true
+            info: "ē, ex „aus“ steht mit dem Ablativ."
+          - text: cum
+            correct: true
+            info: "cum „mit“ steht mit dem Ablativ."
+          - text: post
+            correct: false
+            info: "post „nach, hinter“ steht mit dem Akkusativ."
+        explanation: "Mit Ablativ: ā/ab, cum, dē, ē/ex, sine, prō und in auf die Frage „Wo?“."
+      - type: vue-component
+        component: KarteZiehen
+        id: prae-karte
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 3
+          texte:
+            schublade: "1. Öffne die Schublade: In welchem Fall steht „{wort}“ hier?"
+            karte: "2. Zieh die Karte: Welche Aufgabe hat „{wort}“ im Satz?"
+            zuerst: Öffne zuerst eine Schublade.
+            stand: "Gewählt: Schublade {fall}, Karte {karte}"
+            offen: noch keine
+            tastatur: "Tastatur: Tab springt zur nächsten Gruppe, die Pfeiltasten wählen."
+            ohne: "Wähle in beiden Schritten: eine Schublade und eine Karte daraus."
+            schau: "Schau noch einmal auf „{wort}“."
+          tasks:
+            - vor: Nūntius
+              markiert: in forum
+              nach: properat.
+              fall: akk
+              karte: akk-in
+              falsch:
+                - wahl: abl
+                  message: "Der Ablativ der o-Deklination endet auf -ō (in vīllā, in hortō). Welchen Fall zeigt -um?"
+                - wahl: akk-praeposition
+                  message: "in hat eigene Karten. Welche Frage stellt in mit dem Akkusativ?"
+              regel: "Achte auf die Endung nach in. Fragst du dann „Wo?“ oder „Wohin?“?"
+              deutsch: Der Bote eilt auf den Marktplatz.
+            - vor: Servī
+              markiert: in forō
+              nach: labōrant.
+              fall: abl
+              karte: abl-in
+              falsch:
+                - wahl: dat
+                  message: "-ō kann in der o-Deklination Dativ oder Ablativ sein. Welchen Fall verlangt die Präposition davor?"
+                - wahl: akk
+                  message: "Der Akkusativ der o-Deklination endet auf -um (in hortum). Welchen Fall zeigt -ō nach in?"
+              regel: "Nach in entscheidet die Endung. Fragst du dann „Wo?“ oder „Wohin?“?"
+              deutsch: Die Sklaven arbeiten auf dem Marktplatz.
+            - vor: Aulus
+              markiert: cum amīcō
+              nach: venit.
+              fall: abl
+              karte: abl-praeposition
+              falsch:
+                - wahl: dat
+                  message: "-ō kann in der o-Deklination Dativ oder Ablativ sein. Welchen Fall verlangt cum?"
+              regel: "Welchen Fall verlangt cum? Sieh in der Tabelle nach."
+              deutsch: Aulus kommt mit dem Freund.
+            - vor: ""
+              markiert: Ante templum
+              nach: nūntius exspectat.
+              fall: akk
+              karte: akk-praeposition
+              falsch:
+                - wahl: nom
+                  message: "Nach einer Präposition steht nie der Nominativ. Welchen Fall verlangt ante?"
+                - wahl: akk-objekt
+                  message: "Ein Akkusativobjekt steht ohne Präposition. Was ändert die Präposition davor?"
+              regel: "Welchen Fall verlangt ante? Sieh in der Tabelle nach."
+              deutsch: Vor dem Tempel wartet der Bote.
+            - vor: Lūcia
+              markiert: amīcō
+              nach: viam mōnstrat.
+              fall: dat
+              karte: dat-objekt
+              falsch:
+                - wahl: abl
+                  message: "Einen Ablativ ohne Präposition gibt es erst auf der nächsten Seite. Steht hier eine Präposition?"
+              regel: "Hier steht keine Präposition. Wem zeigt Lucia den Weg?"
+              deutsch: Lucia zeigt dem Freund den Weg.
+            - vor: Nūntius
+              markiert: ē silvā
+              nach: venit.
+              fall: abl
+              karte: abl-praeposition
+              falsch:
+                - wahl: nom
+                  message: "Nach einer Präposition steht nie der Nominativ. Welchen Fall verlangt ē?"
+              regel: "Welchen Fall verlangt ē? Sieh in der Tabelle nach."
+              deutsch: Der Bote kommt aus dem Wald.
+            - vor: Flāvia
+              markiert: prope portam
+              nach: habitat.
+              fall: akk
+              karte: akk-praeposition
+              falsch:
+                - wahl: abl
+                  message: "Der Ablativ der a-Deklination endet auf -ā (in vīllā). Welchen Fall zeigt -am?"
+                - wahl: abl-in
+                  message: "Hier steht nicht in, sondern eine andere Präposition. Welchen Fall verlangt sie?"
+              regel: "Welchen Fall verlangt prope? Sieh in der Tabelle nach."
+              deutsch: Flavia wohnt nahe beim Tor.
+        examples:
+          accepted:
+            - answer: { fall: akk, karte: akk-in }
+              seed: 1
+            - answer: { fall: abl, karte: abl-in }
+              seed: 2
+          rejected:
+            - answer: { fall: abl, karte: abl-in }
+              seed: 1
+            - answer: { fall: akk, karte: akk-in }
+              seed: 2
+      - type: language-task
+        id: prae-luecke
+        task: Wähle die passende Form für die Lücke.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Der Bote eilt in den Tempel.
+            target: "Nūntius in [templum] properat."
+            distractors: [[templō, templī]]
+            mistakes:
+              - answer: templō
+                message: "in mit Ablativ sagt „wo“ (in hortō: im Garten). Fragst du hier „Wo?“ oder „Wohin?“?"
+          - source: Der Bote wartet im Tempel.
+            target: "Nūntius in [templō] exspectat."
+            distractors: [[templum, templī]]
+            mistakes:
+              - answer: templum
+                message: "in mit Akkusativ sagt „wohin“ (in hortum: in den Garten). Fragst du hier „Wo?“ oder „Wohin?“?"
+          - source: Lucia geht ohne den Bruder.
+            target: "Lūcia sine [frātre] ambulat."
+            distractors: [[frātrem, frātrī]]
+            mistakes:
+              - answer: frātrem
+                message: "Nicht jede Präposition verlangt den Akkusativ. Welchen Fall verlangt sine?"
+        explanation: "in mit Akkusativ: Wohin? In mit Ablativ: Wo? sine verlangt den Ablativ."
+      - type: true-false
+        id: prae-wahr
+        text: "Stimmt das? In „Aulus post templum exspectat.“ heißt post „nach“ in der Zeit."
+        answer: false
+        hint: "Ein Tempel ist ein Ort, keine Zeit. Was heißt post bei einem Ort?"
+        explanation: "Bei einem Ort heißt post „hinter“: Aulus wartet hinter dem Tempel."
+      - type: language-task
+        id: prae-uebersetzen
+        task: "Aulus' Wegbeschreibung für den Boten. Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Ambulā per forum ad templum!
+            source: "(Geh|Gehe) (durch|über) (den Marktplatz|das Forum) (zum|bis zum) Tempel!"
+            mistakes:
+              - answer: Geh durch den Marktplatz im Tempel!
+                message: "ad mit Akkusativ sagt, wohin jemand geht (ad vīllam: zum Landhaus). Wohin soll der Bote gehen?"
+          - target: Nūntius cum Aulō ē forō properat.
+            source: "Der Bote eilt mit Aulus (vom Marktplatz|aus dem Forum|vom Forum|aus dem Marktplatz)."
+            accepted: ["Mit Aulus eilt der Bote (vom Marktplatz|aus dem Forum|vom Forum)."]
+            mistakes:
+              - answer: Der Bote eilt mit Aulus auf den Marktplatz.
+                message: "ē heißt nicht „auf“. Kommt der Bote vom Marktplatz oder geht er hin?"
+        explanation: "per forum „durch den Marktplatz“, ad templum „zum Tempel“, ē forō „vom Marktplatz“ (aus ihm heraus)."
+      - type: text
+        text: >-
+          Der Bote findet den Tempel. Am Abend kommt ein Brief von Onkel Gaius, dem Bruder der Mutter von Lucia und Aulus. Er war lange auf Reisen.
+          Auf der nächsten Seite bekommt die Ablativ-Schublade Karten für den Ablativ ohne Präposition.

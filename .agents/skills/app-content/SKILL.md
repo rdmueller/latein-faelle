@@ -69,7 +69,7 @@ Präpositionen (apud, inter, sub …).
   - genitiv-attribut: Die Fundkiste der Schreibstube; Lucia und Aulus finden heraus, wem was gehört.
   - dativ-weitere-funktionen: Der Brief einer Kundin (Cornelia, Bäuerin vor der Stadt), die beschreibt, was sie hat.
   - praepositionen: Ein Bote (nūntius) braucht eine Wegbeschreibung durch die Stadt.
-  - ablativ-funktionen: Ein Brief von Onkel Gaius (Flavias Bruder, Händler), der von seiner Reise erzählt.
+  - ablativ-funktionen: Ein Brief von Onkel Gaius (Bruder der Mutter von Lucia und Aulus, Händler), der von seiner Reise erzählt.
   Im deutschen Text deutsche Namen ohne Makron (Lucia, Aulus, Flavia, Gaius, Cornelia), im Latein Lūcia, Aulus,
   Flāvia. Lucia und Aulus haben keine Kinder; Flavia ist ihre Tante (amita).
 
@@ -181,7 +181,7 @@ labōrāre arbeiten; habēre haben; vidēre sehen; quaerere suchen; dare geben; 
 exspectāre warten auf, erwarten; intrāre betreten. et und; nōn nicht.
 Pronomen aus #530 Kap. 1: mihi mir; tibi dir; nōbīs uns; vōbīs euch; eī ihm, ihr.
 
-Neu, in Wiktionary geprüft: Lūcia; Aulus; Flāvia; amita, amitae f. Tante; stilus, stilī m. Griffel (Schreibstift);
+Neu, in Wiktionary geprüft: ambulāre gehen; properāre eilen; habitāre wohnen; venīre kommen (venit); Lūcia; Aulus; Flāvia; amita, amitae f. Tante; stilus, stilī m. Griffel (Schreibstift);
 fīlia, fīliae f. Tochter; fīlius, fīliī m. Sohn; māter, mātris f. Mutter; frāter, frātris m. Bruder; soror, sorōris f.
 Schwester; porta, portae f. Tor; iānua, iānuae f. Tür; nūntius, nūntiī m. Bote; oppidum, oppidī n. Stadt (Kleinstadt);
 silva, silvae f. Wald; mūrus, mūrī m. Mauer; campus, campī m. Feld; aqua, aquae f. Wasser; theātrum, theātrī n.
