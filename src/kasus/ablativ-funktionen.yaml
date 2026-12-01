@@ -15,6 +15,12 @@ blocks:
 
           Nach dieser Seite kannst du einen Ablativ ohne Präposition erkennen und je nach Satz passend übersetzen. Auf
           der Seite davor hast du Präpositionen mit Ablativ kennengelernt; jetzt fehlt die Präposition.
+      - type: figure
+        image: images/szene-reise.svg
+        alt: "Lucia und Aulus mit einem Brief; an der Wand ein Bild mit einem Schiff auf dem Meer"
+        caption: "Lucia und Aulus lesen den Brief von Onkel Gaius. An der Wand hängt ein Bild mit einem Schiff."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: single-choice
         id: abl-einstieg
         text: "Gaius schreibt: „Mercātor nāve venit.“ (nāve: Ablativ von nāvis, Schiff) Wie sagst du das auf Deutsch?"

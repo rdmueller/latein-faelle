@@ -156,8 +156,12 @@ Baustein `KarteZiehen` (`src/components/KarteZiehen.vue`, Logik `KarteZiehen.ts`
   die Karten nebeneinander (bei 360 px untereinander); eine leere Schublade sagt „noch leer“. Graue Karte (gestrichelter
   Rahmen) = bekannt aus #532, neue Karte = dicker Rahmen in Akzentfarbe und das Wort „neu“; beides in der Legende.
   `nojs`: jede Schublade als Liste. Er zeigt nur Erklärbeispiele (die Beispiele der Karten), nie einen Übungssatz.
-- Szenenbilder (eigene Zeichnung, CC-BY-4.0, ohne Schrift; Stil der Vorlage `story-characters.svg`): Lucia, Aulus,
-  Tante Flavia. Je Inhaltsseite eins im `einstieg`. Unten ≥ 50 px frei; sie zeigen nie eine Lösung.
+- Szenenbilder (eigene Zeichnung, CC-BY-4.0, ohne Schrift; Stil der Vorlage `story-characters.svg`), erzeugt mit einem
+  Skript, die Figuren einmal in `defs` und mit `use` gesetzt: Lucia (braune Locken, gelbe Tunika), Aulus (kurze schwarze
+  Haare, grüne Tunika), Tante Flavia (graue Haare mit Knoten, rote Palla), der Bote (braune Tunika, Hut), Flavias
+  Schrank mit fünf Schubladen. Je Inhaltsseite eins im `einstieg`, vor der Einstiegsaufgabe: `szene-fundkiste.svg`
+  (genitiv-attribut), `szene-brief.svg` (dativ), `szene-bote.svg` (praepositionen), `szene-reise.svg` (ablativ).
+  Boden ab y = 262 von 340, darunter nichts (Lizenz-Badge). Sie zeigen nie eine Lösung.
 
 ## Sources
 

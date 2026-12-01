@@ -15,6 +15,12 @@ blocks:
 
           Nach dieser Seite kannst du Präpositionen mit Akkusativ und mit Ablativ unterscheiden und Wortgruppen mit
           Präpositionen übersetzen. Auf der Seite davor hat die Dativ-Schublade drei neue Karten bekommen.
+      - type: figure
+        image: images/szene-bote.svg
+        alt: "Ein Bote mit Hut in der Tür; Aulus mit einer Wachstafel, Lucia daneben"
+        caption: "Ein Bote steht in der Tür. Aulus schreibt ihm den Weg auf eine Wachstafel."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: single-choice
         id: prae-einstieg
         text: "Aulus will schreiben: „Geh auf den Marktplatz!“ Welche Wortgruppe braucht er? (forum: Marktplatz)"

@@ -15,6 +15,12 @@ blocks:
 
           Nach dieser Seite kannst du drei weitere Aufgaben des Dativs erkennen und übersetzen. Auf der Seite davor hat
           die Genitiv-Schublade ihre erste Karte bekommen.
+      - type: figure
+        image: images/szene-brief.svg
+        alt: "Lucia mit einem Brief, Aulus und Tante Flavia; durchs Fenster eine Wiese mit einem Pferd"
+        caption: "Lucia liest Cornelias Brief vor, Aulus hört zu, Tante Flavia sitzt am Schreibtisch."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: single-choice
         id: dat-einstieg
         text: "Cornelia schreibt: „Mihi equus est.“ (mihi: mir) Wie sagst du das auf Deutsch?"

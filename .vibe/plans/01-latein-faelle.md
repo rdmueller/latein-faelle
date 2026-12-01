@@ -334,7 +334,7 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
 - [x] Seite dativ-weitere-funktionen: drei neue Dativ-Karten, Übungen, Wortblock
 - [x] Seite praepositionen: Präpositionskarten in Akk.- und Abl.-Schublade, in + Akk./Abl., Übungen
 - [x] Seite ablativ-funktionen mit Rückblick: fünf Ablativ-Karten ohne Präposition, ganzer Schrank
-- [ ] Szenenbilder der vier Inhaltsseiten (eigene Zeichnung, ohne Schrift, unten 50 px frei)
+- [x] Szenenbilder der vier Inhaltsseiten (eigene Zeichnung, ohne Schrift, unten 50 px frei)
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

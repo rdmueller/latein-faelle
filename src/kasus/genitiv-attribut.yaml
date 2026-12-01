@@ -16,6 +16,12 @@ blocks:
 
           Nach dieser Seite kannst du einen Genitiv erkennen, der sagt, wem etwas gehört, und ihn übersetzen. Auf der
           Seite davor hast du wiederholt, was ein Attribut ist.
+      - type: figure
+        image: images/szene-fundkiste.svg
+        alt: "Lucia, Aulus und Tante Flavia an der Fundkiste der Schreibstube"
+        caption: "Lucia und Aulus räumen die Fundkiste aus, Tante Flavia schaut zu. Hinten steht der Schrank mit fünf Schubladen."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: single-choice
         id: gen-einstieg
         text: "Auf einer Wachstafel aus der Fundkiste steht: „tabula Aulī“. Was bedeutet das?"
