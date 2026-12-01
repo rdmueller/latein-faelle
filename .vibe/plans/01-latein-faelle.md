@@ -385,9 +385,10 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
       "Finding the app".
 - [x] Fill the retrospective.
 - [x] (skipped: Der Creator will den Plan-Commit als eigenen PR von increment/retro-v1 nach main, nicht als Push auf main) Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Eintrag im Fork bereit, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
+- [x] (skipped: Der Plan geht mit dem PR von increment/retro-v1 nach main, nicht als Push auf main) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
@@ -422,7 +423,10 @@ fitness: { account: false, install: false, storage: device, thirdParty: none, ch
 Commit; Checkpoints Recherche+Plan (a, zusammen), Musterseite (b) und Veröffentlichen (c) bestanden. PR #1 vom
 Menschen als Squash-Commit b0a3f73 auf main gemergt; Pages-Lauf erfolgreich, die App ist unter
 https://rdmueller.github.io/latein-faelle/ online (geprüft: HTTP 200, Titel „Was die Fälle leisten“). Den
-Listing-PR in lernapps/apps öffnet der Orchestrator, nicht ich.
+Listing-PR in lernapps/apps öffnet der Mensch (Eintrag im Fork des Orchestrators, Listing-Prüfung bestanden).
+Live geprüft bei 360 px: Startseite, Recap, vier Inhaltsseiten, Selbsteinschätzung und Medienübersicht antworten mit
+200, kein seitliches Scrollen, keine Skriptfehler, alle Bilder geladen. Die App hat ein Kapitel: Die Einschätzung
+steht unter /einschaetzung/ (/kasus/einschaetzung/ gibt es nicht, wie vorgesehen).
 
 ### Creator turns after the plan
 
