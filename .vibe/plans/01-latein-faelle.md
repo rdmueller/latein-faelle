@@ -333,7 +333,7 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
       Creator: Musterseite genitiv-attribut: Ja, freigegeben – mit einer Korrektur (gen-luecke: kein Verb mit Nähe zum Dativ des Vorteils; alle -ae/-ī-Sätze darauf prüfen), dann die übrigen Seiten und Szenenbilder nach diesem Muster.
 - [x] Seite dativ-weitere-funktionen: drei neue Dativ-Karten, Übungen, Wortblock
 - [x] Seite praepositionen: Präpositionskarten in Akk.- und Abl.-Schublade, in + Akk./Abl., Übungen
-- [ ] Seite ablativ-funktionen mit Rückblick: fünf Ablativ-Karten ohne Präposition, ganzer Schrank
+- [x] Seite ablativ-funktionen mit Rückblick: fünf Ablativ-Karten ohne Präposition, ganzer Schrank
 - [ ] Szenenbilder der vier Inhaltsseiten (eigene Zeichnung, ohne Schrift, unten 50 px frei)
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

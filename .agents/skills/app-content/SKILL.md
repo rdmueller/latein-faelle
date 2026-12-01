@@ -191,7 +191,8 @@ Stein, Fels; pecūnia, pecūniae f. Geld; praesidium, praesidiī n. Schutz; vīt
 Schule; īnsula, īnsulae f. Insel; nāvis, nāvis f. Schiff; lūx, lūcis f. Licht (prīmā lūce „bei Tagesanbruch“, mit
 Glosse); metus, metūs m. Furcht (metū „aus Furcht“, mit Glosse); ūsus, ūsūs m. Nutzen (ūsuī esse „nützlich sein“, mit
 Glosse); discere lernen (discimus); agricola, agricolae m. Bauer; parvus klein; multī viele; meus mein; mōnstrāre
-zeigen; Cornēlia; mare, maris n. Meer (terrā marīque „zu Land und zu Wasser“, als feste Wendung, -que „und“ glossiert); hiems, hiemis f. Winter;
+zeigen; Cornēlia; mīles, mīlitis m. Soldat; hostis, hostis m. Feind; dolor, dolōris m. Schmerz; nox, noctis f.
+Nacht (eā nocte „in dieser Nacht“); fugere fliehen; dormīre schlafen; nāvigāre segeln; servāre retten; mare, maris n. Meer (terrā marīque „zu Land und zu Wasser“, als feste Wendung, -que „und“ glossiert); hiems, hiemis f. Winter;
 aestās, aestātis f. Sommer; pugnāre kämpfen; līberāre befreien; expellere vertreiben; tacēre schweigen; scrībere
 schreiben; legere lesen; mittere schicken; Präpositionen: ad (+ Akk.) zu, an, bei; in (+ Akk.) in (… hinein), nach,
 auf; in (+ Abl.) in, auf, an; per (+ Akk.) durch; post (+ Akk.) nach, hinter; ante (+ Akk.) vor; contrā (+ Akk.)
