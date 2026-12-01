@@ -18,14 +18,14 @@ blocks:
       - **Adverbiale Bestimmung:** Ich kann adverbiale Bestimmungen erkennen und sagen, ob sie Ort, Zeit, Art und
         Weise oder Grund angeben.
   - type: table
-    caption: Satzglieder und ihre Fragen
-    header: [Satzglied, Frage]
+    caption: Satzteile und ihre Fragen
+    header: [Satzteil, Frage]
     rows:
       - [Subjekt, Wer oder was?]
       - [Akkusativobjekt, Wen oder was?]
       - [Dativobjekt, Wem?]
       - [adverbiale Bestimmung, "Wo? Wohin? Wann? Wie? Warum?"]
-      - [Attribut, Was für ein …?]
+      - ["Attribut (gehört zu einem Satzglied)", Was für ein …?]
   - type: text
     text: >-
       Ein Beispiel (parva: klein): *Puella parva amīcō in forō epistulam dat.* „Auf dem Marktplatz gibt das kleine Mädchen dem Freund
