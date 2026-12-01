@@ -53,7 +53,7 @@ Bild: Onkel Gaius zeigt auf ein Bild mit einem großen und einem kleinen Schiff;
 
 ### Zwei neue Karten für die Ablativ-Schublade
 
-**Beschaffenheit** (Schulbegriff Ablativus qualitatis): Ein Ablativ mit Adjektiv kann an einem Nomen hängen und sagen, was für ein Mensch oder Ding es ist, auch bei esse. Ohne Adjektiv ist er keine Beschaffenheit. Statt des Ablativs steht manchmal ein Genitiv mit Adjektiv, der oft dasselbe sagt (Genitivus qualitatis). **Vergleich** (Ablativus comparationis): Zu einem Komparativ, der Steigerungsform wie maior (größer), sagt ein Ablativ, womit verglichen wird; er steht oft vor dem Komparativ. Statt des Ablativs kann quam (als) stehen, dann mit demselben Fall wie das, was verglichen wird.
+**Beschaffenheit** (Schulbegriff Ablativus qualitatis): Ein Ablativ mit Adjektiv kann an einem Nomen hängen und sagen, was für ein Mensch oder Ding es ist, auch bei esse. Ohne Adjektiv ist er keine Beschaffenheit. Statt des Ablativs steht manchmal ein Genitiv mit Adjektiv, der oft dasselbe sagt (Genitivus qualitatis). **Vergleich** (Ablativus comparationis): Zu einem Komparativ, der Steigerungsform wie maior (größer), sagt ein Ablativ, womit verglichen wird; er steht vor oder nach dem Komparativ. Statt des Ablativs kann quam (als) stehen, dann mit demselben Fall wie das, was verglichen wird.
 
 Interaktiv: Der Schrank der Fälle. Ablativ, neu: Beschaffenheit („Was für ein …? Wie beschaffen?“, „von …“, „mit …“ oder ein Adjektiv, immer Nomen + Adjektiv im Ablativ; vir magnā virtūte – ein Mann von großer Tapferkeit) und Vergleich („Als wer oder was?“, „als …“ nach einem Komparativ, gleich quam + derselbe Fall; maior patre – größer als der Vater). Dazu alle Karten aus Kapitel 1 und die Genitiv-Karten Handelnder, Ziel und Teil vom Ganzen.
 
@@ -131,7 +131,7 @@ Interaktiv: Der Schrank der Fälle nach Kapitel 2. Nominativ: Subjekt. Genitiv: 
 
 ```
 Nr. | Satz | Lösung | F1
-1 | Gāius mercātōrem [magnā audāciā] salūtat. | Ablativ, Beschaffenheit | Ablativ, Mittel
+1 | Gāius mercātōrem, virum [magnā audāciā,] salūtat. | Ablativ, Beschaffenheit | Ablativ, Mittel
 2 | Nāvis Graeca [nāve Gāiī] longior erat. | Ablativ, Vergleich | Ablativ, Mittel
 3 | Nautae [magnīs saxīs] pugnant. | Ablativ, Mittel | Ablativ, Beschaffenheit
 4 | Lūcia [Aulō] celerior est. | Ablativ, Vergleich | Dativ, ?
@@ -178,10 +178,10 @@ Nr. | Satz | Lösung | F1
 - Antwortformat: die ganze Antwort auf Deutsch schreiben
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung egal, Akzente falsch, Bindestrich falsch, Apostroph falsch, Satzzeichen egal
 - Einträge (Vorgabe → Lösung):
-1. In Graeciā nautās magnō ingeniō vīdī. → In Griechenland habe ich Seeleute von großer Begabung gesehen. (auch richtig: In Griechenland habe ich Seeleute mit großer Begabung gesehen.; In Griechenland habe ich sehr begabte Seeleute gesehen.; In Griechenland habe ich begabte Seeleute gesehen.; In Griechenland sah ich Seeleute von großer Begabung.; In Griechenland sah ich Seeleute mit großer Begabung.; In Griechenland sah ich sehr begabte Seeleute.; In Griechenland sah ich begabte Seeleute.; Ich habe in Griechenland Seeleute von großer Begabung gesehen.; Ich habe in Griechenland Seeleute mit großer Begabung gesehen.; Ich habe in Griechenland sehr begabte Seeleute gesehen.; Ich habe in Griechenland begabte Seeleute gesehen.; Ich sah in Griechenland Seeleute von großer Begabung.; Ich sah in Griechenland Seeleute mit großer Begabung.; Ich sah in Griechenland sehr begabte Seeleute.; Ich sah in Griechenland begabte Seeleute.)
-     - In Griechenland habe ich mit großer Begabung Seeleute gesehen.: magnō ingeniō hängt an nautās und beschreibt sie. Wer ist begabt, Gaius oder die Seeleute?
+1. Nautae Graecī virī magnō ingeniō erant. → Die griechischen Seeleute waren Männer von großer Begabung. (auch richtig: Die griechischen Seeleute waren Männer mit großer Begabung.; Die griechischen Seeleute waren sehr begabte Männer.; Die griechischen Seeleute waren begabte Männer.; Die Seeleute der Griechen waren Männer von großer Begabung.; Die Seeleute der Griechen waren sehr begabte Männer.)
+     - Die griechischen Seeleute waren durch große Begabung Männer.: magnō ingeniō hängt an virī und beschreibt sie (vir magnā virtūte). Was für Männer waren sie?
 2. Nāvēs Graecae nāvibus nostrīs maiōrēs erant. → Die griechischen Schiffe waren größer als unsere Schiffe. (auch richtig: Die griechischen Schiffe waren größer als unsere.; Die Schiffe der Griechen waren größer als unsere Schiffe.; Die Schiffe der Griechen waren größer als unsere.)
      - Die griechischen Schiffe waren mit unseren Schiffen größer.: maiōrēs heißt „größer“. Welches deutsche Wort verbindet einen Vergleich?
-- Erklärung: magnō ingeniō beschreibt die Seeleute (Beschaffenheit), nāvibus nostrīs gehört zum Komparativ maiōrēs (Vergleich).
+- Erklärung: magnō ingeniō beschreibt die Männer (Beschaffenheit), nāvibus nostrīs gehört zum Komparativ maiōrēs (Vergleich).
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#abl2-uebersetzen](../?via=tutor#abl2-uebersetzen)
