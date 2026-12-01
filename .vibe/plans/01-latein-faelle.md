@@ -372,7 +372,7 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
 
 - [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
+- [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
@@ -393,6 +393,25 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# entries/latein-faelle.yaml (commit wird nach dem Merge eingetragen)
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: Was die Fälle leisten
+subject: latein
+grades: [6, 7, 8]
+summary: >-
+  Ein lateinischer Fall kann im Satz verschiedene Aufgaben haben. Im Schrank der Fälle sammelst du Funktionskarten für
+  Genitiv, Dativ und Ablativ und für die Präpositionen: Name, Frage und wie du übersetzt. In der Übung „Karte ziehen“
+  öffnest du die Schublade des Falls und ziehst die Karte, die zum Satz passt.
+url: https://rdmueller.github.io/latein-faelle/
+keywords:
+  - Kasusfunktionen
+  - Genitivattribut
+  - Dativ des Besitzers
+  - Präpositionen mit Akkusativ und Ablativ
+  - Ablativ Funktionen
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+source: https://github.com/rdmueller/latein-faelle
+fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
 ```
 
 ## Retrospective
