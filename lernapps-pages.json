@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "subject": "latein",
+  "pages": [
+    {
+      "path": "kasus/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "latein/attribut",
+        "latein/objekte",
+        "latein/adverbiale-bestimmung"
+      ]
+    },
+    {
+      "path": "kasus/genitiv-attribut/",
+      "title": "Genitiv als Besitzer",
+      "competencies": [
+        "genitiv-attribut"
+      ]
+    },
+    {
+      "path": "kasus/dativ-weitere-funktionen/",
+      "title": "Dativ: Besitzer, Zweck, Vorteil",
+      "competencies": [
+        "dativ-weitere-funktionen"
+      ]
+    },
+    {
+      "path": "kasus/praepositionen/",
+      "title": "Präpositionen mit Akkusativ und Ablativ",
+      "competencies": [
+        "praepositionen"
+      ]
+    },
+    {
+      "path": "kasus/ablativ-funktionen/",
+      "title": "Ablativ ohne Präposition",
+      "competencies": [
+        "ablativ-funktionen"
+      ]
+    }
+  ]
+}
