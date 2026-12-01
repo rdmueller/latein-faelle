@@ -1,0 +1,343 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Dativ: Besitzer, Zweck, Vorteil"
+description: "Drei neue Karten für die Dativ-Schublade: Dativ des Besitzers, des Zwecks und des Vorteils erkennen und übersetzen."
+competencies: [dativ-weitere-funktionen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Brief vom Land
+    blocks:
+      - type: text
+        text: >-
+          Am nächsten Morgen liegt ein Brief vor der Tür der Schreibstube. Cornelia, eine Bäuerin vor der Stadt, möchte ein Pferd verkaufen. Lucia
+          liest den Brief vor, Aulus hilft beim Übersetzen.
+
+
+          Nach dieser Seite kannst du drei weitere Aufgaben des Dativs erkennen und übersetzen. Auf der Seite davor hat
+          die Genitiv-Schublade ihre erste Karte bekommen.
+      - type: figure
+        image: images/szene-brief.svg
+        alt: "Lucia mit einem Brief, Aulus und Tante Flavia; durchs Fenster eine Wiese mit einem Pferd"
+        caption: "Lucia liest Cornelias Brief vor, Aulus hilft, Tante Flavia sitzt am Schreibtisch."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: dat-einstieg
+        text: "Cornelia schreibt: „Mihi equus est.“ (mihi: mir) Wie sagst du das auf Deutsch?"
+        options:
+          - text: Ich habe ein Pferd.
+            correct: true
+            info: "mihi est heißt wörtlich „mir ist“. Auf Deutsch sagst du: „ich habe“."
+          - text: Ich bin ein Pferd.
+            correct: false
+            info: "„Ich bin“ hieße sum. Steht hier sum, oder eine Form von esse für „er, sie, es“?"
+          - text: Ich gebe ein Pferd.
+            correct: false
+            info: "„geben“ ist dare (er gibt: dat). Steht hier eine Form von dare?"
+        explanation: "Wörtlich steht da „Mir ist ein Pferd“. Gutes Deutsch: „Ich habe ein Pferd.“"
+  - type: section
+    id: schrank
+    title: Drei neue Karten für eine Schublade
+    blocks:
+      - type: text
+        text: >-
+          Bisher lag in der Dativ-Schublade nur die graue Karte Dativobjekt („Wem?“). Jetzt kommen drei Karten dazu.
+          Alle vier stehen im selben Fall, aber jede beantwortet eine andere Frage und wird anders übersetzt.
+      - type: vue-component
+        component: Schubladen
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 2
+          neu: 2
+          texte:
+            titel: Schrank der Fälle
+            leer: noch leer
+            neu: neu
+            legendeBekannt: "gestrichelt, grau: kennst du aus „Sätze bauen und zerlegen“"
+            legendeNeu: "dicker Rahmen: neu auf dieser Seite"
+            legendeFrueher: "dünner Rahmen: von einer früheren Seite dieser App"
+        nojs: >-
+          Der Schrank der Fälle. Nominativ: Subjekt. Genitiv: Besitzer (Attribut). Dativ: Dativobjekt (Wem?) und neu
+          drei Karten. Besitzer: „Wer hat …?“, Dativ + esse → „… hat …“, Mihi liber est. – Ich habe ein Buch. Zweck:
+          „Wozu?“, „zum, zur …“ oder „als …“, Mūrī praesidiō sunt. – Die Mauern dienen zum Schutz. Vorteil: „Für
+          wen?“, „für …“, Servus dominō labōrat. – Der Sklave arbeitet für den Herrn. Akkusativ: Akkusativobjekt.
+          Ablativ: noch leer.
+      - type: text
+        text: >-
+          **Besitzer:** Steht der Dativ einer Person bei esse (sein), sagt er meist, wer etwas hat. Das Ding wird im Deutschen zum Objekt:
+          Mihi liber est. „Ich habe ein Buch.“ **Zweck:** Ein Dativ kann sagen, wozu etwas dient. In diesem Kapitel nur in
+          zwei festen Wendungen: praesidiō esse „zum Schutz dienen“ und ūsuī esse „nützlich sein“ (ūsuī: Dativ von ūsus,
+          Nutzen). **Vorteil:** Ein Dativ kann sagen, für wen jemand etwas tut, auch wenn niemand etwas bekommt.
+      - type: table
+        caption: "Der Besitzer: wer hat?"
+        header: [Latein, Deutsch]
+        rows:
+          - ["mihi est", "ich habe"]
+          - ["tibi est", "du hast"]
+          - ["eī est", "er, sie hat"]
+          - ["nōbīs est", "wir haben"]
+          - ["vōbīs est", "ihr habt"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Nicht jeder Dativ antwortet auf „Wem?“. Steht eine Person im Dativ bei esse, frag „Wer hat …?“ (aber
+              praesidiō esse und ūsuī esse sind Zweck). Tut jemand etwas für einen anderen, frag „Für wen?“. Die Endung
+              ist dieselbe; die Frage entscheidet. Auch die Genitiv-Karte heißt Besitzer: Sie hängt an einem Nomen,
+              die Dativ-Karte steht bei esse.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: c wie k (Cornēlia wie „Korneelia“), ae wie „ai“ (vītae wie „wiitai“), v wie w."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: mihi, tibi, eī
+            source: mir, dir, ihm/ihr
+          - target: nōbīs, vōbīs
+            source: uns, euch
+          - target: fīlius
+            source: der Sohn
+            forms: [fīliī]
+            gender: m
+          - target: frāter
+            source: der Bruder
+            forms: [frātris]
+            gender: m
+          - target: soror
+            source: die Schwester
+            forms: [sorōris]
+            gender: f
+          - target: agricola
+            source: der Bauer
+            forms: [agricolae]
+            gender: m
+          - target: vīta
+            source: das Leben
+            forms: [vītae]
+            gender: f
+          - target: schola
+            source: die Schule
+            forms: [scholae]
+            gender: f
+          - target: meus, mea, meum
+            source: mein
+          - target: parvus, parva, parvum
+            source: klein
+          - target: multī, multae, multa
+            source: viele
+          - target: sunt
+            source: sie sind
+          - target: labōrat, labōrāmus
+            source: er, sie arbeitet; wir arbeiten
+          - target: mōnstrat
+            source: er, sie zeigt
+          - target: discimus
+            source: wir lernen
+          - target: nōn …, sed …
+            source: nicht …, sondern …
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: KarteZiehen
+        id: dat-karte
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 2
+          texte:
+            schublade: "1. Öffne die Schublade: In welchem Fall steht „{wort}“ hier?"
+            karte: "2. Zieh die Karte: Welche Aufgabe hat „{wort}“ im Satz?"
+            zuerst: Öffne zuerst eine Schublade.
+            stand: "Gewählt: Schublade {fall}, Karte {karte}"
+            offen: noch keine
+            tastatur: "Tastatur: Tab springt zur nächsten Gruppe, die Pfeiltasten wählen."
+            ohne: "Wähle in beiden Schritten: eine Schublade und eine Karte daraus."
+            schau: "Schau noch einmal auf „{wort}“."
+          tasks:
+            - vor: ""
+              markiert: Mihi
+              nach: hortus magnus est.
+              fall: dat
+              karte: dat-besitzer
+              falsch:
+                - wahl: dat-objekt
+                  message: "Bei esse bekommt niemand etwas. Welche Frage stellt die Karte für einen Dativ bei esse?"
+              regel: "Mihi ist eine Form von ego (ich). Welcher Fall ist es, und was sagt er hier zusammen mit est?"
+              deutsch: Ich habe einen großen Garten.
+            - vor: Agricola
+              markiert: fīliō
+              nach: labōrat.
+              fall: dat
+              karte: dat-vorteil
+              falsch:
+                - wahl: dat-objekt
+                  message: "labōrat (er arbeitet) braucht kein Dativobjekt: Niemand bekommt etwas. Was fragst du dann?"
+                - wahl: dat-besitzer
+                  message: "Der Besitzer-Dativ steht bei esse. Steht hier esse?"
+              regel: "Der Bauer arbeitet. Bekommt der Sohn etwas, oder hat er etwas von der Arbeit?"
+              deutsch: Der Bauer arbeitet für den Sohn.
+            - vor: Aulus
+              markiert: amīcō
+              nach: librum dat.
+              fall: dat
+              karte: dat-objekt
+              falsch:
+                - wahl: dat-vorteil
+                  message: "dat (er gibt) verlangt jemanden, der etwas bekommt (servō dōnum dat). Welche graue Karte gehört dazu?"
+              regel: "Bei dat (er gibt) bekommt jemand etwas. Welche Karte gehört dazu?"
+              deutsch: Aulus gibt dem Freund ein Buch.
+            - vor: Liber
+              markiert: ūsuī
+              nach: est.
+              glosse: "ūsuī: Dativ von ūsus (Nutzen)"
+              fall: dat
+              karte: dat-zweck
+              falsch:
+                - wahl: dat-besitzer
+                  message: "Der Besitzer ist meist eine Person, die etwas hat. Ist der Nutzen eine Person?"
+              regel: "ūsuī esse ist eine feste Wendung. Was sagt sie über das Buch?"
+              deutsch: Das Buch ist nützlich.
+            - vor: ""
+              markiert: Mercātōrī
+              nach: multī servī sunt.
+              fall: dat
+              karte: dat-besitzer
+              falsch:
+                - wahl: nom
+                  message: "Der Nominativ von mercātor endet nicht auf -ī. In welchem Fall endet die 3. Deklination auf -ī (patrī)?"
+                - wahl: dat-vorteil
+                  message: "Hier tut niemand etwas für jemanden. Welches Verb steht da, und welche Karte passt zu ihm?"
+              regel: "Das Prädikat ist sunt, im Dativ steht eine Person. Welche Karte passt dazu?"
+              deutsch: Der Händler hat viele Sklaven.
+            - vor: Cornēlia
+              markiert: fīliō
+              nach: equum mōnstrat.
+              fall: dat
+              karte: dat-objekt
+              falsch:
+                - wahl: dat-besitzer
+                  message: "Der Besitzer-Dativ steht bei esse. Steht hier esse?"
+                - wahl: dat-vorteil
+                  message: "mōnstrat (sie zeigt) verlangt jemanden, der etwas zu sehen bekommt (servō dōnum dat). Welche graue Karte gehört dazu?"
+              regel: "Hier steht kein esse. Was verlangt mōnstrat außer dem Akkusativ equum?"
+              deutsch: Cornelia zeigt dem Sohn das Pferd.
+            - vor: Nōn scholae, sed
+              markiert: vītae
+              nach: discimus.
+              fall: dat
+              karte: dat-vorteil
+              falsch:
+                - wahl: gen
+                  message: "-ae kann in der a-Deklination auch Genitiv sein. Hängt das Wort an einem Nomen, wie dominī in vīlla dominī?"
+                - wahl: dat-objekt
+                  message: "discimus (wir lernen) braucht niemanden, der etwas bekommt. Was fragst du dann?"
+                - wahl: dat-zweck
+                  message: "Die Karte Zweck gibt es in diesem Kapitel nur in praesidiō esse und ūsuī esse. Steht hier eine davon?"
+                - wahl: nom
+                  message: "-ae kann auch Nom. Pl. sein. discimus heißt „wir lernen“: Wer ist dann das Subjekt?"
+              regel: "Bekommt hier jemand etwas, oder tut man etwas für etwas? Welche Karte passt?"
+              deutsch: Nicht für die Schule, sondern für das Leben lernen wir.
+        examples:
+          accepted:
+            - answer: { fall: dat, karte: dat-besitzer }
+              seed: 1
+            - answer: { fall: dat, karte: dat-vorteil }
+              seed: 2
+          rejected:
+            - answer: { fall: dat, karte: dat-objekt }
+              seed: 1
+            - answer: { fall: dat, karte: dat-besitzer }
+              seed: 2
+      - type: language-task
+        id: dat-luecke
+        task: Wähle die passende Form für die Lücke.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Der Händler hat ein Pferd.
+            target: "[Mercātōrī] equus est."
+            distractors: [[Mercātor, Mercātōris]]
+            mistakes:
+              - answer: Mercātor
+                message: "Mit dem Nominativ hieße es „Der Händler ist ein Pferd“. Wer hat bei esse etwas: welcher Fall?"
+              - answer: Mercātōris
+                message: "Mit dem Genitiv hieße es „Es ist das Pferd des Händlers“. In welchem Fall steht der Besitzer bei esse?"
+          - source: Wir arbeiten für die Freunde.
+            target: "[Amīcīs] labōrāmus."
+            distractors: [[Amīcōs, Amīcōrum]]
+            mistakes:
+              - answer: Amīcōs
+                message: "Den Akkusativ braucht ein Verb, das ein Objekt hat (wen oder was?). Für wen arbeiten wir: welcher Fall?"
+              - answer: Amīcōrum
+                message: "Der Genitiv hängt an einem Nomen. Hier gibt es keins. Welcher Fall sagt „für wen“?"
+        explanation: "Besitzer bei esse und Vorteil stehen im Dativ."
+      - type: multiple-choice
+        id: dat-alle
+        text: "Cornelia schreibt: „Fīliō meō equus est.“ Welche Übersetzungen passen? Kreuze alle an."
+        options:
+          - text: Ich habe ein Pferd für meinen Sohn.
+            correct: false
+            info: "Dann hätte Cornelia das Pferd. Bei esse sagt der Dativ aber, wer etwas hat. Wer ist das hier?"
+          - text: Mein Sohn hat ein Pferd.
+            correct: true
+            info: "fīliō meō ist Dativ des Besitzers bei est: „mein Sohn hat“."
+          - text: Mein Sohn ist ein Pferd.
+            correct: false
+            info: "Dann müsste fīlius im Nominativ stehen, wie in „Nauta servus est“. Welchen Fall zeigt -ō?"
+          - text: Meinem Sohn gehört ein Pferd.
+            correct: true
+            info: "Auch das sagt, wer das Pferd hat. „hat“ klingt meist natürlicher."
+        explanation: "Ein Dativ bei esse nennt den Besitzer."
+      - type: language-task
+        id: dat-bilden
+        task: "Schreib auf Latein, mit esse wie auf der Karte Besitzer. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, punctuation: ok, case: ok }
+        items:
+          - source: Wir haben einen Garten.
+            target: "Nōbīs hortus est."
+            accepted: ["Hortus nōbīs est.", "Nōbīs est hortus.", "Est nōbīs hortus."]
+            mistakes:
+              - answer: Nos hortus est.
+                message: "nōs ist Nominativ: „wir“. Bei esse steht der Besitzer im Dativ. Wie heißt „uns“?"
+              - answer: Nobis hortum est.
+                message: "Bei esse steht das Ding im Nominativ, wie in „Mihi liber est“. Welche Endung hat hortus dann?"
+          - source: Du hast eine Schwester.
+            target: "Tibi soror est."
+            accepted: ["Soror tibi est.", "Tibi est soror.", "Est tibi soror."]
+            mistakes:
+              - answer: Tu soror est.
+                message: "tū ist Nominativ: „du“. Der Besitzer steht bei esse im Dativ. Wie heißt „dir“?"
+        explanation: "Besitzer im Dativ, das Ding im Nominativ, dazu est."
+      - type: language-task
+        id: dat-uebersetzen
+        task: "Lucia übersetzt das Ende von Cornelias Brief. Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Nōbīs vīlla parva est.
+            source: "Wir haben ein kleines Landhaus."
+            accepted: ["Uns gehört ein kleines Landhaus.", "Ein kleines Landhaus gehört uns."]
+            mistakes:
+              - answer: Wir sind ein kleines Landhaus.
+                message: "nōbīs ist Dativ, nicht Nominativ. Was heißt ein Dativ bei esse?"
+          - target: Fīlius nōbīs in hortō labōrat.
+            source: "(Der|Unser) Sohn arbeitet (für uns im Garten|im Garten für uns)."
+            accepted: ["Im Garten arbeitet (der|unser) Sohn für uns.", "Für uns arbeitet (der|unser) Sohn im Garten."]
+            mistakes:
+              - answer: Der Sohn arbeitet mit uns im Garten.
+                message: "„mit uns“ bräuchte die Präposition cum. Hier steht nur der Dativ bei labōrat: Was fragst du dann?"
+        explanation: "nōbīs ist zuerst Dativ des Besitzers (bei est), dann Dativ des Vorteils (bei labōrat)."
+      - type: text
+        text: >-
+          Flavia schreibt die Antwort an Cornelia. Da steht ein Bote in der Tür und fragt nach dem Weg. Auf der nächsten
+          Seite bekommen die Akkusativ- und die Ablativ-Schublade Karten für Präpositionen.

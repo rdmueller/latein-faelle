@@ -1,0 +1,344 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Genitiv als Besitzer
+description: "Die erste Karte für die Genitiv-Schublade: den Genitiv als Attribut erkennen und mit „des, der …“ übersetzen."
+competencies: [genitiv-attribut]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wem gehört das?
+    blocks:
+      - type: text
+        text: >-
+          Lucia (11) und ihr Bruder Aulus (12) helfen ihrer Tante Flavia. Flavia hat am Forum in Rom eine Schreibstube:
+          Sie liest und schreibt Briefe für andere Leute. Die drei und ihre Geschichte sind erfunden. Heute räumen Lucia
+          und Aulus die Fundkiste auf. Auf jedem Fundstück steht ein lateinisches Schild.
+
+
+          Nach dieser Seite kannst du einen Genitiv erkennen, der sagt, wem etwas gehört, und ihn übersetzen. Auf der
+          Seite davor hast du wiederholt, was ein Attribut ist.
+      - type: figure
+        image: images/szene-fundkiste.svg
+        alt: "Lucia, Aulus und Tante Flavia an der Fundkiste der Schreibstube"
+        caption: "Lucia und Aulus an der Fundkiste mit einer Wachstafel und einer Briefrolle, Tante Flavia schaut zu. Hinten steht der Schrank mit fünf Schubladen."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: gen-einstieg
+        text: "Auf einer Wachstafel aus der Fundkiste steht: „tabula Aulī“. Was bedeutet das?"
+        options:
+          - text: Aulus und die Tafel
+            correct: false
+            info: "„und“ heißt et (nauta et servus). Steht hier et?"
+          - text: eine Tafel für Aulus
+            correct: false
+            info: "„Für jemanden“ steht in einem anderen Fall. Welcher Fall der o-Deklination endet im Singular auf -ī?"
+          - text: die Tafel des Aulus
+            correct: true
+            info: "Aulī ist der Genitiv von Aulus (o-Deklination). Er sagt, wem die Tafel gehört."
+        explanation: "Aulī antwortet auf die Frage „Wessen Tafel?“: Die Tafel gehört Aulus."
+  - type: section
+    id: schrank
+    title: Eine Karte für die leere Schublade
+    blocks:
+      - type: text
+        text: >-
+          In der Schreibstube steht ein Schrank, in dem Flavia Karten sammelt: der **Schrank der Fälle**. Jeder Fall
+          hat eine Schublade. Jede **Funktionskarte** zeigt eine Aufgabe, die der Fall im Satz haben kann: oben ihren
+          Namen, dann die Frage, die sie beantwortet, dann ein Muster für die Übersetzung und ein Beispiel. Die grauen
+          Karten kennst du aus „Sätze bauen und zerlegen“: Subjekt, Akkusativobjekt und Dativobjekt; die Seite davor hat
+          sie wiederholt. Jede Schublade hat bisher
+          höchstens eine Karte, die Genitiv-Schublade noch keine. Seite für Seite kommen Karten dazu.
+      - type: vue-component
+        component: Schubladen
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 1
+          neu: 1
+          texte:
+            titel: Schrank der Fälle
+            leer: noch leer
+            neu: neu
+            legendeBekannt: "gestrichelt, grau: kennst du aus „Sätze bauen und zerlegen“"
+            legendeNeu: "dicker Rahmen: neu auf dieser Seite"
+            legendeFrueher: "dünner Rahmen: von einer früheren Seite dieser App"
+        nojs: >-
+          Der Schrank der Fälle mit fünf Schubladen. Nominativ: Subjekt (Wer oder was?). Genitiv, neu: Besitzer
+          (Attribut), Frage „Wessen …?“, Übersetzung „… des, der …“, Beispiel vīlla dominī – das Landhaus des Herrn.
+          Dativ: Dativobjekt (Wem?). Akkusativ: Akkusativobjekt (Wen oder was?). Ablativ: noch leer.
+      - type: text
+        text: >-
+          Der **Genitiv** (Gen.) als Besitzer ist ein **Attribut** (Beifügung). Er hängt nicht am Prädikat, sondern an
+          einem Nomen, seinem **Bezugswort**, wie ein Adjektiv. Du findest ihn mit der Frage „Wessen …?“: vīlla dominī – Wessen Landhaus? Das
+          Landhaus des Herrn. Im Lateinischen steht er vor oder hinter dem Bezugswort, im Deutschen meist dahinter. Bei Namen sagst du auch „Flavias
+          Brief“ statt „der Brief der Flavia“; beides ist richtig.
+      - type: table
+        caption: Genitiv-Endungen, die du aus dem Deklinationsbaukasten kennst
+        header: [Deklination, "Gen. Singular – Gen. Plural"]
+        rows:
+          - [a-Deklination, "vīllae – vīllārum"]
+          - [o-Deklination, "dominī – dominōrum"]
+          - [3. Deklination, "patris – patrum (pater: Vater)"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              -ae und -ī können mehrere Fälle sein: vīllae ist Gen. Sg., Dat. Sg. oder Nom. Pl., dominī Gen. Sg. oder
+              Nom. Pl. Den Genitiv erkennst du am Satz: Die Form hängt an einem Nomen und beantwortet „Wessen …?“.
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: >-
+          Aussprache: c wie k (amīcī wie „amiiki“), ae wie „ai“ (puellae wie „puellai“), qu wie kw (quaerit wie „kwairit“), v wie w. Ein Strich über dem
+          Vokal heißt: lang sprechen.
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: tabula
+            source: die Tafel, Wachstafel
+            forms: [tabulae]
+            gender: f
+          - target: puella
+            source: das Mädchen
+            forms: [puellae]
+            gender: f
+          - target: amīcus
+            source: der Freund
+            forms: [amīcī]
+            gender: m
+          - target: amīca
+            source: die Freundin
+            forms: [amīcae]
+            gender: f
+          - target: mercātor
+            source: der Händler
+            forms: [mercātōris]
+            gender: m
+          - target: servus
+            source: der Sklave
+            forms: [servī]
+            gender: m
+          - target: liber
+            source: das Buch
+            forms: [librī]
+            gender: m
+          - target: equus
+            source: das Pferd
+            forms: [equī]
+            gender: m
+          - target: hortus
+            source: der Garten
+            forms: [hortī]
+            gender: m
+          - target: stilus
+            source: der Griffel (Schreibstift)
+            forms: [stilī]
+            gender: m
+          - target: magnus, magna, magnum
+            source: groß
+          - target: est
+            source: er, sie, es ist
+          - target: labōrant
+            source: sie arbeiten
+          - target: quaerit
+            source: er, sie sucht
+          - target: quaerunt
+            source: sie suchen
+          - target: salūtat
+            source: er, sie grüßt
+          - target: videt
+            source: er, sie sieht
+          - target: dat
+            source: er, sie gibt
+          - target: in hortō
+            source: im Garten
+          - target: et
+            source: und
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: gen-zuordnen
+        text: Ordne jeder lateinischen Wortgruppe ihre Übersetzung zu. Eine Übersetzung bleibt übrig.
+        pairs:
+          - left: liber puellae
+            right: das Buch des Mädchens
+          - left: liber puellārum
+            right: das Buch der Mädchen
+          - left: equus amīcī
+            right: das Pferd des Freundes
+          - left: equus mercātōris
+            right: das Pferd des Händlers
+        distractors: [die Bücher des Mädchens]
+        hint: "Achte auf zwei Dinge: Ist der Besitzer einer oder sind es mehrere (-ae oder -ārum)? Und ist es ein Ding oder sind es mehrere?"
+        explanation: "-ae/-ārum: Gen. Sg./Pl. der a-Deklination, -ī: o-Deklination, -is: 3. Deklination. liber ist ein Buch."
+      - type: vue-component
+        component: KarteZiehen
+        id: gen-karte
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 1
+          texte:
+            schublade: "1. Öffne die Schublade: In welchem Fall steht „{wort}“ hier?"
+            karte: "2. Zieh die Karte: Welche Aufgabe hat „{wort}“ im Satz?"
+            zuerst: Öffne zuerst eine Schublade.
+            stand: "Gewählt: Schublade {fall}, Karte {karte}"
+            offen: noch keine
+            tastatur: "Tastatur: Tab springt zur nächsten Gruppe, die Pfeiltasten wählen."
+            ohne: "Wähle in beiden Schritten: eine Schublade und eine Karte daraus."
+            schau: "Schau noch einmal auf „{wort}“."
+          tasks:
+            - vor: Lūcia amīcam
+              markiert: puellae
+              nach: salūtat.
+              fall: gen
+              karte: gen-besitzer
+              falsch:
+                - wahl: nom
+                  message: >-
+                    Das Prädikat salūtat steht im Singular, das Subjekt ist Lūcia. Antwortet das Wort auf „Wessen …?“,
+                    wie dominī in vīlla dominī?
+                - wahl: dat
+                  message: >-
+                    Ein Dativobjekt antwortet auf „Wem?“ (servō dōnum dat). salūtat (er, sie grüßt) braucht niemanden, dem
+                    etwas gegeben wird. Woran hängt das Wort?
+              regel: "-ae kann in der a-Deklination Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Welche Frage beantwortet das Wort im Satz?"
+              deutsch: Lucia grüßt die Freundin des Mädchens.
+            - vor: Aulus
+              markiert: amīcōs
+              nach: salūtat.
+              fall: akk
+              karte: akk-objekt
+              falsch:
+                - wahl: gen
+                  message: >-
+                    Der Genitiv Plural der o-Deklination endet auf -ōrum (dominōrum). Welchen Fall zeigt die Endung
+                    -ōs?
+              regel: "Die Endung -ōs zeigt in der o-Deklination einen Fall. Welcher ist es, und was fragst du dann?"
+              deutsch: Aulus grüßt die Freunde.
+            - vor: ""
+              markiert: Puellae
+              nach: Lūcia librum dat.
+              fall: dat
+              karte: dat-objekt
+              falsch:
+                - wahl: gen
+                  message: >-
+                    Ein Genitiv hängt an einem Nomen (vīlla dominī). Hier verlangt dat (er, sie gibt) jemanden, der etwas
+                    bekommt. Welche Frage stellst du dann?
+              regel: "-ae kann in der a-Deklination Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Welche Satzglieder braucht dat (er, sie gibt), und welches davon ist das erste Wort?"
+              deutsch: Lucia gibt dem Mädchen das Buch.
+            - vor: Equus
+              markiert: amīcī
+              nach: in hortō est.
+              fall: gen
+              karte: gen-besitzer
+              falsch:
+                - wahl: nom
+                  message: >-
+                    -ī kann in der o-Deklination Nom. Pl. oder Gen. Sg. sein. Das Prädikat est steht im Singular, das
+                    Subjekt ist schon da. Antwortet das Wort auf „Wessen …?“?
+              regel: "-ī kann in der o-Deklination Nom. Pl. oder Gen. Sg. sein. Welche Frage beantwortet das Wort?"
+              deutsch: Das Pferd des Freundes ist im Garten.
+            - vor: ""
+              markiert: Mercātor
+              nach: librum quaerit.
+              fall: nom
+              karte: nom-subjekt
+              falsch:
+                - wahl: gen
+                  message: >-
+                    In der 3. Deklination endet der Genitiv auf -is (patris). Welchen Fall hat die Grundform, die du
+                    lernst?
+              regel: "librum ist das Akkusativobjekt. Welches Satzglied fehlt quaerit dann noch?"
+              deutsch: Der Händler sucht das Buch.
+            - vor: Aulus stilum
+              markiert: Lūciae
+              nach: videt.
+              fall: gen
+              karte: gen-besitzer
+              falsch:
+                - wahl: dat
+                  message: >-
+                    Ein Dativobjekt antwortet auf „Wem?“ (servō dōnum dat). videt (er, sie sieht) braucht niemanden, dem etwas
+                    gegeben wird. Woran hängt das Wort, und welche Frage beantwortet es?
+              regel: "-ae kann in der a-Deklination Nom. Pl., Gen. Sg. oder Dat. Sg. sein. Welche Frage beantwortet das Wort?"
+              deutsch: Aulus sieht Lucias Griffel.
+        examples:
+          accepted:
+            - answer: { fall: gen, karte: gen-besitzer }
+              seed: 1
+            - answer: { fall: akk, karte: akk-objekt }
+              seed: 2
+          rejected:
+            - answer: { fall: nom, karte: nom-subjekt }
+              seed: 1
+            - answer: { fall: gen, karte: gen-besitzer }
+              seed: 3
+      - type: true-false
+        id: gen-wahr
+        text: "Stimmt das? In „Servī mercātōris labōrant.“ arbeitet der Händler."
+        answer: false
+        hint: "Frag zuerst: Wer arbeitet? Dann: Wessen …?"
+        explanation: "Subjekt ist servī; mercātōris hängt als Genitiv daran: Die Sklaven des Händlers arbeiten."
+      - type: language-task
+        id: gen-luecke
+        task: Wähle die passende Form für die Lücke.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Der Garten des Händlers ist groß.
+            target: "Hortus [mercātōris] magnus est."
+            distractors: [[mercātōrī, mercātor]]
+            mistakes:
+              - answer: mercātōrī
+                message: "-ī ist in der 3. Deklination der Dativ (patrī). Wessen Garten ist es, und welche Endung hat dann die 3. Deklination?"
+              - answer: mercātor
+                message: "Das Subjekt ist schon hortus. In vīlla dominī sagt der Genitiv, wem etwas gehört. Welcher Fall passt hier?"
+          - source: Lucia sieht das Buch der Freundin.
+            target: "Lūcia librum [amīcae] videt."
+            distractors: [[amīcam, amīca]]
+            mistakes:
+              - answer: amīcam
+                message: "Mit dem Akkusativ sähe Lucia die Freundin selbst. Bei vīlla dominī fragst du „Wessen Landhaus?“. Wessen Buch sieht Lucia?"
+              - answer: amīca
+                message: "Das Subjekt ist schon Lūcia. In vīlla dominī sagt der Genitiv, wem etwas gehört. Welcher Fall passt hier?"
+        explanation: "Der Besitzer steht im Genitiv."
+      - type: language-task
+        id: gen-uebersetzen
+        task: "Übersetze ins Deutsche, was Lucia und Aulus über die Fundstücke sagen."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: Aulus equum amīcī videt.
+            source: "Aulus sieht (das|ein) Pferd (des|eines|seines) Freundes."
+            accepted: ["Aulus sieht des Freundes Pferd.", "Das Pferd des Freundes sieht Aulus."]
+            mistakes:
+              - answer: Aulus sieht das Pferd und den Freund.
+                message: "Ein Akkusativ der o-Deklination endet auf -um (servum). Welche Frage beantwortet ein Wort auf -ī, das an einem Nomen hängt?"
+              - answer: Aulus sieht das Pferd der Freunde.
+                message: "Der Gen. Pl. der o-Deklination endet auf -ōrum (dominōrum). Ist das Wort hier Singular oder Plural?"
+              - answer: Aulus sieht die Pferde der Freunde.
+                message: "equum endet auf -um: Wie viele Pferde sind es? Und ist amīcī hier Plural?"
+          - target: Lūcia et Aulus librum mercātōris quaerunt.
+            source: "Lucia und Aulus suchen (das|ein) Buch (des|eines) Händlers."
+            accepted: ["Lucia und Aulus suchen des Händlers Buch.", "Das Buch des Händlers suchen Lucia und Aulus."]
+            mistakes:
+              - answer: Lucia und Aulus suchen das Buch für den Händler.
+                message: "Für „für den Händler“ bräuchte es einen anderen Fall. Die Endung -is antwortet hier auf welche Frage?"
+              - answer: Lucia und Aulus suchen die Bücher der Händler.
+                message: "-um und -is sind hier Singular (servum, patris). Wie viele Bücher und Händler sind es?"
+              - answer: Lucia und Aulus suchen das Buch vom Händler.
+                message: "„vom Händler“ sagt man im Alltag. In der Übersetzung zeigst du den Genitiv mit „des …“: Wessen Buch?"
+        explanation: "amīcī und mercātōris sind Genitive: „des Freundes“, „des Händlers“."
+      - type: text
+        text: >-
+          Alle Fundstücke haben ihre Besitzer wieder. Da bringt ein Bote den Brief einer Kundin. Auf der nächsten Seite
+          bekommt die Dativ-Schublade neue Karten.

@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: latein
+title: Was die Fälle leisten
+intro: >-
+  Ein lateinischer Fall kann im Satz verschiedene Aufgaben haben. Ein Dativ sagt nicht immer „Wem?“, ein Ablativ heißt
+  nicht immer „mit“. Im Schrank der Fälle hat jeder Fall eine Schublade mit Funktionskarten: Jede Karte zeigt eine
+  Aufgabe, die Frage dazu und wie du übersetzt. Die Beispiele spielen in einer Schreibstube am Forum in Rom. Die
+  Personen und ihre Geschichte sind erfunden. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
+languages: [de]
+tasks: { start: first }
+chapters: [kasus]

@@ -1,0 +1,131 @@
+# Die Funktionskarten. stufe 0 = bekannt aus „Sätze bauen und zerlegen“ (#532), 1 = genitiv-attribut,
+# 2 = dativ-weitere-funktionen, 3 = praepositionen, 4 = ablativ-funktionen. Kapitel 2 hängt Stufe 5 und 6 an.
+# beispiel und uebersetzung sind Erklärbeispiele: kein Übungssatz der App verwendet sie.
+- id: nom-subjekt
+  fall: nom
+  stufe: 0
+  name: Subjekt
+  frage: Wer oder was?
+  muster: "der, die, das … (Nominativ)"
+  beispiel: Nauta clāmat.
+  uebersetzung: Der Seemann ruft.
+- id: dat-objekt
+  fall: dat
+  stufe: 0
+  name: Dativobjekt
+  frage: Wem?
+  muster: "dem, der … (Dativ)"
+  beispiel: Servus dominō epistulam dat.
+  uebersetzung: Der Sklave gibt dem Herrn einen Brief.
+- id: akk-objekt
+  fall: akk
+  stufe: 0
+  name: Akkusativobjekt
+  frage: Wen oder was?
+  muster: "den, die, das … (Akkusativ)"
+  beispiel: Puella amīcam vocat.
+  uebersetzung: Das Mädchen ruft die Freundin.
+- id: gen-besitzer
+  fall: gen
+  stufe: 1
+  name: Besitzer (Attribut)
+  frage: Wessen …?
+  muster: "„… des, der …“ (im Deutschen meist hinter dem Bezugswort)"
+  beispiel: vīlla dominī
+  uebersetzung: das Landhaus des Herrn
+- id: dat-besitzer
+  fall: dat
+  stufe: 2
+  name: Besitzer
+  frage: Wer hat …?
+  muster: "Dativ + esse: „… hat …“"
+  beispiel: Mihi liber est.
+  uebersetzung: Ich habe ein Buch.
+- id: dat-zweck
+  fall: dat
+  stufe: 2
+  name: Zweck
+  frage: Wozu?
+  muster: "„zum, zur …“ oder „als …“"
+  beispiel: Mūrī praesidiō sunt.
+  uebersetzung: Die Mauern dienen zum Schutz (sind zum Schutz da).
+- id: dat-vorteil
+  fall: dat
+  stufe: 2
+  name: Vorteil
+  frage: Für wen? Wofür?
+  muster: "„für …“"
+  beispiel: Servus dominō labōrat.
+  uebersetzung: Der Sklave arbeitet für den Herrn.
+- id: akk-praeposition
+  fall: akk
+  stufe: 3
+  name: Präposition mit Akkusativ
+  frage: Wohin? Wo? Wann? Wodurch?
+  muster: "ad zu, an, bei · per durch · post nach, hinter · ante vor · contrā gegen · prope nahe bei"
+  beispiel: ad forum
+  uebersetzung: zum Marktplatz
+- id: akk-in
+  fall: akk
+  stufe: 3
+  name: in mit Akkusativ
+  frage: Wohin?
+  muster: "„in (… hinein)“, „nach“, „auf“"
+  beispiel: in vīllam
+  uebersetzung: in das Landhaus (hinein)
+- id: abl-praeposition
+  fall: abl
+  stufe: 3
+  name: Präposition mit Ablativ
+  frage: Woher? Mit wem? Wovon?
+  muster: "ā/ab von · cum mit · dē von … herab, über · ē/ex aus · sine ohne · prō vor, für"
+  beispiel: cum amīcō
+  uebersetzung: mit dem Freund
+- id: abl-in
+  fall: abl
+  stufe: 3
+  name: in mit Ablativ
+  frage: Wo?
+  muster: "„in“, „auf“, „an“"
+  beispiel: in vīllā
+  uebersetzung: im Landhaus
+- id: abl-mittel
+  fall: abl
+  stufe: 4
+  name: Mittel
+  frage: Womit? Wodurch?
+  muster: "„mit“ oder „durch“ (nie bei Personen)"
+  beispiel: Gladiō pugnat.
+  uebersetzung: Er kämpft mit dem Schwert.
+- id: abl-grund
+  fall: abl
+  stufe: 4
+  name: Grund
+  frage: Weshalb? Warum?
+  muster: "„vor“, „aus“ oder „wegen“"
+  beispiel: Gaudiō rīdet.
+  uebersetzung: Er lacht vor Freude.
+- id: abl-trennung
+  fall: abl
+  stufe: 4
+  name: Trennung
+  frage: Woher? Wovon?
+  muster: "„von“ oder „aus“"
+  beispiel: Amīcum perīculō līberat.
+  uebersetzung: Er befreit den Freund aus der Gefahr.
+- id: abl-ort
+  fall: abl
+  stufe: 4
+  name: Ort
+  frage: Wo?
+  muster: "„zu“, „auf“ (in diesem Kapitel nur feste Wendungen)"
+  beispiel: "terrā marīque (-que: und)"
+  uebersetzung: zu Land und zu Wasser
+- id: abl-zeit
+  fall: abl
+  stufe: 4
+  name: Zeit
+  frage: Wann?
+  muster: "„im“, „in“, „an“ oder „bei“"
+  beispiel: hieme
+  uebersetzung: im Winter

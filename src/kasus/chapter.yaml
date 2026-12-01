@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Genitiv, Dativ, Ablativ
+summary: >-
+  Der Schrank der Fälle füllt sich: Genitiv als Besitzer, drei neue Karten für den Dativ, Präpositionen mit Akkusativ
+  und Ablativ und der Ablativ ohne Präposition.
+pages: [das-brauchst-du, genitiv-attribut, dativ-weitere-funktionen, praepositionen, ablativ-funktionen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kasus/genitiv-attribut/#gen-karte
+        - /kasus/genitiv-attribut/#gen-luecke
+        - /kasus/dativ-weitere-funktionen/#dat-karte
+    - exercises:
+        - /kasus/dativ-weitere-funktionen/#dat-alle
+        - /kasus/praepositionen/#prae-karte
+        - /kasus/praepositionen/#prae-luecke
+    - exercises:
+        - /kasus/ablativ-funktionen/#abl-karte
+        - /kasus/ablativ-funktionen/#abl-fragen
