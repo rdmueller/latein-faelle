@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -43,7 +43,9 @@ passend, auch wenn ein Genitiv wie amor patris zwei Lesarten hat.
   Glosse, kein `ahead` (es ist kein `requires` der Seite) (creator's words: „sonst mit Glosse“).
 - Formen aus #529 Stufe 7-8 (u-, e-Deklination, i-Stämme, Zahlwörter) jetzt ohne Glosse (creator's words); Guide
   anpassen.
-- Geschichte (guess): weiter in der Schreibstube; Onkel Gaius ist zurück und erzählt von seiner Reise, Lucia und Aulus
+- Kartennamen deutsch ohne Latein wie in Kapitel 1: Handelnder, Ziel, Teil vom Ganzen, Beschaffenheit, Vergleich; die
+  lateinischen Schulbegriffe einmal im Erklärtext (creator's words).
+- Geschichte (creator's words: „Ja, Onkel Gaius erzählt von seiner Reise“; jede Reiseangabe vorher prüfen): weiter in der Schreibstube; Onkel Gaius ist zurück und erzählt von seiner Reise, Lucia und Aulus
   (jetzt Stufe 7-8, gleiche Figuren) schreiben mit. Je Seite ein Szenenbild im bestehenden Stil, Gaius neu gezeichnet.
 - Kapitel 1 bleibt inhaltlich unverändert (creator's words).
 
@@ -61,9 +63,9 @@ Kapitel 2 `neue-karten` „Neue Karten für Genitiv und Ablativ“ (7-8), Ordner
 - `komparation-adjektive` steht in 9-10 (requires adjektive-dritte-deklination) und hat noch keine App → Komparative auf
   der Ablativ-Seite glossieren.
 - Neue Karten (Datensatz `src/data/karten.yaml`):
-  - Stufe 5, Genitiv: „Täter (subiectivus)“ – „Wer tut oder fühlt es?“ – „des, der …“ (amor patris: der Vater liebt);
-    „Ziel (obiectivus)“ – „Wen oder was trifft es?“ – „zu, vor, nach …“ (amor patris: die Liebe zum Vater);
-    „geteiltes Ganzes (partitivus)“ – „Wovon ein Teil?“ – „von, unter …“ oder ohne Präposition (pars mīlitum, satis
+  - Stufe 5, Genitiv: „Handelnder“ (Schulbegriff Genitivus subiectivus, einmal im Text) – „Wer tut oder fühlt es?“ – „des, der …“ (amor patris: der Vater liebt);
+    „Ziel“ (Genitivus obiectivus) – „Wen oder was trifft es?“ – „zu, vor, nach …“ oder ein zusammengesetztes Wort (amor patriae: Vaterlandsliebe) (amor patris: die Liebe zum Vater);
+    „Teil vom Ganzen“ (Genitivus partitivus) – „Wovon ein Teil?“ – „von, unter …“ oder ohne Präposition (pars mīlitum, satis
     cibī, nihil novī).
   - Stufe 6, Ablativ: „Beschaffenheit“ – „Was für ein …? Wie beschaffen?“ – „von, mit …“, immer mit Adjektiv (vir magnā
     virtūte); „Vergleich“ – „Als wer oder was?“ – „als …“ nach Komparativ (maior patre = größer als der Vater; gleich:
@@ -119,8 +121,9 @@ Kapitel 2 `neue-karten` „Neue Karten für Genitiv und Ablativ“ (7-8), Ordner
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: Keine neue Seitenart, kein neuer Baustein und keine neue Übungsart; der Guide deckt alles ab) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Go für Recherche und Plan, mit zwei Änderungen. Kartennamen wie Kapitel 1 deutsch ohne Latein, Handelnder statt Täter, Ziel, Teil vom Ganzen oder geteiltes Ganzes (eins wählen), Beschaffenheit, Vergleich; lateinische Fachwörter einmal im Text. Geschichte mit Onkel Gaius ja, jede Reiseangabe prüfen.
 
 ### Answers
 
@@ -146,16 +149,17 @@ Quelle: Go des Orchestrators (Creator), Nachricht vom 2026-12-01 („creator's w
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: Kein neuer Baustein und keine neue Übungsart, Schubladen und KarteZiehen bleiben) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Go für Recherche und Plan, mit zwei Änderungen. Kartennamen wie Kapitel 1 deutsch ohne Latein, Handelnder statt Täter, Ziel, Teil vom Ganzen oder geteiltes Ganzes (eins wählen), Beschaffenheit, Vergleich; lateinische Fachwörter einmal im Text. Geschichte mit Onkel Gaius ja, jede Reiseangabe prüfen. Weiter mit der Musterseite genitiv-weitere-funktionen.
 
 ### Content method
 
@@ -197,7 +201,9 @@ Quelle: Go des Orchestrators (Creator), Nachricht vom 2026-12-01 („creator's w
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Slice 1: Seite neue-karten/genitiv-weitere-funktionen mit Karten Stufe 5 (Handelnder, Ziel, Teil vom Ganzen), chapter.yaml des Kapitels 2, Szenenbild mit Gaius; Musterseite; nicht parallel
+- [ ] Slice 2: Seite neue-karten/ablativ-weitere-funktionen mit Karten Stufe 6 (Beschaffenheit, Vergleich) und Rückblick bis Stufe 6, Szenenbild; nach Slice 1, nicht parallel
+<!-- tasks: slices (2 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
