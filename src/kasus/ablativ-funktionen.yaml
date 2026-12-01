@@ -57,6 +57,7 @@ blocks:
             neu: neu
             legendeBekannt: "gestrichelt, grau: kennst du aus „Sätze bauen und zerlegen“"
             legendeNeu: "dicker Rahmen: neu auf dieser Seite"
+            legendeFrueher: "dünner Rahmen: von einer früheren Seite dieser App"
         nojs: >-
           Der Schrank der Fälle. Ablativ, neu: Mittel („Womit? Wodurch?“, „mit“ oder „durch“, nie bei Personen; Gladiō
           pugnat. – Er kämpft mit dem Schwert.), Grund („Weshalb?“, „vor“, „aus“ oder „wegen“; Gaudiō rīdet. – Er lacht
@@ -75,7 +76,7 @@ blocks:
           - ["Wann? → Zeit", "im, in, an, bei"]
       - type: text
         text: >-
-          Das Mittel ist ein Ding, nie eine Person: Mit einem Menschen zusammen heißt es cum (cum amīcō). Einen Ort ohne
+          Das Mittel ist ein Ding oder ein Tier, nie eine Person: Mit einem Menschen zusammen heißt es cum (cum amīcō). Einen Ort ohne
           Präposition gibt es in diesem Kapitel nur in festen Wendungen wie terrā marīque (-que: und). Oft passen im
           Deutschen mehrere Präpositionen: „mit dem Schwert“ oder „durch das Schwert“.
       - type: note
@@ -83,7 +84,7 @@ blocks:
         blocks:
           - type: text
             text: >-
-              Ein Ablativ heißt nicht immer „mit“. Frag zuerst: Werkzeug, Grund, Trennung, Ort oder Zeit? Dann wähle
+              Ein Ablativ heißt nicht immer „mit“. Frag zuerst: Mittel, Grund, Trennung, Ort oder Zeit? Dann wähle
               die deutsche Präposition, die zum Sinn passt.
   - type: section
     id: woerter
@@ -110,6 +111,10 @@ blocks:
           - target: annus
             source: das Jahr
             forms: [annī]
+            gender: m
+          - target: puer
+            source: der Junge
+            forms: [puerī]
             gender: m
           - target: mīles
             source: der Soldat
@@ -140,7 +145,7 @@ blocks:
             forms: [pecūniae]
             gender: f
           - target: eā, eō
-            source: dieser, diesem (Ablativ von is, ea, id)
+            source: "(in) dieser, diesem: Ablativ von is, ea, id (eā nocte: in dieser Nacht)"
           - target: pugnant; nāvigant
             source: sie kämpfen; sie segeln
           - target: fugiunt; dormit
@@ -169,6 +174,7 @@ blocks:
             right: Weshalb?
           - left: Hostem oppidō expellit.
             right: "Woher? Wovon?"
+        distractors: [Wohin?]
         explanation: >-
           eā nocte „in dieser Nacht“ (Zeit), stilō „mit dem Griffel“ (Mittel), dolōre „vor Schmerz“ (Grund), oppidō „aus
           der Stadt“ (Trennung).
@@ -198,7 +204,7 @@ blocks:
                 - wahl: dat
                   message: "-ō kann in der o-Deklination Dativ oder Ablativ sein. Bekommt das Pferd etwas, oder ist es ein Mittel?"
                 - wahl: abl-trennung
-                  message: "Die Trennung fragt „Woher?“. Woher er kommt, sagt hier in oppidum nicht. Wie kommt er?"
+                  message: "in oppidum sagt, wohin er kommt. Sagt equō, woher er kommt, oder wie er kommt?"
               regel: "Frag nach dem Sinn: Wie kommt der Händler in die Stadt?"
               deutsch: Der Händler kommt mit dem Pferd in die Stadt.
             - vor: ""
@@ -208,7 +214,7 @@ blocks:
               karte: abl-zeit
               falsch:
                 - wahl: abl-mittel
-                  message: "Ein Mittel ist ein Werkzeug (gladiō). Ist der Sommer ein Werkzeug?"
+                  message: "Ein Mittel ist ein Werkzeug (sagittā: mit dem Pfeil). Ist der Sommer ein Werkzeug?"
               regel: "aestās ist eine Jahreszeit. Welche Frage beantwortet das Wort?"
               deutsch: Im Sommer segeln die Seeleute.
             - vor: Servī
@@ -219,10 +225,12 @@ blocks:
               karte: abl-grund
               falsch:
                 - wahl: abl-mittel
-                  message: "Ein Mittel benutzt man wie ein Werkzeug (gladiō). Benutzen die Sklaven die Furcht?"
+                  message: "Ein Mittel benutzt man wie ein Werkzeug (sagittā: mit dem Pfeil). Benutzen die Sklaven die Furcht?"
+                - wahl: abl-trennung
+                  message: "Fliehen sie von einem Ort weg, den das Wort nennt? Oder sagt es, weshalb sie fliehen?"
               regel: "Furcht ist ein Gefühl. Welche Frage beantwortet ein Gefühl, das jemanden handeln lässt?"
               deutsch: Die Sklaven fliehen aus Furcht.
-            - vor: Mīlitēs hostēs
+            - vor: Mīlitēs hostem
               markiert: silvā
               nach: expellunt.
               fall: abl
@@ -233,15 +241,16 @@ blocks:
                 - wahl: abl-mittel
                   message: "Mit einem Wald vertreibt man niemanden. Wohin oder woher geht es beim Vertreiben?"
               regel: "Beim Vertreiben muss jemand weg. Welche Frage stellst du dann?"
-              deutsch: Die Soldaten vertreiben die Feinde aus dem Wald.
+              deutsch: Die Soldaten vertreiben den Feind aus dem Wald.
             - vor: Mīlitēs
               markiert: terrā marīque
               nach: pugnant.
+              glosse: "marī: Ablativ von mare (Meer); -que: und"
               fall: abl
               karte: abl-ort
               falsch:
                 - wahl: abl-mittel
-                  message: "Land und Meer sind keine Werkzeuge. Wo kämpfen die Soldaten?"
+                  message: "Land und Meer sind keine Werkzeuge. Was sagt eine feste Wendung wie diese?"
               regel: "terrā marīque ist eine feste Wendung. Welche Karte gehört zu ihr?"
               deutsch: Die Soldaten kämpfen zu Land und zu Wasser.
             - vor: Aulus
@@ -304,34 +313,44 @@ blocks:
         explanation: "Beim Mittel passen „mit“ und „durch“."
       - type: language-task
         id: abl-uebersetzen
-        task: "Lucia und Aulus übersetzen den Schluss von Gaius' Brief. Übersetze ins Deutsche."
+        task: "Lucia und Aulus übersetzen den Schluss von Gaius' Brief. Übersetze ins Deutsche. (marī: Ablativ von mare, Meer; -que: und; metū: Ablativ von metus, Furcht; tacent: sie schweigen)"
         languages: { source: de, target: la }
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
           - target: Eō annō terrā marīque labōrāvī.
-            source: "(In diesem Jahr|Dieses Jahr) (habe ich zu Land und zu Wasser gearbeitet|arbeitete ich zu Land und zu Wasser)."
-            accepted: ["Ich habe (in diesem Jahr|dieses Jahr) zu Land und zu Wasser gearbeitet."]
+            source: "(In diesem Jahr|Dieses Jahr) habe ich zu (Land|Lande) und zu Wasser gearbeitet."
+            accepted:
+              [
+                "Ich habe (in diesem Jahr|dieses Jahr) zu (Land|Lande) und zu Wasser gearbeitet.",
+                "Ich arbeitete (in diesem Jahr|dieses Jahr) zu (Land|Lande) und zu Wasser.",
+                "(In diesem Jahr|Dieses Jahr) arbeitete ich zu (Land|Lande) und zu Wasser.",
+                "Zu (Land|Lande) und zu Wasser habe ich (in diesem Jahr|dieses Jahr) gearbeitet.",
+              ]
             mistakes:
               - answer: Mit diesem Jahr habe ich zu Land und zu Wasser gearbeitet.
                 message: "Ein Jahr ist kein Werkzeug. Welche Frage beantwortet eō annō, und welche deutsche Präposition passt dazu?"
           - target: Nautae metū tacent.
             source: "Die Seeleute schweigen (aus|vor) (Furcht|Angst)."
-            accepted: ["(Aus|Vor) (Furcht|Angst) schweigen die Seeleute."]
+            accepted:
+              [
+                "Die Seeleute schweigen wegen (der|ihrer) (Furcht|Angst).",
+                "(Aus|Vor) (Furcht|Angst) schweigen die Seeleute.",
+              ]
             mistakes:
               - answer: Die Seeleute schweigen mit Furcht.
-                message: "Ein Ablativ heißt nicht immer „mit“. Furcht ist hier der Grund: Welche Präposition passt im Deutschen?"
+                message: "Ein Ablativ heißt nicht immer „mit“. Was sagt metū hier über das Schweigen, und welche Präposition passt dazu?"
         explanation: "eō annō „in diesem Jahr“ (Zeit), terrā marīque „zu Land und zu Wasser“ (Ort), metū „aus Furcht“ (Grund)."
       - type: text
         text: "Gaius kommt bald nach Rom zurück. Dann erzählt er Lucia und Aulus von seiner Reise."
   - type: section
     id: rueckblick
-    title: Der Schrank nach Kapitel 1
+    title: Der Schrank nach diesem Kapitel
     blocks:
       - type: text
         text: >-
           So sieht Flavias Schrank jetzt aus. Die meisten Schubladen haben mehrere Karten: Du öffnest sie mit der Endung und
-          ziehst die Karte mit der Frage, die der Satz stellt. Lucia und Aulus können nun Briefe selbst lesen.
+          ziehst die Karte mit der Frage, die der Satz stellt. Lucia und Aulus lesen jetzt jeden Brief ohne Hilfe.
       - type: vue-component
         component: Schubladen
         props:
@@ -340,12 +359,13 @@ blocks:
           bis: 4
           neu: 0
           texte:
-            titel: Schrank der Fälle nach Kapitel 1
+            titel: Schrank der Fälle nach diesem Kapitel
             leer: noch leer
             neu: neu
             legendeBekannt: "gestrichelt, grau: kennst du aus „Sätze bauen und zerlegen“"
             legendeNeu: "dicker Rahmen: neu auf dieser Seite"
+            legendeFrueher: "dünner Rahmen: von einer früheren Seite dieser App"
         nojs: >-
-          Der Schrank der Fälle nach Kapitel 1. Nominativ: Subjekt. Genitiv: Besitzer (Attribut). Dativ: Dativobjekt,
+          Der Schrank der Fälle nach diesem Kapitel. Nominativ: Subjekt. Genitiv: Besitzer (Attribut). Dativ: Dativobjekt,
           Besitzer, Zweck, Vorteil. Akkusativ: Akkusativobjekt, Präposition mit Akkusativ, in mit Akkusativ. Ablativ:
           Präposition mit Ablativ, in mit Ablativ, Mittel, Grund, Trennung, Ort, Zeit.

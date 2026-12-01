@@ -19,7 +19,7 @@ blocks:
       - type: figure
         image: images/szene-fundkiste.svg
         alt: "Lucia, Aulus und Tante Flavia an der Fundkiste der Schreibstube"
-        caption: "Lucia und Aulus räumen die Fundkiste aus, Tante Flavia schaut zu. Hinten steht der Schrank mit fünf Schubladen."
+        caption: "Lucia und Aulus an der Fundkiste mit einer Wachstafel und einer Briefrolle, Tante Flavia schaut zu. Hinten steht der Schrank mit fünf Schubladen."
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: single-choice
@@ -28,7 +28,7 @@ blocks:
         options:
           - text: Aulus und die Tafel
             correct: false
-            info: "„und“ heißt et (Mārcus et Iūlia). Steht hier et?"
+            info: "„und“ heißt et (nauta et servus). Steht hier et?"
           - text: eine Tafel für Aulus
             correct: false
             info: "„Für jemanden“ steht in einem anderen Fall. Welcher Fall der o-Deklination endet im Singular auf -ī?"
@@ -45,7 +45,8 @@ blocks:
           In der Schreibstube steht ein Schrank, in dem Flavia Karten sammelt: der **Schrank der Fälle**. Jeder Fall
           hat eine Schublade. Jede **Funktionskarte** zeigt eine Aufgabe, die der Fall im Satz haben kann: oben ihren
           Namen, dann die Frage, die sie beantwortet, dann ein Muster für die Übersetzung und ein Beispiel. Die grauen
-          Karten kennst du von der Seite davor: Subjekt, Akkusativobjekt und Dativobjekt. Jede Schublade hat bisher
+          Karten kennst du aus „Sätze bauen und zerlegen“: Subjekt, Akkusativobjekt und Dativobjekt; die Seite davor hat
+          sie wiederholt. Jede Schublade hat bisher
           höchstens eine Karte, die Genitiv-Schublade noch keine. Seite für Seite kommen Karten dazu.
       - type: vue-component
         component: Schubladen
@@ -60,6 +61,7 @@ blocks:
             neu: neu
             legendeBekannt: "gestrichelt, grau: kennst du aus „Sätze bauen und zerlegen“"
             legendeNeu: "dicker Rahmen: neu auf dieser Seite"
+            legendeFrueher: "dünner Rahmen: von einer früheren Seite dieser App"
         nojs: >-
           Der Schrank der Fälle mit fünf Schubladen. Nominativ: Subjekt (Wer oder was?). Genitiv, neu: Besitzer
           (Attribut), Frage „Wessen …?“, Übersetzung „… des, der …“, Beispiel vīlla dominī – das Landhaus des Herrn.

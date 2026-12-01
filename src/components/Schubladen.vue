@@ -34,12 +34,17 @@ const props = defineProps<{
     legendeBekannt: string;
     /** Legend: new cards. */
     legendeNeu: string;
+    /** Legend: cards of earlier pages of this app (thin solid frame). */
+    legendeFrueher: string;
   };
 }>();
 
 const liste = computed(() => schubladen(props.faelle, props.karten, props.bis));
 const mitNeu = computed(() => props.karten.some((k) => istNeu(k, props.neu) && k.stufe <= props.bis));
 const mitBekannt = computed(() => props.karten.some((k) => bekannt(k)));
+const mitFrueher = computed(() =>
+  props.karten.some((k) => !bekannt(k) && !istNeu(k, props.neu) && k.stufe <= props.bis),
+);
 </script>
 
 <template>
@@ -71,6 +76,7 @@ const mitBekannt = computed(() => props.karten.some((k) => bekannt(k)));
       <li v-if="mitBekannt">
         <span class="schubladen-probe schubladen-bekannt" aria-hidden="true"></span>{{ texte.legendeBekannt }}
       </li>
+      <li v-if="mitFrueher"><span class="schubladen-probe" aria-hidden="true"></span>{{ texte.legendeFrueher }}</li>
       <li v-if="mitNeu">
         <span class="schubladen-probe schubladen-neu" aria-hidden="true"></span>{{ texte.legendeNeu }}
       </li>

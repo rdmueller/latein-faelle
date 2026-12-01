@@ -53,7 +53,7 @@
   fall: dat
   stufe: 2
   name: Vorteil
-  frage: Für wen?
+  frage: Für wen? Wofür?
   muster: "„für …“"
   beispiel: Servus dominō labōrat.
   uebersetzung: Der Sklave arbeitet für den Herrn.
@@ -61,7 +61,7 @@
   fall: akk
   stufe: 3
   name: Präposition mit Akkusativ
-  frage: Wohin? Wann? Wodurch?
+  frage: Wohin? Wo? Wann? Wodurch?
   muster: "ad zu, an, bei · per durch · post nach, hinter · ante vor · contrā gegen · prope nahe bei"
   beispiel: ad forum
   uebersetzung: zum Marktplatz
@@ -101,7 +101,7 @@
   fall: abl
   stufe: 4
   name: Grund
-  frage: Weshalb?
+  frage: Weshalb? Warum?
   muster: "„vor“, „aus“ oder „wegen“"
   beispiel: Gaudiō rīdet.
   uebersetzung: Er lacht vor Freude.

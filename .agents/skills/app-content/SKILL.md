@@ -94,8 +94,8 @@ Präpositionen (apud, inter, sub …).
   (Attribut); Dativ: Besitzer, Zweck, Vorteil; Akkusativ: Präposition mit Akkusativ, in mit Akkusativ; Ablativ:
   Präposition mit Ablativ, in mit Ablativ, Mittel, Grund, Trennung, Ort, Zeit.
 - Fragen (immer genau so): Subjekt „Wer oder was?“, Akk.-Objekt „Wen oder was?“, Dat.-Objekt „Wem?“, Gen. Besitzer
-  „Wessen …?“, Dat. Besitzer „Wer hat …?“, Zweck „Wozu?“, Vorteil „Für wen?“, Präpositionen mit Akk. „Wohin? Wann?
-  Wodurch?“, in mit Akk. „Wohin?“, Präpositionen mit Abl. „Woher? Mit wem? Wovon?“, in mit Abl. „Wo?“, Mittel „Womit?
+  „Wessen …?“, Dat. Besitzer „Wer hat …?“, Zweck „Wozu?“, Vorteil „Für wen? Wofür?“, Präpositionen mit Akk. „Wohin? Wo?
+  Wann? Wodurch?“, in mit Akk. „Wohin?“, Präpositionen mit Abl. „Woher? Mit wem? Wovon?“, in mit Abl. „Wo?“, Mittel „Womit?
   Wodurch?“, Grund „Weshalb?“, Trennung „Woher? Wovon?“, Ort „Wo?“, Zeit „Wann?“.
 - Übersetzungen: nie nur eine deutsche Präposition, wo mehrere gleichwertig sind (mit/durch, aus/vor, von/aus);
   Übungen akzeptieren alle.
@@ -211,7 +211,9 @@ auf; in (+ Abl.) in, auf, an; per (+ Akk.) durch; post (+ Akk.) nach, hinter; an
 gegen; prope (+ Akk.) nahe bei; ā/ab (+ Abl.) von; cum (+ Abl.) mit; dē (+ Abl.) von (… herab), über; ē/ex (+ Abl.)
 aus; sine (+ Abl.) ohne; prō (+ Abl.) vor, für.
 Neue Wörter hier eintragen, wenn eine Seite sie zuerst braucht, erst nach der Prüfung in Wiktionary. Jedes Wort
-steht im Wortblock der Seite, auf der es zuerst vorkommt (auch in Erklärung, Schrank und Merke).
+steht im Wortblock der Seite, auf der es zuerst vorkommt (auch in Erklärung, Merke und Rückmeldungen), oder trägt
+dort eine Glosse in Klammern. Ausnahme (guess): Die Beispiele der Funktionskarten im Schrank zeigen ihre Übersetzung
+direkt daneben; ihre Wörter brauchen keinen Wortblock-Eintrag, solange keine Übung sie verwendet.
 
 ## Adding a chapter or round
 
@@ -253,4 +255,6 @@ Aus dieser App (Fachprüfung der Musterseite):
 - Rückmeldungen nennen Verben in der Form, die im Wortblock steht (dat „er, sie gibt“), nicht im Infinitiv, solange
   die Seite keinen Infinitiv einführt (Lernenden-Check).
 - Ein Bildwort hat genau einen Namen („Funktionskarte“/„Karte“, nie „Merkkarte“) (Lernenden-Check).
+- Eine Regel „Dativ bei esse = Besitzer“ widerlegt die Karte Zweck (praesidiō/ūsuī esse): „Person im Dativ bei
+  esse“ sagen. Zwei Nomen auf -ēs (Nom./Akk. Pl.) in einem Satz haben zwei Lesarten (Fachprüfung Seiten 2–4).
 - Jedes Wort im Kartenbeispiel hat in der App eine Bedeutung (clāmāre heißt „rufen“, nicht „schreien“); -que glossieren.

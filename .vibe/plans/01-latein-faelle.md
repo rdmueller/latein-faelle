@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -108,6 +108,23 @@ qualitatis“, die Karte „subiectivus, obiectivus, partitivus“ beim Genitiv 
 - ablativ-funktionen: Sie sehen fünf Ablative ohne Präposition, stellen jedem die Fragen Womit? Weshalb? Woher? Wo?
   Wann? und finden die passende Karte am Sinn des Satzes. Fehlvorstellung: Ablativ immer „mit“ übersetzen; die
   Funktion an der Endung statt am Sinn bestimmen; nur eine deutsche Präposition gelten lassen.
+
+### Prüfungen in Code (was ich behoben habe)
+
+- Musterseite, Fachprüfung: zweideutige Sätze in Karte ziehen ersetzt (Amīcae puellae rīdent; stilum Lūciae quaerit),
+  Genitiv-Stellung nur fürs Deutsche, Deklination bei -ae/-ī, Regeltexte ohne Lösung, Kartenbeispiele (Gaudiō rīdet,
+  hieme, -que). Creator: gen-luecke ohne quaerit.
+- Musterseite, Lernenden-Check: Einstieg nicht mehr per Sg./Pl. lösbar, ein Name für die Karten, Bezugswort erklärt,
+  Fokus ≠ Auswahl, Aufgaben starten bei 1, Textmenge < 350.
+- Seiten 2–4, Fachprüfung: „Mīlitēs hostēs …“ zweideutig → hostem; Glosse marī/-que/metū; Akk.-Präpositionen auch „Wo?“;
+  „Dativ bei esse = Besitzer“ widerlegte die Karte Zweck → „Person im Dativ bei esse“; Regeltexte ohne Kartenfrage;
+  fehlende Meldungen (Zweck, Trennung, in mit Abl.); weitere Übersetzungsvarianten; nur ein Bote.
+- Ganze App, Lernenden-Check: Legende nennt jetzt auch Karten früherer Seiten (dünner Rahmen); Herkunft der grauen Karten
+  richtig; Recap-Übung ohne ganze Übersetzung; Rückmeldungen ohne Lösung (Dativ); Bildunterschriften passen zum Text;
+  ein Sohn statt Söhne; Wegbeschreibung ohne Aulus als Begleiter; Cornelia statt Flavia am Tor; puer im Wortblock;
+  Ablenker in abl-fragen; „Kapitel 1“ → „dieses Kapitel“; Grund „Weshalb? Warum?“.
+- Bewusst gelassen: Hinweis „erfunden“ steht in intro und auf der ersten Inhaltsseite (Regel); Flavia mit grauen
+  Haaren (Content-Guide); „Loslegen“ überspringt die Wiederholungsseite (Laufzeit, `recap-no-setting`).
 
 ### Wie Lernende üben
 
@@ -338,9 +355,9 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
 <!-- tasks: pages (4 added): the other pages or screens, after the pattern -->
 - [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [x] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit
@@ -353,7 +370,7 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
