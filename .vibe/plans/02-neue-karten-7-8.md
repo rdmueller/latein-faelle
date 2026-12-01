@@ -245,14 +245,14 @@ Quelle: Go des Orchestrators (Creator), Nachricht vom 2026-12-01 („creator's w
 - [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
       Creator: Ja, darf online. Beide Korrekturen geprüft. Ich gebe PR #3 an den Menschen zum Squash-Merge.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Der Plan kommt über einen eigenen PR von increment/retro-7-8 nach main, nicht als Push auf main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Den Listing-PR stellt der Orchestrator bzw. der Mensch, nicht der Builder) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -260,16 +260,26 @@ Quelle: Go des Orchestrators (Creator), Nachricht vom 2026-12-01 („creator's w
 
 ## Retrospective
 
-<!-- At the end of Commit. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints Recherche+Plan (a, zusammen), Musterseite (b) und Veröffentlichen (c) bestanden. PR #3 vom
+Menschen als Squash-Commit b57e2f0 auf main gemergt; Pages-Lauf erfolgreich, „published at
+https://rdmueller.github.io/latein-faelle/“. Live geprüft bei 360 px: alle 12 Seiten (Start, Recap, 4 + 2 Lernseiten,
+3 Selbsteinschätzungen, Medien) HTTP 200, kein seitliches Scrollen, keine Skriptfehler, Bilder geladen. Geänderter
+Eintrag (grades [6, 7, 8, 9], summary um Kapitel 2) an den Orchestrator; den Listing-PR stellt er bzw. der Mensch.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3: (1) Musterseite freigegeben, hostium-Meldung mit -ium/-um; (2) Checkpoint (c) fast: Beschaffenheit nur am Nomen
+(Ablativ der Art und Weise beim Verb), „vor oder nach dem Komparativ“ statt „meist davor“; (3) Ja zum Veröffentlichen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Kein `scope`; Branchname `increment/7-8` statt `increment/<NN>-<name>` (creator's words).
+- Slices nacheinander, keine Sub-Agents fürs Schreiben (Slice 2 hängt an Karten und Wortliste von Slice 1).
+- Checkpoint (b) vor Slice 2 gezeigt, wie vom Creator verlangt; im Plan steht der Checkpoint nach den Slices und wurde
+  danach mit seinen Worten abgehakt.
+- Legende des Schranks über dem Schrank auf allen Seiten (Komponente; Kapitel 1 sonst unverändert).
+- `accepted`-Varianten in Kapitel 1 ausgeschrieben, weil der Fehler alle Seiten betraf (feedback-applied-everywhere).
+- Szenenbild-Skript schreibt alle Bilder neu: Bilder von Kapitel 1 danach mit git zurückgesetzt.
+- Selbsteinschätzung mit Karte ziehen kann Sätze mit Karten aus Kapitel 1 ziehen (Laufzeit; Tooling-Fund).
