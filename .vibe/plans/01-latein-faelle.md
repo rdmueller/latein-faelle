@@ -25,15 +25,126 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende der Stufen 5-6 (1. und 2. Lernjahr Latein) lernen, dass ein lateinischer Fall im Satz verschiedene
+Aufgaben haben kann: Sie bestimmen an einem Satz die Funktion von Genitiv, Dativ, Ablativ und Präpositionalausdruck
+(„Kasus-Schubladen“ mit Funktionskarten) und wählen die passende deutsche Übersetzung.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer`: Lernende brauchen pro Funktion eine Erklärung mit Beispiel, bevor sie üben; Kapitel 2 baut
+  Seiten an. Vom Orchestrator vor dem Start gesetzt (creator's words: „Archetyp `explainer` gesetzt“).
+- Einheiten-App: `subject: latein`, kein `strand`, `explainerFocus: competency`; alle Seiten im Strang satzlehre
+  (creator's words, Bauauftrag #533).
+- Erste Version nur Kapitel 1 (5-6); Kapitel 2 (7-8) später als `increment/7-8`, nach Go (creator's words).
+- Leitbild „Kasus-Schubladen“: ein Schrank mit einer Schublade je Fall, darin Funktionskarten (Name, Frage,
+  Übersetzungsmuster) (creator's words). Die Karten aus #532 (Subjekt, Akk.-Objekt, Dat.-Objekt) liegen schon grau in
+  ihren Schubladen; jede Seite legt neue Karten dazu (guess).
+- Zwei Vue-Bausteine nach Vorbild #532 (guess): `Schubladen` (nur Anzeige, HTML/CSS) und `KarteZiehen`
+  (Übungsbaustein: Schublade öffnen = Fall wählen, Karte ziehen = Funktion wählen). Grund: Zwei-Schritt-Antwort
+  (Fall, dann Funktion) mit Schubladenbild kann kein eingebauter Block.
+- Geschichte (guess): erfunden, Schreibstube am Forum in Rom; siehe Notes.
+- Sprache: nur Deutsch; Latein als Beispielsprache mit Makrons (creator's words: gemeinsame Regeln).
+- Kein Hören/Sprechen: keine Stimme für Latein, Reflexionssprache (creator's words).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Fach, Strang, Kompetenzen
+
+- Fach `latein`, Karte `map/latein.yaml` (lernapps/apps, Klon vom 2026-12-01, und
+  https://lernapps.net/apps/map/latein.json): `explainerFocus: competency` → Einheiten-App, alle Kompetenzen im Strang
+  `satzlehre`. Keine der sechs Kompetenzen hat bisher eine App (`practisedBy` leer).
+- Der Bauauftrag #533 bringt die Kompetenzen mit (map-assignment: Inhalt vom Creator). Abgedeckt:
+
+Kapitel 1 „Genitiv, Dativ, Ablativ“ (5-6), erste Version:
+
+| Seite | id | Schritt / öffnet | requires | „Ich kann …“ (Karte) |
+|---|---|---|---|---|
+| das-brauchst-du | `recap: [latein/attribut, latein/objekte, latein/adverbiale-bestimmung]` | – | – | (drei Sätze der Karte) |
+| genitiv-attribut | `genitiv-attribut` | 5-6/5, öffnet 1 | attribut | einen Genitiv als Attribut erkennen und übersetzen, zum Beispiel villa domini „das Landhaus des Herrn“. |
+| dativ-weitere-funktionen | `dativ-weitere-funktionen` | 5-6/5, öffnet 1 | objekte | den Dativ des Besitzers, des Zwecks und des Vorteils erkennen und übersetzen, zum Beispiel mihi liber est „ich habe ein Buch“. |
+| praepositionen | `praepositionen` | 5-6/5, öffnet 4 | adverbiale-bestimmung | Präpositionen mit Akkusativ und mit Ablativ unterscheiden und Präpositionalausdrücke übersetzen. |
+| ablativ-funktionen | `ablativ-funktionen` | 5-6/6, öffnet 3 | praepositionen | den Ablativ ohne Präposition als Mittel, Grund, Trennung, Ort oder Zeit erkennen und passend übersetzen. |
+
+Kapitel 2 „Neue Karten für Genitiv und Ablativ“ (7-8), später: `genitiv-weitere-funktionen` (requires
+genitiv-attribut; Karte: subiectivus, obiectivus, partitivus), `ablativ-weitere-funktionen` (requires
+ablativ-funktionen; Karte: Beschaffenheit, Vergleich). Hinweis: Der Bauauftrag nennt für Kap. 2 „partitivus/obiectivus/
+qualitatis“, die Karte „subiectivus, obiectivus, partitivus“ beim Genitiv und den Ablativ der Beschaffenheit
+(= qualitatis) beim Ablativ. Im Inkrement gilt die Karte.
+
+- Wiederholung: `attribut`, `objekte`, `adverbiale-bestimmung` übt #532 (https://rdmueller.github.io/latein-saetze/),
+  dort noch nicht als `practisedBy` eingetragen → Sammel-Wiederholung „Das brauchst du hier“ am Kapitelanfang, ohne
+  Setting, Figuren und Bild (`recap-no-setting`), mit Link auf #532.
+- Formen: nur, was #529 Kap. 1–3 (a-, o-, 3. Dekl., u-, e-Dekl., i-Stämme, Zahlwörter, Adjektive), #531 Kap. 1–4
+  (Präsens, Imperfekt, Perfekt, Plusquamperfekt, esse/posse, ferre, īre, velle) und #530 Kap. 1 (ego, tū, nōs, vōs,
+  is/ea/id, Possessiv, sē/sibi/suus) lehren. Formen, die #529 erst in Stufe 7-8 lehrt (u-Dekl. metū, ūsuī; i-Stamm
+  mare; prīmus), stehen nur mit Glosse (guess).
+- Begriffe, Bedeutungen und Längen wie in #529–#532 (Content-Guides gelesen 2026-12-01).
+
+### Seiten und Voraussetzungen
+
+- Ein Kapitel, fünf Seiten: Wiederholung, dann eine Seite je Kompetenz in der Reihenfolge der Karte (Schritt 5, 5, 5,
+  6). Genitiv vor Dativ, weil der Genitiv-Schublade noch keine Karte hat (leerste Schublade zuerst); Präpositionen
+  vor Ablativ nach `requires`.
+- genitiv-attribut braucht: Attribut (Wiederholung), Genitivformen a-/o-/3. Dekl. (#529, Link).
+- dativ-weitere-funktionen braucht: Dativobjekt (Wiederholung), Dativformen, mihi/tibi/nōbīs/vōbīs/eī (#530, Link),
+  esse (#531, Link).
+- praepositionen braucht: adverbiale Bestimmung (Wiederholung), Akkusativ- und Ablativformen (#529, Link).
+- ablativ-funktionen braucht: praepositionen (Vorseite), Ablativformen (#529, Link).
+
+### Wie Lernende hinkommen, welche Fehlvorstellung die Rückmeldung fängt
+
+- genitiv-attribut: Sie vergleichen „vīlla“ allein und „vīlla dominī“ und fragen „Wessen?“; sie leiten das Muster
+  „der/des …“ selbst ab, indem sie die Karte an zwei Sätzen ausprobieren. Fehlvorstellung: -ī/-ae immer als Nom. Pl.
+  lesen (dominī „die Herren“) oder den Genitiv als eigenes Satzglied ans Prädikat hängen.
+- dativ-weitere-funktionen: Sie übersetzen „Mihi liber est“ erst wörtlich („Mir ist ein Buch“) und merken, dass das
+  Deutsch holpert → Karte „Besitzer: Wer hat? → ‚ich habe‘“. Zweck und Vorteil über die Frage „Wozu?/Für wen?“.
+  Fehlvorstellung: jeden Dativ als „Wem?“-Objekt übersetzen; beim Besitzer das Buch zum Subjekt des deutschen
+  Satzes machen.
+- praepositionen: Sie sortieren Präpositionalausdrücke nach der Endung des Nomens (Akk. -am/-um/-em, Abl. -ā/-ō/-e)
+  und entdecken bei *in* zwei Fragen (Wohin? / Wo?). Fehlvorstellung: in immer „in“ übersetzen; die Präposition
+  ohne ihren Fall lernen; in + Akk. als „wo?“.
+- ablativ-funktionen: Sie sehen fünf Ablative ohne Präposition, stellen jedem die Fragen Womit? Weshalb? Woher? Wo?
+  Wann? und finden die passende Karte am Sinn des Satzes. Fehlvorstellung: Ablativ immer „mit“ übersetzen; die
+  Funktion an der Endung statt am Sinn bestimmen; nur eine deutsche Präposition gelten lassen.
+
+### Wie Lernende üben
+
+- Muster aus `foreign-languages.md`, angepasst an Latein als Reflexionssprache (kein Hören/Sprechen, keine
+  Kommunikationssituation): Funktion erkennen (Karte ziehen: Fall, dann Funktion), Frage zuordnen (matching
+  Wortgruppe → Frage), Übersetzung wählen (single-choice, drei deutsche Sätze), Form wählen (`language-task`
+  `choice`: Präposition oder Endung in der Lücke), Stimmt das? (`true-false` mit `hint`), Übersetzen ins Deutsche
+  (`language-task` `to-source`, alle gleichwertigen Varianten), Alle Möglichkeiten (multiple-choice).
+- Jede Seite: mind. 4 Übungen leicht → schwer, Einstieg vor der Regel, Mischung von Seite zu Seite anders.
+
+### Umfang
+
+- Drin: Funktionen von Genitiv (possessivus als Attribut), Dativ (Besitzer, Zweck sparsam, Vorteil), Präpositionen
+  mit Akk. (ad, in [wohin?], per, post, ante, contrā, prope) und mit Abl. (ā/ab, cum, dē, ē/ex, in [wo?], sine,
+  prō), Ablativ ohne Präposition (Mittel, Grund, Trennung, Ort nur feste Fälle wie terrā marīque, Zeit wie eō annō,
+  prīmā lūce).
+- Draußen: Kasusformen (#529), Satzglieder als Thema (#532), Ablativus absolutus (#534), Genitiv partitivus/obiectivus/
+  subiectivus und Ablativ der Beschaffenheit/des Vergleichs (Kap. 2), Ablativ der Begleitung/Art und Weise ohne
+  Präposition (Karte fordert ihn nicht; cum + Abl. steht bei den Präpositionen), doppelter Dativ (nicht verlangt),
+  Lokativ (Rōmae).
+- Datenumfang: alle Funktionen, die die Karte in den vier „Ich kann“-Sätzen nennt; Präpositionen: die 14 aus dem
+  Bauauftrag (7 mit Akk., 7 mit Abl., in doppelt). Keine weiteren (apud, inter, sub …) in Kap. 1 (guess).
+- Sprachen: Deutsch; lateinische Beispiele mit Makrons. Übersetzungen: alle gleichwertigen deutschen Präpositionen
+  (mit/durch, aus/vor, von/aus) gelten.
+
+### Quellen
+
+- Lernlandkarte Latein (siehe oben), gelesen 2026-12-01.
+- Content-Guides #529–#532 (Klone rdmueller/latein-deklination, -konjugation, -pronomen, -saetze; nur gelesen).
+- en.wiktionary.org (`action=raw`, Kopfzeilen la-noun/la-verb/la-prep …), 2026-12-01: Längen jedes Lemmas, Liste im
+  Content-Guide.
+- Wikipedia (de) „Ablativ“, Abschnitt Latein (`action=raw`, 2026-12-01): ablativus instrumenti „Womit? Wodurch?“,
+  übersetzt mit „mit“ oder „durch“, nie bei Personen; separativus „Woher? Wovon?“; Lokativ/Ortsangabe als
+  Grundfunktion. Grund (causae) und Zeit (temporis) stehen dort nicht im gelesenen Teil → aus Karte (iCan) und
+  Bauauftrag (Fragen „Weshalb?“, „Wann?“).
+- Wikipedia (de) „Genitiv“, Abschnitt Genitivus possessivus: Frage „Wessen …?“.
+- Wikipedia (de) „Dativ“, Abschnitte dativus commodi, possessivus, finalis: beschreibt den deutschen Dativ; die
+  lateinischen Muster („mihi est“ → „ich habe“) kommen aus Karte und Bauauftrag (Zweitquelle für Latein: unchecked).
+- Die Weiterleitungen „Dativus possessivus“ u. a. lieferten einen Wikimedia-Fehler: nicht gelesen.
 
 ## Explore
 
@@ -44,35 +155,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] (skipped: Archetyp vom Orchestrator vor dem Start gesetzt) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -80,19 +191,25 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
+Quelle: der Bauauftrag des Orchestrators (Creator) zu lernapps/apps#533, Nachricht vom 2026-12-01 („creator's words“).
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: „Ich weiß, dass ein lateinischer Fall im Satz verschiedene Aufgaben haben kann, und wähle die passende
+  Funktion und Übersetzung.“
+- Learners: „Fach `latein` … Stufen 5-6, 7-8 … Latein ist die 2. Fremdsprache am Gymnasium; 5-6 = 1. und 2.
+  Lernjahr. Reflexionssprache.“
+- Model and focus: „Nimm das Satzbild von #532 als Bezug auf (Funktionskarte = Antwort auf die Frage des
+  Satzglieds), ohne es nachzubauen.“ Fokus: „Kasus-Schubladen: Jeder Fall ist eine Schublade mit Funktionskarten.“
+- Hurdles: „Übersetzungen ohne Zwang zu einer einzigen deutschen Präposition (mit/durch/vor) – alle gleichwertigen
+  akzeptieren“; „*in* mit Akk. vs. Abl. (wohin/wo) ist der Kern“; „dativus finalis nur, wo eindeutig; doppelter Dativ
+  nicht verlangen“. Weitere Fehler aus den Schwester-Apps (Gen.-Lesart bei -ī/-ae) (guess).
+- Content: Ich schreibe ihn aus Karte, Bauauftrag und Wiktionary; kein eigenes Material des Creators.
+- Amount: „Erste Version = nur Kapitel 1 (5-6) … Kapitel 2 später als `increment/7-8`, erst nach meinem Go.“
+- Languages: Deutsch (gemeinsame Regeln: deutsche Erklärung, Latein mit Makrons).
+- Look and feel: fixed by the archetype.
+- Terms: „Kasus-Schubladen“, „Schublade“, „Funktionskarte“ (Name der Funktion, Frage, deutsches
+  Übersetzungsmuster) (creator's words); dazu aus #532 Satzglied, Baustein, Frage (guess).
+- Finding the app: (guess) „Latein Kasusfunktionen“, „Ablativ Funktionen“, „Dativ des Besitzers“, „Präpositionen
+  mit Akkusativ und Ablativ“, „Genitivattribut“ – im Checkpoint vorgelegt.
 
 ## Plan
 
@@ -120,11 +237,63 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+Entwurf vor dem Checkpoint (a); wird nach dem Ja Grundlage des Content-Guides.
+
+- **Kapitel und Seiten** (`src/kasus/`, Kapitel-id `kasus` (guess)): `das-brauchst-du` (recap), `genitiv-attribut`,
+  `dativ-weitere-funktionen`, `praepositionen`, `ablativ-funktionen`. Kapitel 2 kommt später als Ordner
+  `src/neue-karten/` mit eigenen Karten im selben Datensatz.
+- **Abschnitte jeder Inhaltsseite:** `einstieg` (Szene, „Nach dieser Seite kannst du …“, Einstiegsaufgabe vor der
+  Regel), `schrank` (Erklärung mit dem Baustein `Schubladen`, neue Karten markiert; Tabelle ≤ 2 Spalten; Merke nur für
+  die typische Verwechslung), `woerter` (Aussprache als Text, `vocabulary` „Wörter für die Übungen“), `uebung`
+  (mind. 5 Übungen leicht → schwer, letzte in der Geschichte, Schluss: was als Nächstes kommt). Letzte Seite
+  zusätzlich `rueckblick`: der ganze Schrank nach Kapitel 1.
+- **Daten** `src/data/karten.yaml`: je Funktionskarte `{ id, fall, name, frage, muster, beispiel, uebersetzung,
+  seite, bekannt }` (`bekannt: true` = Karte aus #532, grau). Kein Feld `de`. Kapitel 2 hängt Karten an.
+- **Figur `Schubladen`** (Vue, nur Anzeige, HTML/CSS): Was ist das Ganze? Der Schrank = alle Fälle; eine Schublade =
+  ein Fall; eine Karte = eine Aufgabe, die dieser Fall im Satz haben kann (Name, Frage, Übersetzungsmuster, Beispiel).
+  Grau = bekannt aus #532, dicker Rahmen + Wort „neu“ = neu auf dieser Seite (zwei Merkmale, Legende). Lernhandlung:
+  Lernende lesen eine neue Karte, vergleichen sie mit den Karten derselben Schublade und erkennen: gleicher Fall,
+  andere Frage, andere Übersetzung. Props: `karten` (`{ data: karten }`), `bis` (Seiten-id), `neu` (ids), `texte`.
+  Zeigt nur Erklärbeispiele, nie einen Übungssatz.
+- **Übungsbaustein `KarteZiehen`** (Vue, Logik `.ts`, Test): Satz mit markierter Wortgruppe → Schublade wählen (Fall)
+  → Karte wählen (Funktion). Prüft beides; kann nicht prüfen, ob eine eigene deutsche Übersetzung stimmt (das machen
+  `language-task`s). `reason`: Meldung zur falschen Schublade (z. B. -ō Dativ oder Ablativ) oder zur falschen Karte,
+  mit Regel und fremdem Beispiel. Warum kein eingebauter Block: zwei abhängige Wahlen (Karte hängt an der Schublade)
+  und das Schubladenbild; ein single-choice mit 15 Kombinationen wäre unlesbar.
+- **Muster** (aus `foreign-languages.md`, angepasst): Karte ziehen (`KarteZiehen`, erkennen) · Frage zuordnen
+  (`matching`, rechts ≤ 35 Zeichen) · Übersetzung wählen (`single-choice`, drei deutsche Sätze) · Lücke wählen
+  (`language-task` `choice`, `mistakes.answer` = Lückenwort) · Stimmt das? (`true-false` + `hint`) · Alle richtigen
+  Übersetzungen (`multiple-choice`, jede Option mit `info`) · Übersetzen ins Deutsche (`language-task` to-source,
+  Varianten `(mit|durch)`, `form: { punctuation: ok, case: ok }`).
+- **Wörter:** Bedeutungen und Längen wie in #529–#532; neue Lemmata in Wiktionary geprüft, Liste im Content-Guide;
+  Wortblock auf der Seite des ersten Vorkommens.
+- **Kein Hören/Sprechen:** Latein hat keine Stimme; Aussprache (restituiert) als Text vor dem Wortblock.
+- **Typische Fehler mit eigener Meldung:** -ī/-ae als Nom. Pl. statt Gen. (genitiv); Dativ immer „Wem?“ (dativ);
+  in + Akk. als „wo“ (präpositionen); Ablativ immer „mit“ (ablativ).
+- **Wiederholung** `das-brauchst-du`: `recap: [latein/attribut, latein/objekte, latein/adverbiale-bestimmung]`, Text
+  mit den drei „Ich kann“-Sätzen, Tabelle Satzglied → Frage, Link auf #532 und #529, genau eine Übung
+  (`matching`), ohne Setting, Figuren, Bild.
+
+Engagement je Seite:
+
+- genitiv-attribut — Einstieg: In der Fundkiste der Schreibstube liegt eine Wachstafel mit „tabula Aulī“; wem gehört
+  sie? (Antwort: Aulus; Grund: -ī = Genitiv „des Aulus“). Wechsel: Schrank ansehen → Karte ziehen → übersetzen.
+  Belohnung: erste Karte in der leeren Genitiv-Schublade. Geschichte: Lucia und Aulus geben Fundsachen zurück; weiter
+  zum Brief einer Kundin.
+- dativ-weitere-funktionen — Einstieg: Kundin schreibt „Mihi equus est.“; drei deutsche Sätze zur Wahl. Wechsel:
+  wörtlich vs. gutes Deutsch vergleichen → Karten → Lücken → übersetzen. Belohnung: drei neue Dativ-Karten neben dem
+  bekannten Dativobjekt. Geschichte: Antwortbrief; weiter: ein Bote braucht den Weg.
+- praepositionen — Einstieg: „in forum“ oder „in forō“: welcher heißt „auf das Forum“? Wechsel: sortieren
+  (Akk./Abl.) → Lücke wählen → Karte ziehen → Wegbeschreibung übersetzen. Belohnung: Akk.- und Abl.-Schublade bekommen
+  Präpositionskarten. Geschichte: Wegbeschreibung für einen Boten; weiter: Brief von Onkel über seine Reise.
+- ablativ-funktionen — Einstieg: „Avunculus nāve vēnit.“ Womit kam der Onkel? Wechsel: Fragen zuordnen → Karte
+  ziehen → alle richtigen Übersetzungen → übersetzen. Belohnung: Rückblick mit dem ganzen Schrank. Geschichte: Brief
+  des Onkels wird vorgelesen; Ende von Kapitel 1.
+
+Geschichte (guess; erfunden, in `intro` und auf der ersten Inhaltsseite so gesagt): Rom, Schreibstube am Forum.
+Lucia (11, braune Locken, gelbe Tunika) und ihr Bruder Aulus (12, kurze schwarze Haare, grüne Tunika) helfen ihrer
+Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu lesen. Szenenbilder je Inhaltsseite
+(eigene Zeichnung, CC BY 4.0, ohne Schrift).
 
 ## Code
 
