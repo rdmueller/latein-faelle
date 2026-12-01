@@ -212,7 +212,7 @@ blocks:
                 - wahl: gen-besitzer
                   message: "Die Furcht gehört niemandem wie ein Ding. Was hat die Furcht mit den Feinden zu tun?"
                 - wahl: abl
-                  message: "metū davor ist Ablativ, aber hostium hat eine andere Endung: -um der 3. Deklination im Plural. Welcher Fall ist das?"
+                  message: "metū davor ist Ablativ, aber hostium hat eine andere Endung: -ium bzw. -um (i-Stamm wie hostis, sonst wie patrum). Welchen Fall zeigt sie in der 3. Deklination im Plural?"
               regel: "metus nennt ein Gefühl. Wer hat es hier, und welche Rolle spielen die Feinde?"
               deutsch: Die Soldaten fliehen aus Furcht vor den Feinden.
             - vor: Mīlitēs

@@ -58,7 +58,10 @@ Kapitel 2 `neue-karten` „Neue Karten für Genitiv und Ablativ“ (7-8), Seiten
 Kein Recap: beide `requires` (genitiv-attribut, ablativ-funktionen) stehen in Kapitel 1. Der Bauauftrag nannte
 „qualitatis“ beim Genitiv; der Creator hat entschieden: Die Karte gilt (Genitivus qualitatis nur erwähnt, keine Karte).
 Präfixe Kapitel 2: `gen2-`, `abl2-`. Übungen: genitiv-weitere-funktionen `gen2-einstieg`, `gen2-mengen` (matching),
-`gen2-karte` (9 Sätze, bis 5), `gen2-alle` (multiple-choice), `gen2-wahr`, `gen2-uebersetzen`.
+`gen2-karte` (11 Sätze, bis 5, auch zwei Ablative), `gen2-alle` (multiple-choice), `gen2-wahr`, `gen2-uebersetzen`.
+ablativ-weitere-funktionen: `abl2-einstieg`, `abl2-karte` (8 Sätze, bis 6), `abl2-luecke` (choice: Ablativ oder quam +
+Nominativ), `abl2-bilden` (write: monte / mōns), `abl2-uebersetzen`; danach `rueckblick` mit dem ganzen Schrank
+(`bis: 6`, `neu: 0`). Selbsteinschätzung Kapitel 2 in `src/neue-karten/chapter.yaml` (je 2 Übungen pro Seite).
 
 Nicht in dieser App: Kasusformen (#529), Subjekt/Objekte/adverbiale Bestimmung als Satzglieder (#532, hier nur
 Bezug), Ablativus absolutus (#534), Ablativ der Art und Weise und der Begleitung ohne Präposition (die Karte fordert
@@ -187,7 +190,8 @@ Baustein `KarteZiehen` (`src/components/KarteZiehen.vue`, Logik `KarteZiehen.ts`
   Schrank mit fünf Schubladen. Je Inhaltsseite eins im `einstieg`, vor der Einstiegsaufgabe: `szene-fundkiste.svg`
   (genitiv-attribut), `szene-brief.svg` (dativ), `szene-bote.svg` (praepositionen), `szene-reise.svg` (ablativ).
   Boden ab y = 262 von 340, darunter nichts (Lizenz-Badge). Sie zeigen nie eine Lösung. Kapitel 2: `szene-gaius.svg`
-  (genitiv-weitere-funktionen) mit Onkel Gaius (brauner Bart, blaue Tunika). Das Skript schreibt alle Bilder neu: die
+  (genitiv-weitere-funktionen) mit Onkel Gaius (brauner Bart, blaue Tunika), `szene-schiffe.svg`
+  (ablativ-weitere-funktionen: Gaius zeigt auf ein großes und ein kleines Schiff). Das Skript schreibt alle Bilder neu: die
   Bilder von Kapitel 1 danach mit git zurücksetzen, wenn sie sich nur in unbenutzten `defs` unterscheiden.
 
 ## Sources
@@ -224,7 +228,10 @@ Glosse); metus, metūs m. Furcht (metū „aus Furcht“, mit Glosse); ūsus, ū
 Glosse); amor, amōris m. Liebe; patria, patriae f. Heimat, Vaterland; adventus, adventūs m. Ankunft; clāmor,
 clāmōris m. Geschrei; pars, partis f. Teil; multitūdō, multitūdinis f. Menge; cibus, cibī m. Essen; homō, hominis m.
 Mensch; līberī, līberōrum m. Kinder; satis genug; nihil nichts; novus neu (nihil novī „nichts Neues“); nunc jetzt;
-relinquere verlassen (relīquit); amāre lieben (amat); narrāre erzählen (narrat); tempestās, tempestātis f.
+relinquere verlassen (relīquit); vir, virī m. Mann; virtūs, virtūtis f. Tapferkeit; ingenium, ingeniī n. Begabung;
+mōns, montis m. Berg; audācia, audāciae f. Kühnheit; gubernātor, gubernātōris m. Steuermann; asinus, asinī m. Esel;
+Graecus griechisch; noster unser; quam als; Komparative nur mit Glosse: maior größer, altior höher, longior länger,
+celerior schneller, fortior tapferer; hic dieser, ille jener (#530 Kap. 2, nur mit Glosse); amāre lieben (amat); narrāre erzählen (narrat); tempestās, tempestātis f.
 Sturm; terrēre erschrecken; Graecia Griechenland; discere lernen (discimus); agricola, agricolae m. Bauer; parvus klein; multī viele; meus mein; mōnstrāre
 zeigen; Cornēlia; mīles, mīlitis m. Soldat; hostis, hostis m. Feind; dolor, dolōris m. Schmerz; nox, noctis f.
 Nacht (eā nocte „in dieser Nacht“); fugere fliehen; dormīre schlafen; nāvigāre segeln; servāre retten; mare, maris n. Meer (terrā marīque „zu Land und zu Wasser“, als feste Wendung, -que „und“ glossiert); hiems, hiemis f. Winter;

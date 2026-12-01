@@ -1,0 +1,356 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Ablativ: Beschaffenheit und Vergleich"
+description: "Zwei neue Karten für die Ablativ-Schublade: den Ablativ der Beschaffenheit und des Vergleichs erkennen und übersetzen."
+competencies: [ablativ-weitere-funktionen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Menschen und Schiffe
+    blocks:
+      - type: text
+        text: >-
+          Gaius erzählt weiter: von den Menschen, die er auf der Reise getroffen hat, und von den Schiffen im Hafen. Lucia
+          und Aulus schreiben mit, Tante Flavia hört zu.
+
+
+          Nach dieser Seite kannst du zwei weitere Aufgaben des Ablativs erkennen und übersetzen: Er beschreibt, wie
+          jemand ist, und er sagt, womit etwas verglichen wird. Den Ablativ ohne Präposition kennst du aus Kapitel 1
+          (Seite „Ablativ ohne Präposition“).
+      - type: figure
+        image: images/szene-schiffe.svg
+        alt: "Onkel Gaius zeigt auf ein Bild mit einem großen und einem kleinen Schiff; Lucia und Aulus hören zu"
+        caption: "Gaius erzählt von den Schiffen, die er gesehen hat. Lucia und Aulus hören zu."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: abl2-einstieg
+        text: "Gaius erzählt: „Gubernātor noster vir magnā audāciā erat.“ (gubernātor: Steuermann; audācia: Kühnheit) Was sagt magnā audāciā?"
+        options:
+          - text: womit der Steuermann das Schiff lenkte
+            correct: false
+            info: "Ein Werkzeug wäre ein Ding, wie sagittā (mit dem Pfeil). Ist Kühnheit ein Werkzeug?"
+          - text: wann der Steuermann bei ihnen war
+            correct: false
+            info: "Eine Zeitangabe wäre eine Jahreszeit oder eine Stunde, wie hieme (im Winter). Ist audācia eine Zeit?"
+          - text: was für ein Mann der Steuermann war
+            correct: true
+            info: "magnā audāciā hängt an vir und beschreibt ihn: ein Mann von großer Kühnheit."
+        explanation: "Der Ablativ mit Adjektiv beschreibt hier den Mann: Der Steuermann war ein sehr kühner Mann."
+  - type: section
+    id: schrank
+    title: Zwei neue Karten für die Ablativ-Schublade
+    blocks:
+      - type: text
+        text: >-
+          **Beschaffenheit** (Schulbegriff Ablativus qualitatis): Ein Ablativ mit Adjektiv kann an einem Nomen hängen
+          und sagen, was für ein Mensch oder Ding es ist, auch bei esse. Ohne Adjektiv ist er keine Beschaffenheit.
+          Statt des Ablativs steht manchmal ein Genitiv mit Adjektiv, der dasselbe sagt (Genitivus qualitatis).
+          **Vergleich** (Ablativus comparationis): Nach einem Komparativ, der Steigerungsform wie maior (größer), sagt
+          ein Ablativ, womit verglichen wird. Statt des Ablativs kann quam (als) stehen, dann mit demselben Fall wie
+          das, was verglichen wird.
+      - type: vue-component
+        component: Schubladen
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 6
+          neu: 6
+          texte:
+            titel: Schrank der Fälle
+            leer: noch leer
+            neu: neu
+            legendeBekannt: "gestrichelt, grau: kennst du aus „Sätze bauen und zerlegen“"
+            legendeNeu: "dicker Rahmen: neu auf dieser Seite"
+            legendeFrueher: "dünner Rahmen: von einer früheren Seite dieser App"
+        nojs: >-
+          Der Schrank der Fälle. Ablativ, neu: Beschaffenheit („Was für ein …? Wie beschaffen?“, „von …“, „mit …“ oder
+          ein Adjektiv, immer Nomen + Adjektiv im Ablativ; vir magnā virtūte – ein Mann von großer Tapferkeit) und
+          Vergleich („Als wer oder was?“, „als …“ nach einem Komparativ, gleich quam + derselbe Fall; maior patre –
+          größer als der Vater). Dazu alle Karten aus Kapitel 1 und die Genitiv-Karten Handelnder, Ziel und Teil vom
+          Ganzen.
+      - type: table
+        caption: "Vergleich: zwei gleichwertige Wege (celerior: schneller)"
+        header: [mit Ablativ, mit quam]
+        rows:
+          - ["Equus celerior asinō est.", "Equus celerior quam asinus est."]
+          - ["Das Pferd ist schneller als der Esel.", "Das Pferd ist schneller als der Esel."]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: >-
+              Beschaffenheit und Mittel sehen gleich aus. Das Mittel antwortet auf „Womit?“ und hängt am Prädikat. Die
+              Beschaffenheit hängt an einem Nomen, hat immer ein Adjektiv und antwortet auf „Was für ein …?“. Den
+              Vergleich erkennst du am Komparativ davor (meist auf -ior).
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: "Aussprache: v wie w (virtūte wie „wirtuute“), c wie k, ae wie „ai“ (Graecae wie „graikai“)."
+      - type: vocabulary
+        caption: Wörter für die Übungen
+        languages: { source: de, target: la }
+        entries:
+          - target: vir
+            source: der Mann
+            forms: [virī]
+            gender: m
+          - target: virtūs
+            source: die Tapferkeit
+            forms: [virtūtis]
+            gender: f
+          - target: ingenium
+            source: die Begabung
+            forms: [ingeniī]
+            gender: n
+          - target: mōns
+            source: der Berg
+            forms: [montis]
+            gender: m
+          - target: fīlia
+            source: die Tochter
+            forms: [fīliae]
+            gender: f
+          - target: Graecus, Graeca, Graecum
+            source: griechisch
+          - target: noster, nostra, nostrum
+            source: unser
+          - target: maior, maiōrēs
+            source: größer (Komparativ von magnus)
+          - target: altior
+            source: höher (Komparativ von altus, hoch)
+          - target: longior
+            source: länger (Komparativ von longus)
+          - target: fortior
+            source: tapferer (Komparativ von fortis)
+          - target: quam
+            source: als (beim Vergleich)
+          - target: vīdī
+            source: ich habe gesehen
+          - target: clāmant
+            source: sie rufen laut
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: vue-component
+        component: KarteZiehen
+        id: abl2-karte
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 6
+          texte:
+            schublade: "1. Öffne die Schublade: In welchem Fall steht „{wort}“ hier?"
+            karte: "2. Zieh die Karte: Welche Aufgabe hat „{wort}“ im Satz?"
+            zuerst: Öffne zuerst eine Schublade.
+            stand: "Gewählt: Schublade {fall}, Karte {karte}"
+            offen: noch keine
+            tastatur: "Tastatur: Tab springt zur nächsten Gruppe, die Pfeiltasten wählen."
+            ohne: "Wähle in beiden Schritten: eine Schublade und eine Karte daraus."
+            schau: "Schau noch einmal auf „{wort}“."
+          tasks:
+            - vor: Gāius virum
+              markiert: magnā virtūte
+              nach: laudat.
+              fall: abl
+              karte: abl-beschaffenheit
+              falsch:
+                - wahl: abl-mittel
+                  message: "Ein Mittel ist ein Werkzeug, mit dem man etwas tut (sagittā). Lobt Gaius mit Tapferkeit, oder beschreibt das Wort den Mann?"
+                - wahl: abl-grund
+                  message: "Ein Grund sagt, weshalb jemand handelt. Woran hängt das Wort mit seinem Adjektiv?"
+              regel: "Das Wort hat ein Adjektiv und steht direkt bei virum. Was sagt es über den Mann?"
+              deutsch: Gaius lobt einen Mann von großer Tapferkeit.
+            - vor: Nāvis Gāiī
+              markiert: nāve nostrā
+              nach: longior erat.
+              glosse: "longior: länger"
+              fall: abl
+              karte: abl-vergleich
+              falsch:
+                - wahl: abl-mittel
+                  message: "Was steht davor: ein Komparativ wie longior? Ist das Schiff hier ein Werkzeug?"
+              regel: "longior heißt „länger“. Womit wird das Schiff des Gaius gemessen?"
+              deutsch: Das Schiff des Gaius war länger als unser Schiff.
+            - vor: Mīlitēs
+              markiert: gladiīs
+              nach: pugnant.
+              fall: abl
+              karte: abl-mittel
+              falsch:
+                - wahl: abl-beschaffenheit
+                  message: "Zur Beschaffenheit gehört immer ein Adjektiv (vir magnā virtūte). Steht hier eins?"
+                - wahl: dat
+                  message: "-īs kann Dativ oder Ablativ Plural sein. Bekommen die Schwerter etwas, oder benutzt man sie?"
+              regel: "Hier steht kein Adjektiv und kein Komparativ. Welche Karte aus Kapitel 1 passt zu Dingen, die man benutzt?"
+              deutsch: Die Soldaten kämpfen mit Schwertern.
+            - vor: Lūcia
+              markiert: Aulō
+              nach: celerior est.
+              glosse: "celerior: schneller"
+              fall: abl
+              karte: abl-vergleich
+              falsch:
+                - wahl: dat
+                  message: "-ō kann in der o-Deklination Dativ oder Ablativ sein. Bekommt Aulus etwas? Was steht danach?"
+                - wahl: abl-beschaffenheit
+                  message: "Zur Beschaffenheit gehört ein Adjektiv im Ablativ. Hier steht ein Komparativ im Nominativ. Was sagt er?"
+              regel: "celerior heißt „schneller“. Mit wem wird Lucia verglichen?"
+              deutsch: Lucia ist schneller als Aulus.
+            - vor: ""
+              markiert: Eō annō
+              nach: Gāius in Graeciā erat.
+              fall: abl
+              karte: abl-zeit
+              falsch:
+                - wahl: abl-beschaffenheit
+                  message: "Die Beschaffenheit beschreibt ein Nomen. Beschreibt eō annō einen Menschen, oder sagt es etwas anderes?"
+              regel: "annus ist ein Zeitwort. Welche Karte aus Kapitel 1 gehört dazu?"
+              deutsch: In diesem Jahr war Gaius in Griechenland.
+            - vor: Fīlia
+              markiert: magnō ingeniō
+              nach: est.
+              fall: abl
+              karte: abl-beschaffenheit
+              falsch:
+                - wahl: abl-mittel
+                  message: "Bei esse wird nichts mit einem Werkzeug getan. Was sagt das Wort mit Adjektiv über die Tochter?"
+                - wahl: dat
+                  message: "-ō kann in der o-Deklination Dativ oder Ablativ sein. Ein Dativ bei esse wäre ein Besitzer. Hat hier jemand etwas?"
+              regel: "Das Wort hat ein Adjektiv und steht bei est. Was sagt es über die Tochter?"
+              deutsch: Die Tochter ist sehr begabt.
+            - vor: Puerī
+              markiert: gaudiō
+              nach: clāmant.
+              fall: abl
+              karte: abl-grund
+              falsch:
+                - wahl: abl-beschaffenheit
+                  message: "Zur Beschaffenheit gehört immer ein Adjektiv. Steht bei gaudiō eins?"
+                - wahl: abl-mittel
+                  message: "Freude ist kein Werkzeug. Was sagt ein Gefühl, das jemanden laut werden lässt?"
+              regel: "gaudium ist ein Gefühl ohne Adjektiv. Welche Karte aus Kapitel 1 passt?"
+              deutsch: Die Jungen rufen vor Freude laut.
+            - vor: Hic mōns
+              markiert: illō
+              nach: altior est.
+              glosse: "hic: dieser; ille, illō: jener; altior: höher"
+              fall: abl
+              karte: abl-vergleich
+              falsch:
+                - wahl: dat
+                  message: "-ō kann Dativ oder Ablativ sein. Bekommt der andere Berg etwas? Was steht danach?"
+              regel: "Schau auf das Wort am Ende: altior. Was folgt daraus für den anderen Berg?"
+              deutsch: Dieser Berg ist höher als jener.
+        examples:
+          accepted:
+            - answer: { fall: abl, karte: abl-beschaffenheit }
+              seed: 1
+            - answer: { fall: abl, karte: abl-vergleich }
+              seed: 2
+          rejected:
+            - answer: { fall: abl, karte: abl-mittel }
+              seed: 1
+            - answer: { fall: dat, karte: dat-objekt }
+              seed: 2
+      - type: language-task
+        id: abl2-luecke
+        task: Wähle die passende Form für die Lücke.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Gaius ist tapferer als der Seemann.
+            target: "Gāius fortior [nautā] est."
+            distractors: [[nautam, nautae]]
+            mistakes:
+              - answer: nautam
+                message: "Der Akkusativ passt hier nicht. Welcher Fall sagt ohne Bindewort „als …“?"
+              - answer: nautae
+                message: "-ae wäre Genitiv oder Dativ. Welche Endung hat nauta im Ablativ?"
+          - source: Gaius ist tapferer als der Seemann.
+            target: "Gāius fortior quam [nauta] est."
+            distractors: [[nautā, nautam]]
+            mistakes:
+              - answer: nautā
+                message: "Mit quam steht derselbe Fall wie das, was verglichen wird. In welchem Fall steht Gāius?"
+              - answer: nautam
+                message: "Ist Gāius hier Objekt im Akkusativ, oder Subjekt?"
+        explanation: "Ohne quam steht der Ablativ (nautā), mit quam derselbe Fall wie Gāius, hier der Nominativ (nauta)."
+      - type: language-task
+        id: abl2-bilden
+        task: "Schreib das fehlende Wort auf Latein. Längenstriche musst du nicht schreiben."
+        languages: { source: de, target: la }
+        form: { accents: ok, case: ok }
+        items:
+          - cue: "Mōns noster altior … est. (als der Berg der Griechen, mit Ablativ: mōns)"
+            target: monte
+            mistakes:
+              - answer: mons
+                message: "Das ist der Nominativ. Wie lautet der Ablativ von mōns, montis?"
+              - answer: montem
+                message: "Das ist der Akkusativ. Welche Form braucht der Vergleich ohne Bindewort?"
+          - cue: "Mōns noster altior quam … est. (der Berg der Griechen: mōns)"
+            target: mōns
+            mistakes:
+              - answer: monte
+                message: "Nach quam richtet sich der Fall nach mōns noster. In welchem Fall steht der?"
+        explanation: "Ohne quam: altior monte. Mit quam: altior quam mōns (derselbe Fall wie mōns noster)."
+      - type: language-task
+        id: abl2-uebersetzen
+        task: "Lucia schreibt die letzten Sätze von Gaius auf. Übersetze ins Deutsche."
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - target: In Graeciā nautās magnā virtūte vīdī.
+            source: "In Griechenland habe ich (Seeleute von großer Tapferkeit|Seeleute mit großer Tapferkeit|sehr tapfere Seeleute) gesehen."
+            accepted:
+              [
+                "In Griechenland sah ich (Seeleute von großer Tapferkeit|Seeleute mit großer Tapferkeit|sehr tapfere Seeleute).",
+              ]
+            mistakes:
+              - answer: In Griechenland habe ich mit großer Tapferkeit Seeleute gesehen.
+                message: "magnā virtūte hängt an nautās und beschreibt sie. Wer ist tapfer, Gaius oder die Seeleute?"
+          - target: Nāvēs Graecae nāvibus nostrīs maiōrēs erant.
+            source: "Die griechischen Schiffe waren größer als unsere Schiffe."
+            accepted:
+              [
+                "Die griechischen Schiffe waren größer als unsere.",
+                "Die Schiffe der Griechen waren größer als unsere (Schiffe|).",
+              ]
+            mistakes:
+              - answer: Die griechischen Schiffe waren mit unseren Schiffen größer.
+                message: "maiōrēs heißt „größer“. Welches deutsche Wort verbindet einen Vergleich?"
+        explanation: "magnā virtūte beschreibt die Seeleute (Beschaffenheit), nāvibus nostrīs steht nach dem Komparativ maiōrēs (Vergleich)."
+      - type: text
+        text: "Gaius hat seine Reise zu Ende erzählt. Lucia und Aulus haben alles aufgeschrieben."
+  - type: section
+    id: rueckblick
+    title: Der Schrank nach Kapitel 2
+    blocks:
+      - type: text
+        text: >-
+          So sieht Flavias Schrank jetzt aus: Der Genitiv hat vier Karten, der Ablativ neun. Du öffnest eine Schublade
+          mit der Endung und ziehst die Karte mit der Frage, die der Satz stellt. Gaius will die Geschichten seiner
+          Reise nun als Buch von Lucia und Aulus abschreiben lassen.
+      - type: vue-component
+        component: Schubladen
+        props:
+          faelle: { data: faelle }
+          karten: { data: karten }
+          bis: 6
+          neu: 0
+          texte:
+            titel: Schrank der Fälle nach Kapitel 2
+            leer: noch leer
+            neu: neu
+            legendeBekannt: "gestrichelt, grau: kennst du aus „Sätze bauen und zerlegen“"
+            legendeNeu: "dicker Rahmen: neu auf dieser Seite"
+            legendeFrueher: "dünner Rahmen: von einer früheren Seite dieser App"
+        nojs: >-
+          Der Schrank der Fälle nach Kapitel 2. Nominativ: Subjekt. Genitiv: Besitzer, Handelnder, Ziel, Teil vom
+          Ganzen. Dativ: Dativobjekt, Besitzer, Zweck, Vorteil. Akkusativ: Akkusativobjekt, Präposition mit
+          Akkusativ, in mit Akkusativ. Ablativ: Präposition mit Ablativ, in mit Ablativ, Mittel, Grund, Trennung, Ort,
+          Zeit, Beschaffenheit, Vergleich.

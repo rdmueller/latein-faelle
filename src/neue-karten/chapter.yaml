@@ -3,4 +3,12 @@ title: Neue Karten für Genitiv und Ablativ
 summary: >-
   Onkel Gaius ist von seiner Reise zurück. In seinen Erzählungen stecken neue Aufgaben für Genitiv und Ablativ: wer
   handelt, wen etwas trifft, wovon ein Teil gemeint ist, wie etwas beschaffen ist und womit etwas verglichen wird.
-pages: [genitiv-weitere-funktionen]
+pages: [genitiv-weitere-funktionen, ablativ-weitere-funktionen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /neue-karten/genitiv-weitere-funktionen/#gen2-karte
+        - /neue-karten/genitiv-weitere-funktionen/#gen2-mengen
+    - exercises:
+        - /neue-karten/ablativ-weitere-funktionen/#abl2-karte
+        - /neue-karten/ablativ-weitere-funktionen/#abl2-luecke
