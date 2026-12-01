@@ -39,6 +39,13 @@ Kapitel 1 `kasus` „Genitiv, Dativ, Ablativ“ (5-6), Seiten in `src/kasus/`:
 Übungs-ids `<präfix>-<kurzname>`. Präfixe: `wdh-`, `gen-`, `dat-`, `prae-`, `abl-`. Jede Inhaltsseite hat
 `<präfix>-einstieg` (single-choice), einen `KarteZiehen`-Block (`<präfix>-karte`) und mindestens vier weitere
 Übungen. Die Wiederholungsseite hat genau eine Übung (`wdh-fragen`).
+Übungen je Seite (die Arten wechseln, kein Satz von Arten auf zwei Seiten):
+
+- genitiv-attribut: `gen-einstieg`, `gen-zuordnen`, `gen-karte` (6 Sätze, bis 1), `gen-wahr`, `gen-luecke`, `gen-uebersetzen`.
+- dativ-weitere-funktionen: `dat-einstieg`, `dat-karte` (7, bis 2), `dat-luecke`, `dat-alle`, `dat-bilden`, `dat-uebersetzen`.
+- praepositionen: `prae-einstieg`, `prae-ablativ`, `prae-karte` (7, bis 3), `prae-luecke`, `prae-wahr`, `prae-uebersetzen`.
+- ablativ-funktionen: `abl-einstieg`, `abl-fragen`, `abl-karte` (8, bis 4), `abl-alle`, `abl-uebersetzen`; danach `rueckblick`
+  mit dem ganzen Schrank (`bis: 4`, `neu: 0`).
 
 Kapitel 2 `neue-karten` „Neue Karten für Genitiv und Ablativ“ (7-8, nicht gebaut): `genitiv-weitere-funktionen`
 (Karte: Genitivus subiectivus, obiectivus, partitivus), `ablativ-weitere-funktionen` (Ablativ der Beschaffenheit, des
@@ -105,11 +112,12 @@ Präpositionen (apud, inter, sub …).
 | Muster | Art | Form | Beispiel |
 |---|---|---|---|
 | Karte ziehen | Fall und Funktion erkennen | `vue-component` `KarteZiehen` | `genitiv-attribut.yaml`, `gen-karte` |
-| Frage zuordnen | zuordnen | `matching` Wortgruppe → Frage oder Übersetzung (rechts ≤ 35 Zeichen) | `wdh-fragen`, `gen-zuordnen` |
+| Frage zuordnen | zuordnen | `matching` Wortgruppe → Frage oder Übersetzung (rechts ≤ 35 Zeichen) | `wdh-fragen`, `gen-zuordnen`, `abl-fragen` |
 | Lücke wählen | Form oder Präposition im Satz | `language-task` `mode: choice`, eine Lücke, `distractors`; `mistakes.answer` ist das Lückenwort | `gen-luecke` |
 | Übersetzung wählen | verstehen | `single-choice`, drei deutsche Sätze | `gen-einstieg` |
-| Stimmt das? | beurteilen | `true-false` mit `hint` | `gen-wahr` |
-| Alle richtigen Übersetzungen | gleichwertige Übersetzungen erkennen | `multiple-choice` „Kreuze alle … an“, jede Option mit `info` | (ablativ) |
+| Stimmt das? | beurteilen | `true-false` mit `hint` | `gen-wahr`, `prae-wahr` |
+| Alle richtigen | gleichwertige Übersetzungen oder Präpositionen eines Falls | `multiple-choice` „Kreuze alle … an“, jede Option mit `info` | `dat-alle`, `prae-ablativ`, `abl-alle` |
+| Form bilden | Konstruktion auf Latein schreiben | `language-task` `write`, `form: { accents: ok, punctuation: ok, case: ok }`, `accepted` für andere Wortstellung, 1–2 `mistakes` ohne Makron | `dat-bilden` |
 | Übersetzen ins Deutsche | verstehen | `language-task` `direction: to-source`, `languages: { source: de, target: la }`, `form: { punctuation: ok, case: ok }`, Varianten `(a|b)` | `gen-uebersetzen` |
 
 Regeln für jede Übung:
