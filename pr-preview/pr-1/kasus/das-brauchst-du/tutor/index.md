@@ -50,13 +50,13 @@ In diesem Kapitel geht es darum, welche Aufgabe ein Fall im Satz hat. Dafür bra
 - **Adverbiale Bestimmung:** Ich kann adverbiale Bestimmungen erkennen und sagen, ob sie Ort, Zeit, Art und
   Weise oder Grund angeben.
 
-Satzglieder und ihre Fragen:
-- Satzglied | Frage
+Satzteile und ihre Fragen:
+- Satzteil | Frage
 - Subjekt | Wer oder was?
 - Akkusativobjekt | Wen oder was?
 - Dativobjekt | Wem?
 - adverbiale Bestimmung | Wo? Wohin? Wann? Wie? Warum?
-- Attribut | Was für ein …?
+- Attribut (gehört zu einem Satzglied) | Was für ein …?
 
 Ein Beispiel (parva: klein): *Puella parva amīcō in forō epistulam dat.* „Auf dem Marktplatz gibt das kleine Mädchen dem Freund einen Brief.“ Das Subjekt ist puella, das Attribut parva hängt an puella. amīcō ist das Dativobjekt, epistulam das Akkusativobjekt, in forō die adverbiale Bestimmung (Wo?).
 
