@@ -216,7 +216,7 @@ blocks:
               falsch:
                 - wahl: abl-beschaffenheit
                   message: "Die Beschaffenheit beschreibt ein Nomen mit Adjektiv (vir magnā virtūte). Beschreibt eō annō einen Menschen, oder sagt es etwas anderes?"
-              regel: "annus ist ein Zeitwort. Welche Karte aus Kapitel 1 gehört dazu?"
+              regel: "annus (Jahr) nennt eine Zeitspanne. Welche Karte aus Kapitel 1 gehört dazu?"
               deutsch: In diesem Jahr war Gaius in Griechenland.
             - vor: Fīlia mercātōris
               markiert: magnō ingeniō
