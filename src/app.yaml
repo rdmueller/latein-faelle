@@ -9,4 +9,4 @@ intro: >-
   Personen und ihre Geschichte sind erfunden. Für Latein als zweite Fremdsprache, erstes und zweites Lernjahr.
 languages: [de]
 tasks: { start: first }
-chapters: [kasus]
+chapters: [kasus, neue-karten]

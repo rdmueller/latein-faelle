@@ -7,8 +7,7 @@ description: Use for any content work in this app - researching, writing, extend
 
 Explainer „Was die Fälle leisten“ (Auftrag lernapps/apps#533). Einheiten-App `subject: latein` (kein `strand`; die
 Karte sagt `explainerFocus: competency`), alle Seiten im Strang `satzlehre`. Deutsche Erklärungen, lateinische
-Beispiele mit Makrons. Erste Version: Kapitel 1 (Stufe 5-6). Kapitel 2 (7-8) kommt als `increment/7-8`, erst nach
-Go des Creators.
+Beispiele mit Makrons. Kapitel 1 (Stufe 5-6, erste Version) und Kapitel 2 (Stufe 7-8, Inkrement `increment/7-8`).
 
 ## Curriculum
 
@@ -21,8 +20,10 @@ Go des Creators.
   (https://rdmueller.github.io/latein-deklination/), Zeigerkarten #530 (https://rdmueller.github.io/latein-pronomen/),
   Konjugationsbaukasten #531 (https://rdmueller.github.io/latein-konjugation/), Sätze bauen und zerlegen #532
   (https://rdmueller.github.io/latein-saetze/).
-- Formen: nur, was #529 Kap. 1–3, #531 Kap. 1–4 und #530 Kap. 1 lehren. Formen, die #529 erst in Stufe 7-8 lehrt
-  (u-Deklination metū, ūsuī; i-Stamm mare; Ordnungszahl prīmus), stehen nur mit Glosse in Klammern.
+- Formen: nur, was #529 Kap. 1–3, #531 Kap. 1–4 und #530 Kap. 1 lehren. Kapitel 1 (5-6) glossiert Formen aus #529
+  Stufe 7-8 (metū, ūsuī, marī, prīmus). Kapitel 2 (7-8) verwendet u- und e-Deklination, i-Stämme und Zahlwörter ohne
+  Glosse (Creator, Inkrement 7-8). Komparative lehrt die Karte erst in 9-10 (`komparation-adjektive`, keine App):
+  in Kapitel 2 nur mit Glosse, kein `ahead`.
 
 ## Competencies
 
@@ -47,9 +48,17 @@ Kapitel 1 `kasus` „Genitiv, Dativ, Ablativ“ (5-6), Seiten in `src/kasus/`:
 - ablativ-funktionen: `abl-einstieg`, `abl-fragen`, `abl-karte` (8, bis 4), `abl-alle`, `abl-uebersetzen`; danach `rueckblick`
   mit dem ganzen Schrank (`bis: 4`, `neu: 0`).
 
-Kapitel 2 `neue-karten` „Neue Karten für Genitiv und Ablativ“ (7-8, nicht gebaut): `genitiv-weitere-funktionen`
-(Karte: Genitivus subiectivus, obiectivus, partitivus), `ablativ-weitere-funktionen` (Ablativ der Beschaffenheit, des
-Vergleichs). Der Bauauftrag nannte „qualitatis“ beim Genitiv; der Creator hat entschieden: Die Karte gilt.
+Kapitel 2 `neue-karten` „Neue Karten für Genitiv und Ablativ“ (7-8), Seiten in `src/neue-karten/`:
+
+| Datei | `competencies` | „Ich kann …“ (Karte) |
+|---|---|---|
+| `genitiv-weitere-funktionen.yaml` | `genitiv-weitere-funktionen` | den Genitivus subiectivus, obiectivus und partitivus unterscheiden und passend übersetzen. |
+| `ablativ-weitere-funktionen.yaml` | `ablativ-weitere-funktionen` | den Ablativ der Beschaffenheit und des Vergleichs erkennen und übersetzen. |
+
+Kein Recap: beide `requires` (genitiv-attribut, ablativ-funktionen) stehen in Kapitel 1. Der Bauauftrag nannte
+„qualitatis“ beim Genitiv; der Creator hat entschieden: Die Karte gilt (Genitivus qualitatis nur erwähnt, keine Karte).
+Präfixe Kapitel 2: `gen2-`, `abl2-`. Übungen: genitiv-weitere-funktionen `gen2-einstieg`, `gen2-mengen` (matching),
+`gen2-karte` (9 Sätze, bis 5), `gen2-alle` (multiple-choice), `gen2-wahr`, `gen2-uebersetzen`.
 
 Nicht in dieser App: Kasusformen (#529), Subjekt/Objekte/adverbiale Bestimmung als Satzglieder (#532, hier nur
 Bezug), Ablativus absolutus (#534), Ablativ der Art und Weise und der Begleitung ohne Präposition (die Karte fordert
@@ -77,8 +86,12 @@ Präpositionen (apud, inter, sub …).
   - dativ-weitere-funktionen: Der Brief einer Kundin (Cornelia, Bäuerin vor der Stadt), die beschreibt, was sie hat.
   - praepositionen: Ein Bote (nūntius) braucht eine Wegbeschreibung durch die Stadt.
   - ablativ-funktionen: Ein Brief von Onkel Gaius (Bruder der Mutter von Lucia und Aulus, Händler), der von seiner Reise erzählt.
+  - Kapitel 2: Onkel Gaius ist mit dem Schiff aus Griechenland zurück und erzählt am Abend in der Schreibstube; Lucia
+    und Aulus schreiben mit (genitiv-weitere-funktionen: Reiseerlebnisse; ablativ-weitere-funktionen: Menschen und
+    Schiffe, die er gesehen hat). Reiseangaben nur so konkret, wie sie geprüft sind (Griechenland, mit dem Schiff;
+    keine Dauer, keine Route).
   Im deutschen Text deutsche Namen ohne Makron (Lucia, Aulus, Flavia, Gaius, Cornelia), im Latein Lūcia, Aulus,
-  Flāvia. Lucia und Aulus haben keine Kinder; Flavia ist ihre Tante (amita).
+  Flāvia, Gāius (Wiktionary: langes a). Lucia und Aulus haben keine Kinder; Flavia ist ihre Tante (amita).
 
 ## Terminology
 
@@ -90,11 +103,14 @@ Präpositionen (apud, inter, sub …).
 - Bildwörter (immer gleich): **Schrank der Fälle**, **Schublade** (ein Fall), **Funktionskarte** oder kurz **Karte**
   (eine Aufgabe, die ein Fall im Satz haben kann: Name, Frage, Übersetzungsmuster, Beispiel), **Schublade öffnen**
   (den Fall bestimmen), **Karte ziehen** (die Funktion bestimmen). Graue Karten kennst du aus #532.
-- Namen der Karten (immer genau so): Subjekt, Akkusativobjekt, Dativobjekt (grau, aus #532); Genitiv: Besitzer
-  (Attribut); Dativ: Besitzer, Zweck, Vorteil; Akkusativ: Präposition mit Akkusativ, in mit Akkusativ; Ablativ:
+- Namen der Karten (immer genau so, deutsch ohne Latein; die lateinischen Schulbegriffe stehen einmal im
+  Erklärtext): Subjekt, Akkusativobjekt, Dativobjekt (grau, aus #532); Genitiv: Besitzer (Attribut), Handelnder
+  (Genitivus subiectivus), Ziel (Genitivus obiectivus), Teil vom Ganzen (Genitivus partitivus); Ablativ zusätzlich
+  Beschaffenheit (Ablativus qualitatis), Vergleich (Ablativus comparationis); Dativ: Besitzer, Zweck, Vorteil; Akkusativ: Präposition mit Akkusativ, in mit Akkusativ; Ablativ:
   Präposition mit Ablativ, in mit Ablativ, Mittel, Grund, Trennung, Ort, Zeit.
 - Fragen (immer genau so): Subjekt „Wer oder was?“, Akk.-Objekt „Wen oder was?“, Dat.-Objekt „Wem?“, Gen. Besitzer
-  „Wessen …?“, Dat. Besitzer „Wer hat …?“, Zweck „Wozu?“, Vorteil „Für wen? Wofür?“, Präpositionen mit Akk. „Wohin? Wo?
+  „Wessen …?“, Handelnder „Wer tut oder fühlt es?“, Ziel „Wen oder was trifft es?“, Teil vom Ganzen „Wovon ein
+  Teil?“, Dat. Besitzer „Wer hat …?“, Zweck „Wozu?“, Vorteil „Für wen? Wofür?“, Präpositionen mit Akk. „Wohin? Wo?
   Wann? Wodurch?“, in mit Akk. „Wohin?“, Präpositionen mit Abl. „Woher? Mit wem? Wovon?“, in mit Abl. „Wo?“, Mittel „Womit?
   Wodurch?“, Grund „Weshalb?“, Trennung „Woher? Wovon?“, Ort „Wo?“, Zeit „Wann?“.
 - Übersetzungen: nie nur eine deutsche Präposition, wo mehrere gleichwertig sind (mit/durch, aus/vor, von/aus);
@@ -157,7 +173,7 @@ Baustein `KarteZiehen` (`src/components/KarteZiehen.vue`, Logik `KarteZiehen.ts`
   wie in #529; kein Vokativ, er hat keine Karte).
 - Daten `src/data/karten.yaml`: je Funktionskarte `{ id, fall, stufe, name, frage, muster, beispiel, uebersetzung }`.
   `stufe` 0 = bekannt aus #532 (grau), 1 = genitiv-attribut, 2 = dativ-weitere-funktionen, 3 = praepositionen,
-  4 = ablativ-funktionen. Kapitel 2 hängt Karten mit `stufe` 5 und 6 an. Kein Feld `de`.
+  4 = ablativ-funktionen, 5 = genitiv-weitere-funktionen, 6 = ablativ-weitere-funktionen. Kein Feld `de`.
 - Baustein `Schubladen` (`src/components/Schubladen.vue`, Logik `Schubladen.ts`, Test `Schubladen.test.ts`), nur
   Anzeige, HTML/CSS. Props: `faelle`, `karten`, `bis` (höchste Stufe, die zu sehen ist), `neu` (Stufe, deren Karten
   als neu markiert sind; 0 = keine), `texte`. Fünf Schubladen untereinander, je Schublade ein Griff mit dem Fall und
@@ -169,7 +185,9 @@ Baustein `KarteZiehen` (`src/components/KarteZiehen.vue`, Logik `KarteZiehen.ts`
   Haare, grüne Tunika), Tante Flavia (graue Haare mit Knoten, rote Palla), der Bote (braune Tunika, Hut), Flavias
   Schrank mit fünf Schubladen. Je Inhaltsseite eins im `einstieg`, vor der Einstiegsaufgabe: `szene-fundkiste.svg`
   (genitiv-attribut), `szene-brief.svg` (dativ), `szene-bote.svg` (praepositionen), `szene-reise.svg` (ablativ).
-  Boden ab y = 262 von 340, darunter nichts (Lizenz-Badge). Sie zeigen nie eine Lösung.
+  Boden ab y = 262 von 340, darunter nichts (Lizenz-Badge). Sie zeigen nie eine Lösung. Kapitel 2: `szene-gaius.svg`
+  (genitiv-weitere-funktionen) mit Onkel Gaius (brauner Bart, blaue Tunika). Das Skript schreibt alle Bilder neu: die
+  Bilder von Kapitel 1 danach mit git zurücksetzen, wenn sie sich nur in unbenutzten `defs` unterscheiden.
 
 ## Sources
 
@@ -202,7 +220,10 @@ Theater; gladius, gladiī m. Schwert; terra, terrae f. Land, Erde; annus, annī 
 Stein, Fels; pecūnia, pecūniae f. Geld; praesidium, praesidiī n. Schutz; vīta, vītae f. Leben; schola, scholae f.
 Schule; īnsula, īnsulae f. Insel; nāvis, nāvis f. Schiff; lūx, lūcis f. Licht (prīmā lūce „bei Tagesanbruch“, mit
 Glosse); metus, metūs m. Furcht (metū „aus Furcht“, mit Glosse); ūsus, ūsūs m. Nutzen (ūsuī esse „nützlich sein“, mit
-Glosse); discere lernen (discimus); agricola, agricolae m. Bauer; parvus klein; multī viele; meus mein; mōnstrāre
+Glosse); amor, amōris m. Liebe; patria, patriae f. Heimat, Vaterland; adventus, adventūs m. Ankunft; clāmor,
+clāmōris m. Geschrei; pars, partis f. Teil; multitūdō, multitūdinis f. Menge; cibus, cibī m. Essen; homō, hominis m.
+Mensch; līberī, līberōrum m. Kinder; satis genug; nihil nichts; novus neu (nihil novī „nichts Neues“); nunc jetzt;
+relinquere verlassen (relīquit); terrēre erschrecken; Graecia Griechenland; discere lernen (discimus); agricola, agricolae m. Bauer; parvus klein; multī viele; meus mein; mōnstrāre
 zeigen; Cornēlia; mīles, mīlitis m. Soldat; hostis, hostis m. Feind; dolor, dolōris m. Schmerz; nox, noctis f.
 Nacht (eā nocte „in dieser Nacht“); fugere fliehen; dormīre schlafen; nāvigāre segeln; servāre retten; mare, maris n. Meer (terrā marīque „zu Land und zu Wasser“, als feste Wendung, -que „und“ glossiert); hiems, hiemis f. Winter;
 aestās, aestātis f. Sommer; pugnāre kämpfen; līberāre befreien; expellere vertreiben; tacēre schweigen; scrībere

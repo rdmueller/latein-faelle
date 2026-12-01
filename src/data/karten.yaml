@@ -129,3 +129,27 @@
   muster: "„im“, „in“, „an“ oder „bei“"
   beispiel: hieme
   uebersetzung: im Winter
+- id: gen-handelnder
+  fall: gen
+  stufe: 5
+  name: Handelnder
+  frage: Wer tut oder fühlt es?
+  muster: "„… des, der …“ (der Genitiv ist der, der handelt)"
+  beispiel: adventus Gāiī
+  uebersetzung: die Ankunft des Gaius (Gaius kommt)
+- id: gen-ziel
+  fall: gen
+  stufe: 5
+  name: Ziel
+  frage: Wen oder was trifft es?
+  muster: "„zu, vor, nach, um …“ oder ein zusammengesetztes Wort"
+  beispiel: amor patriae
+  uebersetzung: die Liebe zur Heimat, die Heimatliebe
+- id: gen-teil
+  fall: gen
+  stufe: 5
+  name: Teil vom Ganzen
+  frage: Wovon ein Teil?
+  muster: "„… der …“, „von …“ oder ohne Präposition (genug, nichts, viel)"
+  beispiel: pars mīlitum
+  uebersetzung: ein Teil der Soldaten

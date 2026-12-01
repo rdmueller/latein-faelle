@@ -48,6 +48,8 @@ passend, auch wenn ein Genitiv wie amor patris zwei Lesarten hat.
 - Geschichte (creator's words: „Ja, Onkel Gaius erzählt von seiner Reise“; jede Reiseangabe vorher prüfen): weiter in der Schreibstube; Onkel Gaius ist zurück und erzählt von seiner Reise, Lucia und Aulus
   (jetzt Stufe 7-8, gleiche Figuren) schreiben mit. Je Seite ein Szenenbild im bestehenden Stil, Gaius neu gezeichnet.
 - Kapitel 1 bleibt inhaltlich unverändert (creator's words).
+- Kein `scope`: weiterhin keine open-task und kein Material des Creators (guess, wie Plan 01).
+- Branch heißt `increment/7-8` (creator's words), nicht `increment/<NN>-<name>`.
 
 ## Notes
 
@@ -191,17 +193,17 @@ Quelle: Go des Orchestrators (Creator), Nachricht vom 2026-12-01 („creator's w
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Slice 1: Seite neue-karten/genitiv-weitere-funktionen mit Karten Stufe 5 (Handelnder, Ziel, Teil vom Ganzen), chapter.yaml des Kapitels 2, Szenenbild mit Gaius; Musterseite; nicht parallel
+- [x] Slice 1: Seite neue-karten/genitiv-weitere-funktionen mit Karten Stufe 5 (Handelnder, Ziel, Teil vom Ganzen), chapter.yaml des Kapitels 2, Szenenbild mit Gaius; Musterseite; nicht parallel
 - [ ] Slice 2: Seite neue-karten/ablativ-weitere-funktionen mit Karten Stufe 6 (Beschaffenheit, Vergleich) und Rückblick bis Stufe 6, Szenenbild; nach Slice 1, nicht parallel
 <!-- tasks: slices (2 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
