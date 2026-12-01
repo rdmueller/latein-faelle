@@ -254,9 +254,10 @@ Quelle: Go des Orchestrators (Creator), Nachricht vom 2026-12-01 („creator's w
 - [x] (skipped: Der Plan kommt über einen eigenen PR von increment/retro-7-8 nach main, nicht als Push auf main) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
 - [x] (skipped: Den Listing-PR stellt der Orchestrator bzw. der Mensch, nicht der Builder) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Eintrag im Fork aktualisiert, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
+- [x] (skipped: Der Plan geht mit PR 4 von increment/retro-7-8 nach main) If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
