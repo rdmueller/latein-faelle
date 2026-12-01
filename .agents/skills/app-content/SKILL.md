@@ -137,8 +137,9 @@ Baustein `KarteZiehen` (`src/components/KarteZiehen.vue`, Logik `KarteZiehen.ts`
 - Schritt 1: Radiogruppe der Fälle, die bis `bis` Karten haben („Schublade öffnen“). Schritt 2: Radiogruppe der Karten
   dieser Schublade bis `bis` (Name und Frage). Auswahl mit „●“ und Rahmen, Stand per `aria-live="polite"` ohne
   Urteil. Nach „Prüfen“ (checked) und richtiger Antwort: die Karte mit Muster und die Übersetzung `deutsch`.
-- `check`: Fall und Karte richtig. `reason`: falscher Fall → `falsch` zum Fall, sonst `regel`; richtiger Fall,
-  falsche Karte → `falsch` zur Karte, sonst `regel`. Nie die Lösung vor „Prüfen“.
+- `check`: Fall und Karte richtig. `reason`: die Meldung aus `falsch` zur gewählten Karte, bei falschem Fall sonst die
+  zum gewählten Fall, sonst `regel`; davor „Schau noch einmal auf „…“.“ Nie die Lösung vor „Prüfen“. Karten-ids
+  beginnen mit der Fall-id (`gen-besitzer`): `wrong` leitet daraus den Fall ab.
 
 ## Figures
 

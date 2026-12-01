@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: latein-faelle, first version
@@ -46,6 +46,7 @@ Aufgaben haben kann: Sie bestimmen an einem Satz die Funktion von Genitiv, Dativ
   erfunden gekennzeichnet“).
 - Sprache: nur Deutsch; Latein als Beispielsprache mit Makrons (creator's words: gemeinsame Regeln).
 - Kein Hören/Sprechen: keine Stimme für Latein, Reflexionssprache (creator's words).
+- Kein `scope`: keine `open-task`, kein Material des Creators (structure.md „`scope`“) (guess).
 
 ## Notes
 
@@ -317,12 +318,12 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Muster: Bausteine Schubladen und KarteZiehen (Logik, Tests, Tastatur, aria-live, 360 px), Daten karten.yaml, Recap das-brauchst-du und Seite genitiv-attribut komplett; zeigt den Schrank mit der ersten Genitiv-Karte
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->

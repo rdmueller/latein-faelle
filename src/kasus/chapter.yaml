@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Genitiv, Dativ, Ablativ
+summary: >-
+  Der Schrank der Fälle füllt sich: Genitiv als Besitzer, drei neue Karten für den Dativ, Präpositionen mit Akkusativ
+  und Ablativ und der Ablativ ohne Präposition.
+pages: [das-brauchst-du, genitiv-attribut]

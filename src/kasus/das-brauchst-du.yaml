@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Wiederholung: Attribut, Akkusativ- und Dativobjekt, adverbiale Bestimmung."
+recap: [latein/attribut, latein/objekte, latein/adverbiale-bestimmung]
+blocks:
+  - type: text
+    text: >-
+      In diesem Kapitel geht es darum, welche Aufgabe ein Fall im Satz hat. Dafür brauchst du drei Dinge, die du schon
+      kennst. Prüf im Kopf, ob du sie kannst. Wenn nicht: In der App
+      [Sätze bauen und zerlegen](https://rdmueller.github.io/latein-saetze/) kannst du sie üben, die Formen der Fälle im
+      [Deklinationsbaukasten](https://rdmueller.github.io/latein-deklination/).
+
+
+      - **Attribut:** Ich kann Attribute erkennen und dem Wort zuordnen, das sie näher bestimmen.
+
+      - **Akkusativ- und Dativobjekt:** Ich kann Akkusativ- und Dativobjekte erkennen und übersetzen.
+
+      - **Adverbiale Bestimmung:** Ich kann adverbiale Bestimmungen erkennen und sagen, ob sie Ort, Zeit, Art und
+        Weise oder Grund angeben.
+  - type: table
+    caption: Satzglieder und ihre Fragen
+    header: [Satzglied, Frage]
+    rows:
+      - [Subjekt, Wer oder was?]
+      - [Akkusativobjekt, Wen oder was?]
+      - [Dativobjekt, Wem?]
+      - [adverbiale Bestimmung, "Wo? Wohin? Wann? Wie? Warum?"]
+      - [Attribut, "Was für ein …? Wessen …?"]
+  - type: text
+    text: >-
+      Ein Beispiel: *Puella parva amīcō in forō epistulam dat.* „Das kleine Mädchen gibt dem Freund auf dem Marktplatz
+      einen Brief.“ Das Subjekt ist puella, das Attribut parva hängt an puella. amīcō ist das Dativobjekt, epistulam
+      das Akkusativobjekt, in forō die adverbiale Bestimmung (Wo?).
+  - type: matching
+    id: wdh-fragen
+    text: "„Mercātor bonus servō hodiē dōnum dat.“ (Der gute Händler gibt dem Sklaven heute ein Geschenk.) Ordne jedem Wort die Frage zu, auf die es antwortet."
+    pairs:
+      - left: mercātor
+        right: Wer oder was?
+      - left: bonus
+        right: Was für ein …?
+      - left: servō
+        right: Wem?
+      - left: hodiē
+        right: Wann?
+      - left: dōnum
+        right: Wen oder was?
+    explanation: >-
+      mercātor ist das Subjekt, bonus ein Attribut zu mercātor, servō das Dativobjekt, hodiē eine adverbiale
+      Bestimmung der Zeit und dōnum das Akkusativobjekt.

@@ -1,0 +1,16 @@
+# Die Schubladen des Schranks, in der Reihenfolge der Schulbücher (wie in #529). Kein Vokativ: er hat keine Karte.
+- id: nom
+  name: Nominativ
+  kurz: Nom.
+- id: gen
+  name: Genitiv
+  kurz: Gen.
+- id: dat
+  name: Dativ
+  kurz: Dat.
+- id: akk
+  name: Akkusativ
+  kurz: Akk.
+- id: abl
+  name: Ablativ
+  kurz: Abl.
