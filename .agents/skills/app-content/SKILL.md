@@ -232,8 +232,8 @@ Aus dieser App (Fachprüfung der Musterseite):
 - Ein Genitiv kann im Lateinischen vor oder hinter dem Bezugswort stehen: „steht hinter“ nur fürs Deutsche sagen.
   Zwei Nomen auf -ae nebeneinander (Amīcae puellae) haben zwei Lesarten: das Prädikat im Singular und ein Akkusativ als
   Bezugswort machen sie eindeutig.
-- Verben, bei denen ein Dativ des Vorteils natürlich ist (quaerere „für jemanden suchen“), nie mit einem Genitiv auf
-  -ae/-ī in einer Genitiv-Aufgabe; spätere Karten dürfen frühere Meldungen nicht widerlegen.
+- Verben, bei denen ein Dativ des Vorteils natürlich ist (quaerere, parāre, emere, facere: „für jemanden …“), nie mit einem Genitiv auf
+  -ae/-ī in einer Genitiv-Aufgabe (auch nicht in Lückenaufgaben; Creator, Checkpoint b); spätere Karten dürfen frühere Meldungen nicht widerlegen.
 - „-ae/-ī kann … sein“ immer mit der Deklination (in der 3. Deklination ist -ī Dativ).
 - `regel` nennt nie die Frage der richtigen Karte; sie fragt nach dem Weg dorthin.
 - Rückmeldungen nennen Verben in der Form, die im Wortblock steht (dat „er, sie gibt“), nicht im Infinitiv, solange

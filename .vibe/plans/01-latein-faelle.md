@@ -327,9 +327,10 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Muster: Bausteine Schubladen und KarteZiehen (Logik, Tests, Tastatur, aria-live, 360 px), Daten karten.yaml, Recap das-brauchst-du und Seite genitiv-attribut komplett; zeigt den Schrank mit der ersten Genitiv-Karte
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
+      Creator: Musterseite genitiv-attribut: Ja, freigegeben – mit einer Korrektur (gen-luecke: kein Verb mit Nähe zum Dativ des Vorteils; alle -ae/-ī-Sätze darauf prüfen), dann die übrigen Seiten und Szenenbilder nach diesem Muster.
 - [ ] Seite dativ-weitere-funktionen: drei neue Dativ-Karten, Übungen, Wortblock
 - [ ] Seite praepositionen: Präpositionskarten in Akk.- und Abl.-Schublade, in + Akk./Abl., Übungen
 - [ ] Seite ablativ-funktionen mit Rückblick: fünf Ablativ-Karten ohne Präposition, ganzer Schrank

@@ -293,12 +293,12 @@ blocks:
                 message: "-ī ist in der 3. Deklination der Dativ (patrī). Wessen Garten ist es, und welche Endung hat dann die 3. Deklination?"
               - answer: mercātor
                 message: "Das Subjekt ist schon hortus. In vīlla dominī sagt der Genitiv, wem etwas gehört. Welcher Fall passt hier?"
-          - source: Lucia sucht das Buch der Freundin.
-            target: "Lūcia librum [amīcae] quaerit."
+          - source: Lucia sieht das Buch der Freundin.
+            target: "Lūcia librum [amīcae] videt."
             distractors: [[amīcam, amīca]]
             mistakes:
               - answer: amīcam
-                message: "Mit dem Akkusativ suchte Lucia die Freundin selbst. Bei vīlla dominī fragst du „Wessen Landhaus?“. Wessen Buch sucht Lucia?"
+                message: "Mit dem Akkusativ sähe Lucia die Freundin selbst. Bei vīlla dominī fragst du „Wessen Landhaus?“. Wessen Buch sieht Lucia?"
               - answer: amīca
                 message: "Das Subjekt ist schon Lūcia. In vīlla dominī sagt der Genitiv, wem etwas gehört. Welcher Fall passt hier?"
         explanation: "Der Besitzer steht im Genitiv."
