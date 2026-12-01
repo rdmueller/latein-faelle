@@ -80,7 +80,7 @@ Kapitel 2 `neue-karten` „Neue Karten für Genitiv und Ablativ“ (7-8), Ordner
 - Musterseite, Lernende Kl. 8/9: Legende über den Schrank (alle Seiten), Ähnlichkeit Handelnder/Subjekt erklärt, zwei
   Ablativ-Sätze in Karte ziehen, Meldungen ohne Kartenfrage, Fallmeldung bei falscher Schublade. Creator: hostium-Meldung
   mit -ium/-um.
-- Ablativ-Seite, Fachprüfung: „Komparativ davor“ falsch (Ablativ steht meist davor), illī statt -ō, „Person im Dativ bei
+- Ablativ-Seite, Fachprüfung: „Komparativ davor“ falsch (Ablativ steht vor oder nach dem Komparativ), illī statt -ō, „Person im Dativ bei
   esse“, zweideutiger Satz mit laudat, Kartenbeispiele in Übungen, Cue ohne Entsprechung im Latein.
 - Kapitel 2, Lernende: `accepted` mit (a|b) wurde nicht expandiert → in allen Seiten ausgeschrieben (auch Kapitel 1);
   Einheitstricks (Gefühl → Ziel, Adjektiv → Beschaffenheit) mit īra Gāiī und magnīs saxīs aufgebrochen; Flavia im Bild,

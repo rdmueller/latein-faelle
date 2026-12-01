@@ -46,7 +46,7 @@ blocks:
           und sagen, was für ein Mensch oder Ding es ist, auch bei esse. Ohne Adjektiv ist er keine Beschaffenheit.
           Statt des Ablativs steht manchmal ein Genitiv mit Adjektiv, der oft dasselbe sagt (Genitivus qualitatis).
           **Vergleich** (Ablativus comparationis): Zu einem Komparativ, der Steigerungsform wie maior (größer), sagt
-          ein Ablativ, womit verglichen wird; er steht oft vor dem Komparativ. Statt des Ablativs kann quam (als) stehen, dann mit demselben Fall wie
+          ein Ablativ, womit verglichen wird; er steht vor oder nach dem Komparativ. Statt des Ablativs kann quam (als) stehen, dann mit demselben Fall wie
           das, was verglichen wird.
       - type: vue-component
         component: Schubladen
@@ -159,18 +159,18 @@ blocks:
             ohne: "Wähle in beiden Schritten: eine Schublade und eine Karte daraus."
             schau: "Schau noch einmal auf „{wort}“."
           tasks:
-            - vor: Gāius mercātōrem
-              markiert: magnā audāciā
+            - vor: Gāius mercātōrem, virum
+              markiert: magnā audāciā,
               nach: salūtat.
               fall: abl
               karte: abl-beschaffenheit
               falsch:
                 - wahl: abl-mittel
-                  message: "Ein Mittel ist ein Werkzeug, mit dem man etwas tut (sagittā). Was tut man mit einem Werkzeug, und kann man mit Kühnheit grüßen?"
+                  message: "Ein Mittel ist ein Werkzeug, mit dem man etwas tut (sagittā). Hängt die Gruppe am Prädikat salūtat oder an virum?"
                 - wahl: abl-grund
                   message: "Ein Grund sagt, weshalb jemand handelt (gaudiō). Woran hängt das Wort mit seinem Adjektiv?"
-              regel: "Das Wort hat ein Adjektiv und steht direkt bei mercātōrem. Was sagt es über den Händler?"
-              deutsch: Gaius grüßt einen sehr kühnen Händler.
+              regel: "Die Gruppe hat ein Adjektiv und hängt an virum, das den Händler näher beschreibt. Was sagt sie über ihn?"
+              deutsch: Gaius grüßt den Händler, einen Mann von großer Kühnheit.
             - vor: Nāvis Graeca
               markiert: nāve Gāiī
               nach: longior erat.
@@ -315,24 +315,17 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - target: In Graeciā nautās magnō ingeniō vīdī.
-            source: "In Griechenland habe ich (Seeleute von großer Begabung|Seeleute mit großer Begabung|sehr begabte Seeleute|begabte Seeleute) gesehen."
+          - target: Nautae Graecī virī magnō ingeniō erant.
+            source: "Die griechischen Seeleute waren Männer von großer Begabung."
             accepted:
-              - "In Griechenland sah ich Seeleute von großer Begabung."
-              - "In Griechenland sah ich Seeleute mit großer Begabung."
-              - "In Griechenland sah ich sehr begabte Seeleute."
-              - "In Griechenland sah ich begabte Seeleute."
-              - "Ich habe in Griechenland Seeleute von großer Begabung gesehen."
-              - "Ich habe in Griechenland Seeleute mit großer Begabung gesehen."
-              - "Ich habe in Griechenland sehr begabte Seeleute gesehen."
-              - "Ich habe in Griechenland begabte Seeleute gesehen."
-              - "Ich sah in Griechenland Seeleute von großer Begabung."
-              - "Ich sah in Griechenland Seeleute mit großer Begabung."
-              - "Ich sah in Griechenland sehr begabte Seeleute."
-              - "Ich sah in Griechenland begabte Seeleute."
+              - "Die griechischen Seeleute waren Männer mit großer Begabung."
+              - "Die griechischen Seeleute waren sehr begabte Männer."
+              - "Die griechischen Seeleute waren begabte Männer."
+              - "Die Seeleute der Griechen waren Männer von großer Begabung."
+              - "Die Seeleute der Griechen waren sehr begabte Männer."
             mistakes:
-              - answer: In Griechenland habe ich mit großer Begabung Seeleute gesehen.
-                message: "magnō ingeniō hängt an nautās und beschreibt sie. Wer ist begabt, Gaius oder die Seeleute?"
+              - answer: Die griechischen Seeleute waren durch große Begabung Männer.
+                message: "magnō ingeniō hängt an virī und beschreibt sie (vir magnā virtūte). Was für Männer waren sie?"
           - target: Nāvēs Graecae nāvibus nostrīs maiōrēs erant.
             source: "Die griechischen Schiffe waren größer als unsere Schiffe."
             accepted:
@@ -342,7 +335,7 @@ blocks:
             mistakes:
               - answer: Die griechischen Schiffe waren mit unseren Schiffen größer.
                 message: "maiōrēs heißt „größer“. Welches deutsche Wort verbindet einen Vergleich?"
-        explanation: "magnō ingeniō beschreibt die Seeleute (Beschaffenheit), nāvibus nostrīs gehört zum Komparativ maiōrēs (Vergleich)."
+        explanation: "magnō ingeniō beschreibt die Männer (Beschaffenheit), nāvibus nostrīs gehört zum Komparativ maiōrēs (Vergleich)."
       - type: text
         text: "Gaius hat seine Reise zu Ende erzählt. Lucia und Aulus haben alles aufgeschrieben."
   - type: section

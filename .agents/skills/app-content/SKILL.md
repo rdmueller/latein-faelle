@@ -291,8 +291,11 @@ Aus dieser App (Fachprüfung der Musterseite):
   (Lernenden-Check Kapitel 2; in Kapitel 1 und 2 nachgezogen).
 - Kein Einheitstrick in Karte ziehen: auch ein Gefühl als Handelnder (īra Gāiī) und ein Mittel mit Adjektiv (magnīs saxīs),
   sonst gilt „Gefühl → Ziel“ und „Adjektiv → Beschaffenheit“.
-- Der Ablativ des Vergleichs steht meist vor dem Komparativ: nie „Komparativ davor“ sagen; bei ille ist der Dativ illī,
-  nicht -ō (Fachprüfung Kapitel 2).
+- Der Ablativ des Vergleichs steht vor oder nach dem Komparativ (melle dulcior, maior patre): „Komparativ im selben
+  Satz“ sagen, nie „davor“ oder „meist davor“; bei ille ist der Dativ illī, nicht -ō (Fachprüfung, Creator Kapitel 2).
+- Beschaffenheit nie als Ablativ mit Adjektiv direkt beim Verb (Gāius mercātōrem magnā audāciā salūtat = Art und Weise,
+  keine Karte): nur bei esse (Mercātor magnā audāciā est) oder an einem Nomen außerhalb des Verbs, z. B. als
+  Apposition (virum magnā audāciā) (Creator, Checkpoint c Kapitel 2).
 - Kartenbeispiele und Merke-Beispiele kommen in keiner Übung derselben Seite vor (pars mīlitum stand als Karte und als
   Aufgabe; Fachprüfung Kapitel 2).
 - Jedes Wort im Kartenbeispiel hat in der App eine Bedeutung (clāmāre heißt „rufen“, nicht „schreien“); -que glossieren.
