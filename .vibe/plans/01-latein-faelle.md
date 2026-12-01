@@ -331,7 +331,7 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
       Creator: Musterseite genitiv-attribut: Ja, freigegeben – mit einer Korrektur (gen-luecke: kein Verb mit Nähe zum Dativ des Vorteils; alle -ae/-ī-Sätze darauf prüfen), dann die übrigen Seiten und Szenenbilder nach diesem Muster.
-- [ ] Seite dativ-weitere-funktionen: drei neue Dativ-Karten, Übungen, Wortblock
+- [x] Seite dativ-weitere-funktionen: drei neue Dativ-Karten, Übungen, Wortblock
 - [ ] Seite praepositionen: Präpositionskarten in Akk.- und Abl.-Schublade, in + Akk./Abl., Übungen
 - [ ] Seite ablativ-funktionen mit Rückblick: fünf Ablativ-Karten ohne Präposition, ganzer Schrank
 - [ ] Szenenbilder der vier Inhaltsseiten (eigene Zeichnung, ohne Schrift, unten 50 px frei)

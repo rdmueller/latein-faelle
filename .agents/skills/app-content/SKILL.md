@@ -190,7 +190,8 @@ Theater; gladius, gladiī m. Schwert; terra, terrae f. Land, Erde; annus, annī 
 Stein, Fels; pecūnia, pecūniae f. Geld; praesidium, praesidiī n. Schutz; vīta, vītae f. Leben; schola, scholae f.
 Schule; īnsula, īnsulae f. Insel; nāvis, nāvis f. Schiff; lūx, lūcis f. Licht (prīmā lūce „bei Tagesanbruch“, mit
 Glosse); metus, metūs m. Furcht (metū „aus Furcht“, mit Glosse); ūsus, ūsūs m. Nutzen (ūsuī esse „nützlich sein“, mit
-Glosse); mare, maris n. Meer (terrā marīque „zu Land und zu Wasser“, als feste Wendung, -que „und“ glossiert); hiems, hiemis f. Winter;
+Glosse); discere lernen (discimus); agricola, agricolae m. Bauer; parvus klein; multī viele; meus mein; mōnstrāre
+zeigen; Cornēlia; mare, maris n. Meer (terrā marīque „zu Land und zu Wasser“, als feste Wendung, -que „und“ glossiert); hiems, hiemis f. Winter;
 aestās, aestātis f. Sommer; pugnāre kämpfen; līberāre befreien; expellere vertreiben; tacēre schweigen; scrībere
 schreiben; legere lesen; mittere schicken; Präpositionen: ad (+ Akk.) zu, an, bei; in (+ Akk.) in (… hinein), nach,
 auf; in (+ Abl.) in, auf, an; per (+ Akk.) durch; post (+ Akk.) nach, hinter; ante (+ Akk.) vor; contrā (+ Akk.)
