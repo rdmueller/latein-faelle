@@ -374,26 +374,28 @@ Tante Flavia (Schreiberin, graue Haare, rote Palla), Briefe und Wachstafeln zu l
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
-- [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Merge liegt jetzt beim Menschen. Ab jetzt nichts mehr auf work pushen. Nach dem Merge Deploy, Adresse, Retro, Plan-PR (neuer Branch auf main-Basis), main-SHA an mich.
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
-- [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
+- [x] Fill the retrospective.
+- [x] (skipped: Der Creator will den Plan-Commit als eigenen PR von increment/retro-v1 nach main, nicht als Push auf main) Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+      Creator: Eintrag im Fork bereit, Listing-Prüfung bestanden; Listing-PR öffnet der Mensch.
+- [x] (skipped: Der Plan geht mit dem PR von increment/retro-v1 nach main, nicht als Push auf main) If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
-# entries/latein-faelle.yaml (commit wird nach dem Merge eingetragen)
+# entries/latein-faelle.yaml; Commit der veröffentlichten Version: b0a3f73 (main)
 # yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
 title: Was die Fälle leisten
 subject: latein
@@ -416,16 +418,35 @@ fitness: { account: false, install: false, storage: device, thirdParty: none, ch
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints Recherche+Plan (a, zusammen), Musterseite (b) und Veröffentlichen (c) bestanden. PR #1 vom
+Menschen als Squash-Commit b0a3f73 auf main gemergt; Pages-Lauf erfolgreich, die App ist unter
+https://rdmueller.github.io/latein-faelle/ online (geprüft: HTTP 200, Titel „Was die Fälle leisten“). Den
+Listing-PR in lernapps/apps öffnet der Mensch (Eintrag im Fork des Orchestrators, Listing-Prüfung bestanden).
+Live geprüft bei 360 px: Startseite, Recap, vier Inhaltsseiten, Selbsteinschätzung und Medienübersicht antworten mit
+200, kein seitliches Scrollen, keine Skriptfehler, alle Bilder geladen. Die App hat ein Kapitel: Die Einschätzung
+steht unter /einschaetzung/ (/kasus/einschaetzung/ gibt es nicht, wie vorgesehen).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3: (1) Musterseite freigegeben mit einer Korrektur (gen-luecke: kein Verb mit Nähe zum Dativ des Vorteils, alle
+-ae/-ī-Sätze darauf prüfen); (2) Veröffentlichen-Checkpoint bestätigt, Merge liegt beim Menschen; (3) zum
+Copilot-Review: Recap-Tabelle „Satzteile“ jetzt ändern, `lernapps.init` nicht in der App umgehen (Tooling-Fund).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Kapitel-id `kasus`; Nominativ-Schublade mit grauer Subjekt-Karte; Karten aus #532 als Stufe 0.
+- Formen aus #529-Stufe 7-8 (metū, ūsuī, marī, prīmus) nur mit Glosse.
+- Nur die 14 Präpositionen des Auftrags; kein `scope` (keine open-task, kein Material).
+- Kartenbeispiel-Wörter ohne Wortblock-Eintrag, weil jede Karte ihre Übersetzung zeigt (Fachprüfer hatte das
+  bemängelt; im Content-Guide vermerkt).
+- Story-Details über den Auftrag hinaus: Kundin Cornelia (Bäuerin), Onkel Gaius (Bruder der Mutter), ein Bote.
+- Plan-Aufgabe „Selbsteinschätzung“ versehentlich vor der Arbeit abgehakt (`plan done` ohne Undo); Arbeit danach
+  nachgeholt und committet.
+- `lernapps plan skip` mit einem Grund, der „: “ enthält, schreibt eine Zeile, die der eigene pre-commit-Check als
+  umformulierte Aufgabe ablehnt; Grund ohne Doppelpunkt neu gesetzt (Tooling-Fund).
+- `lernapps create` entfernte `lernapps.init` aus package.json (AGENTS.md verweist darauf): nicht umgangen, an
+  Tooling gemeldet.
+- Auftrag nannte für Kap. 2 „qualitatis“ beim Genitiv; die Karte hat ihn als Ablativ der Beschaffenheit – Creator: die
+  Karte gilt.
